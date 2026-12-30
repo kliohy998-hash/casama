@@ -148,7 +148,7 @@ def _shape(kind, color, **geom):
 
 
 def _group(shapes):
-    tr = {"p": {"a": 0, "k": [0, 0]}, "a": {"a": 0, "k": [0, 0]},
+    tr = {"ty": "tr", "p": {"a": 0, "k": [0, 0]}, "a": {"a": 0, "k": [0, 0]},
           "s": {"a": 0, "k": [100, 100]}, "r": {"a": 0, "k": 0}, "o": {"a": 0, "k": 100}}
     return {"ty": "gr", "it": shapes + [tr]}
 

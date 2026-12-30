@@ -13,7 +13,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app_test.dart' show harness, setSize;
 import 'fake_backend.dart';
 
-/// Casama Partners in the app (D-543): creator codes typed, from links and from Google Play, and
+/// RoliBot Partners in the app (D-543): creator codes typed, from links and from Google Play, and
 /// Admin → Partners.
 Future<ProviderContainer> _app(WidgetTester tester, FakeBackend backend) async {
   await tester.pumpWidget(
@@ -157,7 +157,7 @@ void main() {
       expect(backend.claimedPartners.last, (code: 'maya', via: 'typed'));
       expect(backend.redeemedReferrals, isEmpty);
       expect(find.byKey(const Key('inviteFriendsSentBy')), findsOneWidget);
-      expect(find.text('Maya sent you to Casama.'), findsOneWidget);
+      expect(find.text('Maya sent you to RoliBot.'), findsOneWidget);
       expect(find.byKey(const Key('referralCodeField')), findsNothing);
     });
 

@@ -19,7 +19,7 @@ Credential _key(String id, ProviderId provider) => Credential(
   id: id,
   orgId: 'org',
   provider: provider,
-  label: id == casamaCloudCredentialId ? 'Casama Cloud' : 'Mine',
+  label: id == casamaCloudCredentialId ? 'RoliBot Cloud' : 'Mine',
   baseUrl: null,
   keyHint: null,
   lastTestedAt: null,
@@ -66,21 +66,21 @@ Widget _picker(FakeBackend backend, String credentialId) {
 }
 
 void main() {
-  testWidgets('Casama Cloud shows its model and does not open the list', (
+  testWidgets('RoliBot Cloud shows its model and does not open the list', (
     tester,
   ) async {
     final backend = FakeBackend()..billingEnabled = true;
     await tester.pumpWidget(_picker(backend, casamaCloudCredentialId));
     await tester.pumpAndSettle();
     expect(find.text('DeepSeek: DeepSeek V4.1 Flash 1017'), findsOneWidget);
-    expect(find.text('Casama chooses this model.'), findsOneWidget);
+    expect(find.text('RoliBot chooses this model.'), findsOneWidget);
     expect(find.text('anthropic/claude-sonnet-5.5'), findsNothing);
     await tester.tap(find.byKey(const Key('modelPicker')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('modelSearch')), findsNothing);
   });
 
-  testWidgets('Casama Cloud locks a workspace key too', (tester) async {
+  testWidgets('RoliBot Cloud locks a workspace key too', (tester) async {
     final backend = FakeBackend()..billingEnabled = true;
     await tester.pumpWidget(_picker(backend, 'cred'));
     await tester.pumpAndSettle();
@@ -99,7 +99,7 @@ void main() {
     expect(find.byKey(const Key('modelSearch')), findsOneWidget);
   });
 
-  testWidgets('Casama Cloud\'s keys page offers only search, maps and data keys', (tester) async {
+  testWidgets('RoliBot Cloud\'s keys page offers only search, maps and data keys', (tester) async {
     final backend = FakeBackend()..billingEnabled = true;
     await tester.pumpWidget(
       ProviderScope(
@@ -123,7 +123,7 @@ void main() {
     expect(find.text('Brave Search'), findsOneWidget);
   });
 
-  testWidgets('without billing, Casama\'s key alone fixes the model too', (tester) async {
+  testWidgets('without billing, RoliBot\'s key alone fixes the model too', (tester) async {
     final backend = _KeysBackend([
       _key(casamaCloudCredentialId, ProviderId.openrouter),
       _key('brave', ProviderId.braveSearch),
@@ -133,14 +133,14 @@ void main() {
     expect(find.text('fixed: true'), findsOneWidget);
   });
 
-  testWidgets('a chat key of your own next to Casama\'s keeps the choice', (tester) async {
+  testWidgets('a chat key of your own next to RoliBot\'s keeps the choice', (tester) async {
     final backend = FakeBackend()..extraCredentials = [_key(casamaCloudCredentialId, ProviderId.openrouter)];
     await tester.pumpWidget(_fixed(backend));
     await tester.pumpAndSettle();
     expect(find.text('fixed: false'), findsOneWidget);
   });
 
-  testWidgets('without billing, Casama\'s key still shows its model, locked', (tester) async {
+  testWidgets('without billing, RoliBot\'s key still shows its model, locked', (tester) async {
     final backend = FakeBackend();
     await tester.pumpWidget(_picker(backend, casamaCloudCredentialId));
     await tester.pumpAndSettle();

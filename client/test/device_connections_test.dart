@@ -271,7 +271,7 @@ void main() {
     createdAt: DateTime(2026),
   );
 
-  testWidgets('browsers paired in Casama for Chrome show with their bots, and unpair', (tester) async {
+  testWidgets('browsers paired in RoliBot for Chrome show with their bots, and unpair', (tester) async {
     await setSize(tester, const Size(500, 1400));
     final backend = FakeBackend();
     backend.browsers.add(chrome(id: 'b1000000-0000-4000-8000-000000000001', bots: const ['bot-1']));
@@ -301,17 +301,17 @@ void main() {
     expect(find.byKey(const Key('chromeNotPaired')), findsNothing);
   });
 
-  testWidgets('no Chrome paired: a row says Casama for Chrome is not paired and how to pair it (A4)', (tester) async {
+  testWidgets('no Chrome paired: a row says RoliBot for Chrome is not paired and how to pair it (A4)', (tester) async {
     await setSize(tester, const Size(500, 1400));
     final backend = FakeBackend();
     await tester.pumpWidget(harness(backend, const DeviceConnectionsScreen(), overrides: [deviceCollectorProvider.overrideWithValue(FakeCollector()), deviceTriggerPlatformProvider.overrideWithValue(FakeTriggers())]));
     await tester.pumpAndSettle();
-    expect(find.text('Casama for Chrome: not paired'), findsOneWidget);
+    expect(find.text('RoliBot for Chrome: not paired'), findsOneWidget);
     expect(find.textContaining('Let bots use this browser'), findsOneWidget);
     expect(find.byKey(const Key('unpairBrowser-b1000000-0000-4000-8000-000000000001')), findsNothing);
   });
 
-  testWidgets('bots allowed to ask Casama for Chrome show, and can be stopped (D-323 E2)', (tester) async {
+  testWidgets('bots allowed to ask RoliBot for Chrome show, and can be stopped (D-323 E2)', (tester) async {
     await setSize(tester, const Size(500, 1400));
     final backend = FakeBackend();
     backend.grants.add(DeviceGrant(botId: botId, botName: 'Pal', kind: DeviceKind.browserTab, createdAt: DateTime(2026)));

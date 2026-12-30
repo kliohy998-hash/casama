@@ -16,7 +16,7 @@ void main() {
     expect(find.text('screen'), findsOneWidget);
   });
 
-  testWidgets('on Casama Cloud the banner says why and offers support', (tester) async {
+  testWidgets('on RoliBot Cloud the banner says why and offers support', (tester) async {
     await setSize(tester, const Size(500, 900));
     final prev = Telemetry.serverKind;
     Telemetry.serverKind = 'cloud';
@@ -24,7 +24,7 @@ void main() {
     final backend = FakeBackend()..orgSuspended = true;
     await tester.pumpWidget(harness(backend, const HomeShell(location: '/settings/privacy', child: Text('screen'))));
     await tester.pumpAndSettle();
-    expect(find.textContaining("broke Casama's terms of use"), findsOneWidget);
+    expect(find.textContaining("broke RoliBot's terms of use"), findsOneWidget);
     expect(find.byKey(const Key('suspendedBannerSupport')), findsOneWidget);
     expect(find.textContaining('whoever runs this server'), findsNothing);
   });

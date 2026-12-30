@@ -199,7 +199,7 @@ void main() {
       await settleSome(tester);
       device.end(DeviceDictationEnd.failed);
       await settleSome(tester);
-      expect(find.textContaining('back on Casama'), findsOneWidget);
+      expect(find.textContaining('back on RoliBot'), findsOneWidget);
       ScaffoldMessenger.of(tester.element(find.byType(ChatScreen))).hideCurrentSnackBar();
       await settleSome(tester);
       await tapMic(tester);

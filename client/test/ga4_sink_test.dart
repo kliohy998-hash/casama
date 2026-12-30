@@ -195,7 +195,7 @@ void main() {
       expect(events.map((e) => e.name), ['paywall_view', 'view_item_list']);
       expect(events.last.params, {
         'item_list_id': 'paywall',
-        'item_list_name': 'Casama plans',
+        'item_list_name': 'RoliBot plans',
         'event_source': 'limit',
         'paywall_kind': 'regular',
         'default_plan': 'pro',
@@ -208,7 +208,7 @@ void main() {
       expect(events.map((e) => e.name), ['paywall_plan_select', 'select_item']);
       expect(events.last.params, {
         'item_list_id': 'paywall',
-        'item_list_name': 'Casama plans',
+        'item_list_name': 'RoliBot plans',
         'plan': 'pro_yearly',
         'interval': 'year',
       });

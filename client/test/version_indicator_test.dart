@@ -11,7 +11,7 @@ import 'fake_backend.dart';
 void main() {
   testWidgets('Settings ends with the version and build; a tap copies it', (tester) async {
     SharedPreferences.setMockInitialValues({});
-    PackageInfo.setMockInitialValues(appName: 'Casama', packageName: 'ai.casama.app', version: '0.8.0', buildNumber: '8', buildSignature: '');
+    PackageInfo.setMockInitialValues(appName: 'RoliBot', packageName: 'ai.casama.app', version: '0.8.0', buildNumber: '8', buildSignature: '');
     String? copied;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
       if (call.method == 'Clipboard.setData') copied = (call.arguments as Map)['text'] as String?;
@@ -21,12 +21,12 @@ void main() {
     await setSize(tester, const Size(430, 4200));
     await tester.pumpWidget(harness(FakeBackend(), const SettingsScreen()));
     await tester.pumpAndSettle();
-    // "Casama", not the package name, and the build number in brackets.
-    expect(find.text('Casama 0.8.0 (8)'), findsOneWidget);
+    // "RoliBot", not the package name, and the build number in brackets.
+    expect(find.text('RoliBot 0.8.0 (8)'), findsOneWidget);
     await tester.ensureVisible(find.byKey(const Key('appVersion')));
     await tester.tap(find.byKey(const Key('appVersion')));
     await tester.pumpAndSettle();
-    expect(copied, 'Casama 0.8.0 (8)');
+    expect(copied, 'RoliBot 0.8.0 (8)');
     expect(find.text('Copied'), findsOneWidget);
   });
 }

@@ -41,7 +41,7 @@ Widget _app(
 
 void main() {
   testWidgets(
-    'the Help page offers Casama Help, a person, the guides and copyable ids',
+    'the Help page offers RoliBot Help, a person, the guides and copyable ids',
     (tester) async {
       // Tall enough for the ids under the Community group (D-577).
       await setSize(tester, const Size(800, 2000));
@@ -52,7 +52,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('supportAssistantCard')), findsOneWidget);
-      // When Casama Help is on, people go through the AI first instead of bypassing to email.
+      // When RoliBot Help is on, people go through the AI first instead of bypassing to email.
       expect(find.byKey(const Key('supportContact')), findsNothing);
 
       await tester.tap(find.byKey(const Key('supportDocs')));
@@ -75,18 +75,18 @@ void main() {
       await tester.tap(find.byKey(const Key('supportCopyAll')));
       await tester.pumpAndSettle();
       expect(copied, contains('Account ID: me'));
-      expect(copied, contains('App: Casama'));
+      expect(copied, contains('App: RoliBot'));
     },
   );
 
-  testWidgets('Rate Casama shows on the phone apps, not on desktop builds (D-460)', (
+  testWidgets('Rate RoliBot shows on the phone apps, not on desktop builds (D-460)', (
     tester,
   ) async {
     await setSize(tester, const Size(800, 1400));
     await tester.pumpWidget(_app(FakeBackend(), const SupportScreen()));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('supportRate')), findsOneWidget);
-    expect(find.text('Rate Casama'), findsOneWidget);
+    expect(find.text('Rate RoliBot'), findsOneWidget);
 
     debugDefaultTargetPlatformOverride = TargetPlatform.windows;
     addTearDown(() => debugDefaultTargetPlatformOverride = null);
@@ -97,7 +97,7 @@ void main() {
 
   for (final cloud in [true, false]) {
     testWidgets(
-      'Community: GitHub, Discord, ideas and status, on ${cloud ? 'Casama Cloud' : 'any other server'} too (D-577)',
+      'Community: GitHub, Discord, ideas and status, on ${cloud ? 'RoliBot Cloud' : 'any other server'} too (D-577)',
       (tester) async {
         await setSize(tester, const Size(800, 1400));
         final launched = <Uri>[];
@@ -112,7 +112,7 @@ void main() {
         expect(find.text('Community'), findsOneWidget);
         expect(
           find.text(
-            "Casama is open source. If it's useful to you, a star on GitHub helps other people find it.",
+            "RoliBot is open source. If it's useful to you, a star on GitHub helps other people find it.",
           ),
           findsOneWidget,
         );
@@ -146,7 +146,7 @@ void main() {
     debugDefaultTargetPlatformOverride = null;
   });
 
-  testWidgets('Casama\'s own ideas board shows once, under Community', (tester) async {
+  testWidgets('RoliBot\'s own ideas board shows once, under Community', (tester) async {
     await setSize(tester, const Size(800, 1400));
     final backend = FakeBackend()
       ..support = SupportConfig(
@@ -175,7 +175,7 @@ void main() {
   });
 
   testWidgets(
-    'Casama Help answers with sources, then hands off to a person with the conversation',
+    'RoliBot Help answers with sources, then hands off to a person with the conversation',
     (tester) async {
       await setSize(tester, const Size(800, 1200));
       final backend = FakeBackend();
@@ -196,7 +196,7 @@ void main() {
       );
       await tester.pumpWidget(_app(backend, const SupportChatScreen()));
       await tester.pumpAndSettle();
-      // Header email button appears only after chatting with Casama Help.
+      // Header email button appears only after chatting with RoliBot Help.
       expect(find.byKey(const Key('supportChatEmail')), findsNothing);
       await tester.tap(find.byKey(const Key('supportStarter-0')));
       await tester.pumpAndSettle();
@@ -351,7 +351,7 @@ void main() {
       expect(uri.scheme, 'mailto');
       expect(uri.path, 'support@casama.ai');
       final query = Uri.decodeComponent(uri.query);
-      expect(query, contains("subject=Casama: Something's not working"));
+      expect(query, contains("subject=RoliBot: Something's not working"));
       expect(query, contains('The app froze'));
       expect(query, contains('Account ID: me'));
       expect(query, isNot(contains('+')));
@@ -359,7 +359,7 @@ void main() {
   );
 
   testWidgets(
-    'Casama Help sends features: [places], renders up to 2 deduplicated Go to chips before sources, and pushes over Help with Back preserved',
+    'RoliBot Help sends features: [places], renders up to 2 deduplicated Go to chips before sources, and pushes over Help with Back preserved',
     (tester) async {
       await setSize(tester, const Size(800, 1200));
       final backend = FakeBackend();

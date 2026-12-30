@@ -5,7 +5,7 @@ import 'package:casama/features/workspaces/spaces.dart';
 import 'app_test.dart' show harness, setSize;
 import 'fake_backend.dart';
 
-/// Casama for Chrome's workspace switches (D-323 G9).
+/// RoliBot for Chrome's workspace switches (D-323 G9).
 void main() {
   testWidgets(
     'admins turn off bots in members\' browsers, and the extension with it',
@@ -16,7 +16,7 @@ void main() {
         harness(backend, const Scaffold(body: ChromeSwitches(orgId: orgId))),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Casama for Chrome'), findsOneWidget);
+      expect(find.text('RoliBot for Chrome'), findsOneWidget);
       expect(find.text("Bots in Members' Browsers"), findsOneWidget);
       await tester.tap(find.byKey(const Key('chromeActSwitch')));
       await tester.pumpAndSettle();

@@ -27,10 +27,10 @@ import 'app_test.dart' show harness, setSize;
 import 'fake_backend.dart';
 import 'admin_test_helpers.dart';
 
-/// Casama Cloud's waitlist and invite gate in the app (D-427, WAITLIST-PLAN Phase 2).
+/// RoliBot Cloud's waitlist and invite gate in the app (D-427, WAITLIST-PLAN Phase 2).
 
 const _refusal =
-    'Casama Cloud is invite-only for now. Join the waitlist or enter an invite code at casama.ai/waitlist.';
+    'RoliBot Cloud is invite-only for now. Join the waitlist or enter an invite code at casama.ai/waitlist.';
 
 /// A server whose Auth refuses new accounts, as the gate's hook does.
 class _RefusingBackend extends FakeBackend {
@@ -81,7 +81,7 @@ void main() {
         await setSize(tester, const Size(500, 1100));
         await _openSignIn(tester, _gated());
         expect(
-          find.text('Casama Cloud is invite-only for now.'),
+          find.text('RoliBot Cloud is invite-only for now.'),
           findsOneWidget,
         );
         expect(find.byKey(const Key('joinWaitlist')), findsOneWidget);
@@ -106,7 +106,7 @@ void main() {
         ..signUpsByInvitation = true;
       await _openSignIn(tester, backend);
       expect(find.byKey(const Key('inviteGate')), findsNothing);
-      expect(find.text('Casama Cloud is invite-only for now.'), findsNothing);
+      expect(find.text('RoliBot Cloud is invite-only for now.'), findsNothing);
       await tester.tap(find.byKey(const Key('openSignIn')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('signUpsByInvitation')), findsOneWidget);
@@ -142,7 +142,7 @@ void main() {
     ) async {
       await setSize(tester, const Size(500, 1100));
       const waitlisted =
-          "Casama Cloud is invite-only for now. You're on the waitlist, and we'll email you when you're in. Have an invite code? Tap I Have an Invite.";
+          "RoliBot Cloud is invite-only for now. You're on the waitlist, and we'll email you when you're in. Have an invite code? Tap I Have an Invite.";
       final backend = _gated(
         _RefusingAppleBackend('ana@gmail.com', message: waitlisted),
       );
@@ -438,7 +438,7 @@ void main() {
       await tester.tap(find.byKey(const Key('referralAccept')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('haveInviteChoose')), findsOneWidget);
-      expect(find.text('Ana invited you to Casama'), findsOneWidget);
+      expect(find.text('Ana invited you to RoliBot'), findsOneWidget);
     },
   );
 

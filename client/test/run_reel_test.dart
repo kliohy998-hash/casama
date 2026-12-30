@@ -234,7 +234,7 @@ void main() {
       await tester.pump();
       expect(shared?.fileNameOverrides, ['casama-replay.mp4']);
       expect(shared?.files?.single.mimeType, 'video/mp4');
-      expect(shared?.text, contains('Watch Ava do it in Casama'));
+      expect(shared?.text, contains('Watch Ava do it in RoliBot'));
       expect(events.lastWhere((e) => e.$1 == 'share_result').$2, {'kind': 'run_reel', 'place': 'run_end', 'status': 'success', 'target': 'whatsapp'});
       await tester.pump(const Duration(seconds: 1));
     });

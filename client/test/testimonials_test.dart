@@ -351,7 +351,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(
         find.text(
-          'You can quote this on casama.ai and in the app as a Casama user',
+          'You can quote this on casama.ai and in the app as a RoliBot user',
         ),
         findsOneWidget,
       );

@@ -27,7 +27,7 @@ IslandItem item(
 void main() {
   test('an empty tray says nothing is going on', () {
     expect(trayEntries(const [], l10n).single.label, 'No bot is working right now');
-    expect(trayTooltip(const [], l10n), 'Casama');
+    expect(trayTooltip(const [], l10n), 'RoliBot');
     expect(trayTitle(const [], l10n), isNull);
   });
 

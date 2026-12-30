@@ -400,7 +400,7 @@ void main() {
     expect(tester.widget<LinearProgressIndicator>(find.byKey(const Key('setupServerBar'))).value, 0.5);
     for (final line in [
       '==> Generating secrets',
-      '==> Pulling Casama images (ghcr.io, abc)',
+      '==> Pulling RoliBot images (ghcr.io, abc)',
       'Image ghcr.io/stackwares/casama/server:abc Pulling',
       'Image ghcr.io/stackwares/casama/turn:abc Pulling',
       'Image ghcr.io/stackwares/casama/turn:abc Pulled',
@@ -413,12 +413,12 @@ void main() {
     t.manager.run!.add(const LocalServerProgress(LocalServerStep.installing, detail: '==> Starting the stack'));
     await settle(tester);
     expect(find.text('1 of 2 downloaded so far'), findsNothing);
-    expect(find.text('Keep Casama open until this finishes.'), findsOneWidget);
+    expect(find.text('Keep RoliBot open until this finishes.'), findsOneWidget);
     // The installer's own lines stay out of sight until asked for.
     expect(find.byKey(const Key('setupLog')), findsNothing);
     await tester.tap(find.byKey(const Key('setupDetails')));
     await settle(tester);
-    expect(find.textContaining('Pulling Casama images'), findsOneWidget);
+    expect(find.textContaining('Pulling RoliBot images'), findsOneWidget);
 
     t.manager.run!.add(const LocalServerProgress(LocalServerStep.ready, detail: 'http://localhost:8080'));
     await settle(tester);

@@ -1,5 +1,5 @@
-// Casama Cloud models in the app (docs/SELFHOST-CLOUD-MODELS-PLAN.md §4, §7.2, §7.4, §9): the build
-// switch, the Casama Cloud row on the Models screen, the turn-on flow (sign in, who pays, plan,
+// RoliBot Cloud models in the app (docs/SELFHOST-CLOUD-MODELS-PLAN.md §4, §7.2, §7.4, §9): the build
+// switch, the RoliBot Cloud row on the Models screen, the turn-on flow (sign in, who pays, plan,
 // connect, review, done), living with it (usage, the 80% warning, every §9 stop with its action,
 // the members' notice, memory catching up, the admin's policy, turn off), and paying in the right
 // place (store purchases as the Cloud workspace, then anonymous; web checkout watched).
@@ -92,7 +92,7 @@ void main() {
         await tester.pumpWidget(rig.wrap(const ModelKeysScreen()));
         await settle(tester);
         expect(find.byKey(const Key('shCloudRow')), findsNothing);
-        expect(find.text('Casama Cloud'), findsNothing);
+        expect(find.text('RoliBot Cloud'), findsNothing);
         final container = ProviderScope.containerOf(
           tester.element(find.byType(ModelKeysScreen)),
         );
@@ -154,7 +154,7 @@ void main() {
     });
   });
 
-  group('the Casama Cloud row', () {
+  group('the RoliBot Cloud row', () {
     testWidgets('admins see the pitch and Turn On at the top of Models', (
       tester,
     ) async {
@@ -165,7 +165,7 @@ void main() {
       expect(find.byKey(const Key('shCloudRow')), findsOneWidget);
       expect(
         find.text(
-          "Casama's models, no keys to manage. Paid by a Casama Cloud plan.",
+          "RoliBot's models, no keys to manage. Paid by a RoliBot Cloud plan.",
         ),
         findsOneWidget,
       );
@@ -196,9 +196,9 @@ void main() {
       );
       await tester.pumpWidget(rig.wrap(const ModelKeysScreen()));
       await settle(tester);
-      expect(find.text('Casama Cloud, paid by Oliver HQ'), findsOneWidget);
+      expect(find.text('RoliBot Cloud, paid by Oliver HQ'), findsOneWidget);
       expect(
-        find.text('Casama Cloud needs a plan on Oliver HQ.'),
+        find.text('RoliBot Cloud needs a plan on Oliver HQ.'),
         findsOneWidget,
       );
     });
@@ -213,21 +213,21 @@ void main() {
           'out of usage': (
             connectedState(status: proStatus(includedUsed: 20)),
             CloudStop.outOfCredits,
-            'Casama Cloud is out of usage for this month.',
+            'RoliBot Cloud is out of usage for this month.',
             CloudAction.topUp,
             CloudAction.askAdmin,
           ),
           'out of credits (refused)': (
             connectedState(status: proStatus(modelsAllowed: false)),
             CloudStop.outOfCredits,
-            'Casama Cloud is out of usage for this month.',
+            'RoliBot Cloud is out of usage for this month.',
             CloudAction.topUp,
             CloudAction.askAdmin,
           ),
           'daily cap': (
             connectedState(status: proStatus(todaySpend: 5)),
             CloudStop.dailyCap,
-            "Today's Casama Cloud limit is used up. It resets at",
+            "Today's RoliBot Cloud limit is used up. It resets at",
             CloudAction.useOwnKey,
             CloudAction.askAdmin,
           ),
@@ -236,7 +236,7 @@ void main() {
               status: proStatus(modelsAllowed: false, paid: false),
             ),
             CloudStop.planRequired,
-            'Casama Cloud needs a plan on Oliver HQ.',
+            'RoliBot Cloud needs a plan on Oliver HQ.',
             CloudAction.seePlans,
             CloudAction.askAdmin,
           ),
@@ -249,7 +249,7 @@ void main() {
               ),
             ),
             CloudStop.planEnded,
-            'The Casama Cloud plan on Oliver HQ ended.',
+            'The RoliBot Cloud plan on Oliver HQ ended.',
             CloudAction.renew,
             CloudAction.askAdmin,
           ),
@@ -262,28 +262,28 @@ void main() {
               ),
             ),
             CloudStop.seatsRequired,
-            "The plan on Oliver HQ doesn't cover everyone using Casama Cloud here.",
+            "The plan on Oliver HQ doesn't cover everyone using RoliBot Cloud here.",
             CloudAction.seePlans,
             CloudAction.askAdmin,
           ),
           'member over their limit': (
             connectedState(me: const CloudMe(todayUsd: 1, limitUsd: 1)),
             CloudStop.memberLimit,
-            "You've reached today's Casama Cloud limit on this server.",
+            "You've reached today's RoliBot Cloud limit on this server.",
             CloudAction.askAdmin,
             CloudAction.askAdmin,
           ),
           'member not allowed': (
             connectedState(me: const CloudMe(allowed: false)),
             CloudStop.memberNotAllowed,
-            "Your admin hasn't turned on Casama Cloud for you.",
+            "Your admin hasn't turned on RoliBot Cloud for you.",
             CloudAction.askAdmin,
             CloudAction.askAdmin,
           ),
           'key revoked': (
             connectedState(statusError: (code: 'key_revoked', message: 'x')),
             CloudStop.disconnected,
-            'Casama Cloud was disconnected from this server.',
+            'RoliBot Cloud was disconnected from this server.',
             CloudAction.reconnect,
             CloudAction.askAdmin,
           ),
@@ -292,7 +292,7 @@ void main() {
               statusError: (code: 'models_unavailable', message: 'x'),
             ),
             CloudStop.disconnected,
-            'Casama Cloud was disconnected from this server.',
+            'RoliBot Cloud was disconnected from this server.',
             CloudAction.reconnect,
             CloudAction.askAdmin,
           ),
@@ -301,7 +301,7 @@ void main() {
               statusError: (code: 'upstream_unreachable', message: 'x'),
             ),
             CloudStop.unreachable,
-            "Casama Cloud can't be reached right now. Trying again.",
+            "RoliBot Cloud can't be reached right now. Trying again.",
             CloudAction.useOwnKey,
             CloudAction.askAdmin,
           ),
@@ -499,7 +499,7 @@ void main() {
         await settle(tester);
         // Signed in already (kept session): no sheet. One workspace, picked and shown.
         expect(
-          find.text('Signed in to Casama Cloud as oliver@example.test'),
+          find.text('Signed in to RoliBot Cloud as oliver@example.test'),
           findsOneWidget,
         );
         expect(find.text('Oliver HQ'), findsOneWidget);
@@ -520,12 +520,12 @@ void main() {
         // Each bot from → to; the step down warns.
         expect(
           find.text(
-            'Claude Opus 5.5 (your Anthropic key) → deepseek-v4.1-flash (Casama Cloud)',
+            'Claude Opus 5.5 (your Anthropic key) → deepseek-v4.1-flash (RoliBot Cloud)',
           ),
           findsOneWidget,
         );
         expect(
-          find.text('No working key → deepseek-v4.1-flash (Casama Cloud)'),
+          find.text('No working key → deepseek-v4.1-flash (RoliBot Cloud)'),
           findsOneWidget,
         );
         // Default: only bots without a working key (Bo), so Ada's step-down note isn't shown yet.
@@ -921,7 +921,7 @@ void main() {
         expect(find.text('\$3.00 in credits'), findsOneWidget);
         expect(find.text('You today: \$0.20 of \$1.00'), findsOneWidget);
         expect(
-          find.textContaining('At the price Casama Cloud charges'),
+          find.textContaining('At the price RoliBot Cloud charges'),
           findsOneWidget,
         );
         expect(find.byKey(const Key('shCloudTurnOff')), findsOneWidget);
@@ -951,7 +951,7 @@ void main() {
       await tester.pumpWidget(rig.wrap(const CloudModelsScreen()));
       await settle(tester);
       expect(
-        find.text("Casama Cloud has used 80% of this month's included usage."),
+        find.text("RoliBot Cloud has used 80% of this month's included usage."),
         findsOneWidget,
       );
       expect(find.byKey(const Key('shCloudAction-topUp')), findsOneWidget);
@@ -1032,7 +1032,7 @@ void main() {
     });
 
     testWidgets(
-      'a bot on Casama Cloud shows "Casama Cloud" and who pays, nothing to pick',
+      'a bot on RoliBot Cloud shows "RoliBot Cloud" and who pays, nothing to pick',
       (tester) async {
         await setSize(tester, const Size(900, 800));
         final rig = _Rig(state: connectedState());
@@ -1040,7 +1040,7 @@ void main() {
           rig.wrap(const Scaffold(body: CloudModelChip())),
         );
         await settle(tester);
-        expect(find.text('Casama Cloud'), findsOneWidget);
+        expect(find.text('RoliBot Cloud'), findsOneWidget);
         expect(find.text('Paid by Oliver HQ'), findsOneWidget);
       },
     );
@@ -1054,7 +1054,7 @@ void main() {
       await settle(tester);
       expect(
         find.text(
-          'Messages to the model now pass through Casama Cloud, paid by Oliver HQ.',
+          'Messages to the model now pass through RoliBot Cloud, paid by Oliver HQ.',
         ),
         findsOneWidget,
       );
@@ -1190,7 +1190,7 @@ void main() {
           base(
             statusError: {
               'code': 'upstream_unreachable',
-              'message': "Casama Cloud can't be reached right now. Trying again.",
+              'message': "RoliBot Cloud can't be reached right now. Trying again.",
             },
           ),
         );
@@ -1207,7 +1207,7 @@ void main() {
       },
     );
 
-    test('the virtual credential is not Casama Cloud\'s own key', () {
+    test('the virtual credential is not RoliBot Cloud\'s own key', () {
       expect(casamaCloudModelsCredentialId, isNot(casamaCloudCredentialId));
     });
   });

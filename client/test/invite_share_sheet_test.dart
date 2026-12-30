@@ -109,7 +109,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Send Your Invite'), findsOneWidget);
     expect(find.text('For Maya. Pick how to send it.'), findsOneWidget);
-    expect(find.text("Maya, you're invited to Casama"), findsOneWidget);
+    expect(find.text("Maya, you're invited to RoliBot"), findsOneWidget);
     expect(
       find.text('And \$2 of free usage after the first chat'),
       findsOneWidget,
@@ -186,7 +186,7 @@ void main() {
       final context = await open(tester);
       showInviteShareSheet(context, _referral(), InvitePlace.settings);
       await tester.pumpAndSettle();
-      expect(find.text("You're invited to Casama"), findsOneWidget);
+      expect(find.text("You're invited to RoliBot"), findsOneWidget);
       await tester.tap(find.byKey(const Key('inviteSendMore')));
       await tester.pumpAndSettle();
       expect(shared.single.text, contains('https://casama.ai/i/K7M2QX'));
@@ -359,7 +359,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(
       find.text(
-        "Casama can't see your contacts. You can allow it in Settings.",
+        "RoliBot can't see your contacts. You can allow it in Settings.",
       ),
       findsOneWidget,
     );
@@ -381,7 +381,7 @@ void main() {
       expect(art, isNotNull, reason: 'the story art is bundled');
       return renderInviteStory(
         art: art,
-        headline: 'Maya, I saved you a Casama invite',
+        headline: 'Maya, I saved you a RoliBot invite',
         link: 'https://casama.ai/i/K7M2QX?to=Maya',
         code: 'K7M2QX',
         scan: 'Scan to join',
@@ -392,7 +392,7 @@ void main() {
     // Without the art, a gradient stands in.
     final plain = await tester.runAsync(
       () => renderInviteStory(
-        headline: 'I saved you a Casama invite',
+        headline: 'I saved you a RoliBot invite',
         link: 'https://casama.ai/i/K7M2QX',
         code: 'K7M2QX',
         scan: 'Scan to join',
@@ -451,7 +451,7 @@ void main() {
     },
   );
 
-  testWidgets('Made with Casama adds a slim strip under the card picture', (
+  testWidgets('Made with RoliBot adds a slim strip under the card picture', (
     tester,
   ) async {
     final png = await tester.runAsync(() async {
@@ -463,7 +463,7 @@ void main() {
       final card = await recorder.endRecording().toImage(900, 600);
       return withMadeWithCasama(
         card,
-        label: 'Made with Casama',
+        label: 'Made with RoliBot',
         link: 'casama.ai/i/K7M2QX',
       );
     });

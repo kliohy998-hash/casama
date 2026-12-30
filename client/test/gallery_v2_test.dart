@@ -42,7 +42,7 @@ GalleryItem _item(
   id: id,
   type: type,
   name: name ?? id,
-  authorName: 'Casama',
+  authorName: 'RoliBot',
   license: 'CC0-1.0',
   tags: tags,
   description: description,
@@ -320,11 +320,11 @@ void main() {
         );
         expect(find.byKey(const Key('galleryAccess')), findsOneWidget);
         expect(find.text('Reads: email, calendar'), findsOneWidget);
-        expect(find.text('Made by Casama'), findsOneWidget);
+        expect(find.text('Made by RoliBot'), findsOneWidget);
       },
     );
 
-    testWidgets('an empty search offers a request and asking Casama', (
+    testWidgets('an empty search offers a request and asking RoliBot', (
       tester,
     ) async {
       final backend = FakeBackend()..galleryItems = [_brief];

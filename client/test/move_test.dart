@@ -1,5 +1,5 @@
 // Moving a workspace between servers (docs/SELFHOST-CLOUD-MODELS-PLAN.md §4.4, §4.5, §7.5): the
-// Settings entry behind its switch, where it goes (Casama Cloud, my own server, bring one here),
+// Settings entry behind its switch, where it goes (RoliBot Cloud, my own server, bring one here),
 // the check, the progress that resumes, the after checklist with the subscription reminder, and
 // the "This workspace moved" screen.
 import 'package:casama/core/backend.dart' show ChatMessageView;
@@ -213,8 +213,8 @@ void main() {
       );
       await settle(tester);
       expect(find.byKey(const Key('settingsMove')), findsOneWidget);
-      // This server isn't Casama Cloud: the move goes there.
-      expect(find.text('Move to Casama Cloud'), findsOneWidget);
+      // This server isn't RoliBot Cloud: the move goes there.
+      expect(find.text('Move to RoliBot Cloud'), findsOneWidget);
 
       debugMoveOn = false;
       await tester.pumpWidget(
@@ -241,7 +241,7 @@ void main() {
   );
 
   testWidgets(
-    'moving to Casama Cloud: sign in, pick a new workspace there, then the check',
+    'moving to RoliBot Cloud: sign in, pick a new workspace there, then the check',
     (tester) async {
       await setSize(tester, const Size(500, 1400));
       final api = FakeMoveApi();
@@ -366,7 +366,7 @@ void main() {
         expect(find.textContaining('about 3 minutes'), findsOneWidget);
         expect(find.textContaining('Gmail'), findsOneWidget);
         expect(find.text('1 person gets an email invite'), findsOneWidget);
-        expect(find.text('To Casama Cloud'), findsOneWidget);
+        expect(find.text('To RoliBot Cloud'), findsOneWidget);
         await tester.tap(find.byKey(const Key('moveBringKeys')));
         await tester.pump();
         expect(
@@ -489,7 +489,7 @@ void main() {
         );
         expect(
           find.text(
-            'Connect Casama Cloud models in Settings, or pick another model, for 2 bots',
+            'Connect RoliBot Cloud models in Settings, or pick another model, for 2 bots',
           ),
           findsOneWidget,
         );
@@ -570,7 +570,7 @@ void main() {
       );
       await settle(tester);
       expect(
-        find.textContaining('Casama Cloud plan keeps renewing'),
+        find.textContaining('RoliBot Cloud plan keeps renewing'),
         findsOneWidget,
       );
       expect(find.byKey(const Key('moveManagePlan')), findsOneWidget);

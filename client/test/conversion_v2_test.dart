@@ -209,7 +209,7 @@ void main() {
     );
     expect(facts.any((f) => f.contains('0 computer hours')), isFalse);
     expect(facts, contains('AI image creation & editing'));
-    expect(facts, contains('Casama Pages, slides & file tools'));
+    expect(facts, contains('RoliBot Pages, slides & file tools'));
     expect(isZeroDecimalCurrency('JPY'), isTrue);
     expect(isZeroDecimalCurrency('KRW'), isTrue);
     expect(isZeroDecimalCurrency('USD'), isFalse);
@@ -384,7 +384,7 @@ void main() {
     expect(find.text('Create & Edit Studio'), findsOneWidget);
     await tester.tap(find.text('Build a Website Page'));
     await tester.pumpAndSettle();
-    expect(asked, contains('Casama Page'));
+    expect(asked, contains('RoliBot Page'));
   });
 
   testWidgets('GuestPreviewSheet renders assistant replies as Markdown, not raw syntax', (tester) async {
@@ -396,7 +396,7 @@ void main() {
       (role: 'user', text: 'Plan my *morning*'),
       (
         role: 'assistant',
-        text: '### Morning Plan\n\n- **9:00 AM**: Ship `v1` fix\n- Check [Casama](https://casama.ai)',
+        text: '### Morning Plan\n\n- **9:00 AM**: Ship `v1` fix\n- Check [RoliBot](https://casama.ai)',
       ),
     ]);
 

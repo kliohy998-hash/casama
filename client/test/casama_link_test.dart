@@ -1,4 +1,4 @@
-// Casama Link in the app (D-296): the QR code that signs another device in, scanning one on a
+// RoliBot Link in the app (D-296): the QR code that signs another device in, scanning one on a
 // phone, the page that links a server to a workspace, and a self-hosted server's own remote access.
 import 'dart:async';
 import 'dart:io';
@@ -74,7 +74,7 @@ RemoteAccessStatus status(
   problem: problem,
   connections: state == 'online' ? 4 : 0,
   checkedAt: DateTime(2026, 11, 14),
-  // A linked server with no Firebase key of its own pushes through Casama Cloud.
+  // A linked server with no Firebase key of its own pushes through RoliBot Cloud.
   push: on || linked ? 'relay' : 'off',
   privateNotifications: false,
   invites: invites,
@@ -230,7 +230,7 @@ void main() {
 
     test('anything else is not a sign-in code', () {
       for (final other in [
-        'otpauth://totp/Casama:me?secret=ABC',
+        'otpauth://totp/RoliBot:me?secret=ABC',
         'https://casama.ai/i/friend',
         'https://casama.ai/pair',
         'https://casama.ai/pair#s=https%3A%2F%2Fhome.example&c=short',
@@ -284,7 +284,7 @@ void main() {
     });
 
     testWidgets(
-      'a server only this computer reaches offers Casama Link, not a useless code',
+      'a server only this computer reaches offers RoliBot Link, not a useless code',
       (tester) async {
         await setSize(tester, const Size(500, 900));
         final backend = FakeBackend()
@@ -455,7 +455,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(
-        find.text('Home Mac wants to connect to your Casama Cloud account.'),
+        find.text('Home Mac wants to connect to your RoliBot Cloud account.'),
         findsOneWidget,
       );
       expect(find.text('K7QM-2XFD'), findsOneWidget);
@@ -552,7 +552,7 @@ void main() {
           find.textContaining('an address your phone can reach from anywhere'),
           findsOneWidget,
         );
-        expect(find.textContaining('never through Casama'), findsOneWidget);
+        expect(find.textContaining('never through RoliBot'), findsOneWidget);
         expect(
           find.textContaining('New sign-ups close while it is on'),
           findsOneWidget,
@@ -782,7 +782,7 @@ void main() {
         expect(find.textContaining('Included in your plan'), findsOneWidget);
         expect(find.textContaining('Comes with Plus and up'), findsNothing);
 
-        // Not known (an older Casama Cloud), or a word this app doesn't know: nothing is claimed.
+        // Not known (an older RoliBot Cloud), or a word this app doesn't know: nothing is claimed.
         for (final other in [null, 'something_new']) {
           backend.remoteAccessStatus = status('online', liveView: other);
           await tester.tap(find.byKey(const Key('linkCheck')));
@@ -961,7 +961,7 @@ void main() {
       isFalse,
     );
     expect(tunnelSaysOffline(TimeoutException('slow'), mine), isFalse);
-    // Casama Cloud has no computer of the person's to wake.
+    // RoliBot Cloud has no computer of the person's to wake.
     expect(tunnelSaysOffline(answered(530), 'https://api.casama.ai'), isFalse);
   });
 }

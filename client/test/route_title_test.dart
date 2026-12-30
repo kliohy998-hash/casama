@@ -47,26 +47,26 @@ void main() {
     String title() => tester.widget<Title>(find.byKey(const Key('routeTitle'))).title;
 
     await settle();
-    expect(title(), 'Chats · Casama');
+    expect(title(), 'Chats · RoliBot');
     router.go('/settings');
     await settle();
-    expect(title(), 'Settings · Casama');
+    expect(title(), 'Settings · RoliBot');
     router.go('/bots/$botId/chat');
     await settle();
-    expect(title(), 'Ada · Casama');
+    expect(title(), 'Ada · RoliBot');
     router.go('/bots/$botId/memory');
     await settle();
-    expect(title(), 'Memory · Ada · Casama');
+    expect(title(), 'Memory · Ada · RoliBot');
     router.go('/settings/skills');
     await settle();
-    expect(title(), 'Skills · Casama');
+    expect(title(), 'Skills · RoliBot');
     // Pushed pages aren't in the URL; the tab follows them anyway.
     unawaited(router.push('/settings/skills/catalog'));
     await settle();
-    expect(title(), 'Skill catalog · Casama');
+    expect(title(), 'Skill catalog · RoliBot');
     router.pop();
     await settle();
-    expect(title(), 'Skills · Casama');
+    expect(title(), 'Skills · RoliBot');
 
     // Every page in the router has a title of its own, except the ones that only pass through.
     final l10n = AppLocalizationsEn();
@@ -87,9 +87,9 @@ void main() {
     expect(templates, contains('/bots/:botId/chat'));
     const passThrough = {'/welcome', '/joined/:orgId', '/run-routine/:ref'};
     for (final t in templates) {
-      expect(tabTitleFor(t, l10n) == 'Casama', passThrough.contains(t), reason: t);
+      expect(tabTitleFor(t, l10n) == 'RoliBot', passThrough.contains(t), reason: t);
     }
-    expect(tabTitleFor(null, l10n), 'Casama');
+    expect(tabTitleFor(null, l10n), 'RoliBot');
 
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(minutes: 1));

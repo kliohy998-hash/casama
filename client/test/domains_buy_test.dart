@@ -720,7 +720,7 @@ void main() {
         _routed(backend, '/settings/domains/d-1/records?name=bakery.com'),
       );
       await tester.pumpAndSettle();
-      expect(find.textContaining('Used by your Casama site'), findsOneWidget);
+      expect(find.textContaining('Used by your RoliBot site'), findsOneWidget);
       expect(find.byKey(const Key('dnsRecordDelete-r-site')), findsNothing);
       await tester.tap(find.byKey(const Key('dnsRecord-r-site')));
       await tester.pumpAndSettle();

@@ -8,7 +8,7 @@ import 'app_test.dart' show harness, setSize;
 import 'fake_backend.dart';
 
 void main() {
-  testWidgets('Watch the Casama Film sits in Settings and search finds it', (
+  testWidgets('Watch the RoliBot Film sits in Settings and search finds it', (
     tester,
   ) async {
     SharedPreferences.setMockInitialValues({});
@@ -16,7 +16,7 @@ void main() {
     await tester.pumpWidget(harness(FakeBackend(), const SettingsScreen()));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('settingsFilm')), findsOneWidget);
-    expect(find.text('Watch the Casama Film'), findsOneWidget);
+    expect(find.text('Watch the RoliBot Film'), findsOneWidget);
 
     await tester.enterText(find.byKey(const Key('settingsSearch')), 'trailer');
     await tester.pumpAndSettle();

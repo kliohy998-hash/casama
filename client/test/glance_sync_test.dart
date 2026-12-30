@@ -259,7 +259,7 @@ void main() {
 
   test('right after sign-in: a pass before the workspace is known does not hold back the first write', () async {
     // Build 103: the first pass found no workspace yet but still started the gap, so the glance
-    // came up to 15 s later and Gemini's functions said "Sign in to Casama first" meanwhile.
+    // came up to 15 s later and Gemini's functions said "Sign in to RoliBot first" meanwhile.
     final c = ProviderContainer(
       overrides: [
         backendProvider.overrideWithValue(backend),
@@ -296,7 +296,7 @@ void main() {
     final last = surface.published.last;
     expect(last.signedIn, isFalse);
     expect(last.glance, isNull);
-    expect(jsonDecode(last.words), containsPair('sign_in', 'Open Casama to sign in'));
+    expect(jsonDecode(last.words), containsPair('sign_in', 'Open RoliBot to sign in'));
     expect(surface.keys.last, isNull);
     expect(await WidgetKeyStore.load(), isNull);
     // Once is enough.

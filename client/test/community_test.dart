@@ -12,7 +12,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'fake_backend.dart';
 import 'package:casama/l10n/delegates.dart';
 
-/// Casama's open-source community in the app (D-577, docs/GITHUB-STARS-PLAN.md §5.3): the Cloud
+/// RoliBot's open-source community in the app (D-577, docs/GITHUB-STARS-PLAN.md §5.3): the Cloud
 /// ask's timing, its once-ever rule, and its seven days from the other asks, both ways.
 
 List<String> _days(int n) => [
@@ -241,7 +241,7 @@ void main() {
       },
     );
 
-    testWidgets('never off Casama Cloud, or when the server says no', (
+    testWidgets('never off RoliBot Cloud, or when the server says no', (
       tester,
     ) async {
       await pumpHost(tester);
@@ -312,8 +312,8 @@ void main() {
         );
         await tester.tap(find.text('open'));
         await tester.pumpAndSettle();
-        expect(find.text('CASAMA ON GITHUB'), findsOneWidget);
-        expect(find.text('Casama is open source'), findsOneWidget);
+        expect(find.text('ROLIBOT ON GITHUB'), findsOneWidget);
+        expect(find.text('RoliBot is open source'), findsOneWidget);
         expect(
           find.textContaining('a star there helps other people find it'),
           findsOneWidget,

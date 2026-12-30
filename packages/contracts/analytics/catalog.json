@@ -2709,7 +2709,7 @@
         "params": ["source", "paywall_kind", "default_plan", "default_period"],
         "set": {
           "item_list_id": "paywall",
-          "item_list_name": "Casama plans"
+          "item_list_name": "RoliBot plans"
         }
       }
     },
@@ -2735,7 +2735,7 @@
         "params": ["plan", "interval", "source"],
         "set": {
           "item_list_id": "paywall",
-          "item_list_name": "Casama plans"
+          "item_list_name": "RoliBot plans"
         }
       }
     },

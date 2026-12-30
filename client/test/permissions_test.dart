@@ -146,7 +146,7 @@ void main() {
       platform.states['screen_recording'] = 'granted';
       await reporter.report();
       await tester.pumpAndSettle();
-      expect(find.text('Restart Casama to finish'), findsOneWidget);
+      expect(find.text('Restart RoliBot to finish'), findsOneWidget);
       expect(tester.widget<FilledButton>(find.byKey(const Key('permContinue'))).onPressed, isNull);
       await tester.tap(find.byKey(const Key('permRestart-screen_recording')));
       await tester.pumpAndSettle();
@@ -240,7 +240,7 @@ void main() {
     setUpDevice();
     backend.permissionDevices.add(device(mac, 'MacBook Pro', 'macos', {}));
     await pumpCard(tester, request(mac, 'MacBook Pro', 'macos', ['teleport']));
-    expect(find.text('Update Casama to turn this on here'), findsOneWidget);
+    expect(find.text('Update RoliBot to turn this on here'), findsOneWidget);
     expect(find.byKey(const Key('permTurnOn-teleport')), findsNothing);
     await tester.pumpWidget(const SizedBox());
   });
@@ -360,14 +360,14 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('This was for iPad. Open Casama there to turn it on.'), findsOneWidget);
+      expect(find.text('This was for iPad. Open RoliBot there to turn it on.'), findsOneWidget);
       expect(platform.requested, isEmpty);
       await tester.pumpWidget(const SizedBox());
     });
   });
 
   group('the reporter', () {
-    test('sends the whole map to each of this device\'s refs, without Casama\'s own settings', () async {
+    test('sends the whole map to each of this device\'s refs, without RoliBot\'s own settings', () async {
       setUpDevice(states: {'accessibility': 'granted'}, refs: {mac, 'source:88888888-8888-4888-8888-888888888888'});
       await reporter.report();
       expect(backend.reportedPermissions.keys, unorderedEquals([mac, 'source:88888888-8888-4888-8888-888888888888']));

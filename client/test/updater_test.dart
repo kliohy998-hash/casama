@@ -12,7 +12,7 @@ import 'app_test.dart' show harness, setSize;
 import 'fake_backend.dart';
 
 String _feed(String version) =>
-    '<rss><channel><item><title>Casama</title><sparkle:version>$version</sparkle:version></item></channel></rss>';
+    '<rss><channel><item><title>RoliBot</title><sparkle:version>$version</sparkle:version></item></channel></rss>';
 
 void main() {
   test('a release is newer only when its version is higher', () {
@@ -40,7 +40,7 @@ void main() {
   });
 
   test('a feed with no releases is not "up to date"', () {
-    expect(appcastHasReleases('<rss><channel><title>Casama</title></channel></rss>'), isFalse);
+    expect(appcastHasReleases('<rss><channel><title>RoliBot</title></channel></rss>'), isFalse);
     expect(appcastHasReleases('<rss><channel><item><title>1.0</title></item></channel></rss>'), isTrue);
     expect(appcastHasReleases('<rss><channel><item\n  ><title>1.0</title></item></channel></rss>'), isTrue);
   });
@@ -60,7 +60,7 @@ void main() {
       expect(await checkUpdateFeed(128), UpdateCheckResult.upToDate);
       readUpdateFeed = () async => (status: 200, body: _feed('0.1.0+130'));
       expect(await checkUpdateFeed(128), UpdateCheckResult.available);
-      readUpdateFeed = () async => (status: 200, body: '<rss><channel><title>Casama</title></channel></rss>');
+      readUpdateFeed = () async => (status: 200, body: '<rss><channel><title>RoliBot</title></channel></rss>');
       expect(await checkUpdateFeed(128), UpdateCheckResult.noReleases);
       readUpdateFeed = () async => (status: 500, body: '');
       expect(await checkUpdateFeed(128), UpdateCheckResult.failed);
@@ -75,13 +75,13 @@ void main() {
       addTearDown(() => Analytics.onCaptureForTest = null);
       SharedPreferences.setMockInitialValues({});
       PackageInfo.setMockInitialValues(
-        appName: 'Casama',
+        appName: 'RoliBot',
         packageName: 'ai.casama.app',
         version: '0.1.0',
         buildNumber: '128',
         buildSignature: '',
       );
-      readUpdateFeed = () async => (status: 200, body: '<rss><channel><title>Casama</title></channel></rss>');
+      readUpdateFeed = () async => (status: 200, body: '<rss><channel><title>RoliBot</title></channel></rss>');
       await setSize(tester, const Size(430, 4000));
       await tester.pumpWidget(harness(FakeBackend(), const AdvancedSettingsScreen()));
       await tester.pumpAndSettle();
@@ -99,7 +99,7 @@ void main() {
       readUpdateFeed = () async => (status: 200, body: _feed('0.1.0+128'));
       await tester.tap(row);
       await tester.pumpAndSettle();
-      expect(find.descendant(of: row, matching: find.text('Casama is up to date (0.1.0 (128)).')), findsOneWidget);
+      expect(find.descendant(of: row, matching: find.text('RoliBot is up to date (0.1.0 (128)).')), findsOneWidget);
 
       readUpdateFeed = () async => throw Exception('offline');
       await tester.tap(row);
@@ -123,7 +123,7 @@ void main() {
       final releases = [
         {
           'tag_name': 'v0.1.134',
-          'name': 'Casama 0.1.134 (Windows)',
+          'name': 'RoliBot 0.1.134 (Windows)',
           'html_url': 'https://github.com/casama-ai/casama-releases/releases/tag/v0.1.134',
           'assets': [
             {
@@ -134,7 +134,7 @@ void main() {
         },
         {
           'tag_name': 'v0.1.0',
-          'name': 'Casama 0.1.0 (build 139)',
+          'name': 'RoliBot 0.1.0 (build 139)',
           'html_url': 'https://github.com/casama-ai/casama-releases/releases/tag/v0.1.0',
           'assets': [
             {
@@ -142,8 +142,8 @@ void main() {
               'browser_download_url': 'https://example.test/casama-0.1.0-linux-x64.tar.gz',
             },
             {
-              'name': 'Casama-0.1.0-x64.AppImage',
-              'browser_download_url': 'https://example.test/Casama-0.1.0-x64.AppImage',
+              'name': 'RoliBot-0.1.0-x64.AppImage',
+              'browser_download_url': 'https://example.test/RoliBot-0.1.0-x64.AppImage',
             },
             {
               'name': 'casama-0.1.0-linux-arm64.tar.gz',
@@ -161,7 +161,7 @@ void main() {
       );
       expect(
         pickLinuxReleaseAssetUrl(linux, arch: 'x64', isAppImage: true).toString(),
-        'https://example.test/Casama-0.1.0-x64.AppImage',
+        'https://example.test/RoliBot-0.1.0-x64.AppImage',
       );
       expect(
         pickLinuxReleaseAssetUrl(linux, arch: 'arm64', isAppImage: false).toString(),
@@ -181,7 +181,7 @@ void main() {
       debugDefaultTargetPlatformOverride = TargetPlatform.linux;
       SharedPreferences.setMockInitialValues({});
       PackageInfo.setMockInitialValues(
-        appName: 'Casama',
+        appName: 'RoliBot',
         packageName: 'ai.casama.app',
         version: '0.1.0',
         buildNumber: '138',
@@ -190,7 +190,7 @@ void main() {
       readReleasesList = () async => [
         {
           'tag_name': 'v0.1.134',
-          'name': 'Casama 0.1.134 (Windows)',
+          'name': 'RoliBot 0.1.134 (Windows)',
           'html_url': 'https://github.com/casama-ai/casama-releases/releases/tag/v0.1.134',
           'assets': [
             {
@@ -201,7 +201,7 @@ void main() {
         },
         {
           'tag_name': 'v0.1.0',
-          'name': 'Casama 0.1.0',
+          'name': 'RoliBot 0.1.0',
           'html_url': 'https://github.com/casama-ai/casama-releases/releases/tag/v0.1.0',
           'assets': [
             {
@@ -216,7 +216,7 @@ void main() {
       await tester.pumpAndSettle();
       final row = find.byKey(const Key('settingsUpdates'));
       expect(row, findsOneWidget);
-      expect(find.descendant(of: row, matching: find.text('Casama Is Up to Date')), findsOneWidget);
+      expect(find.descendant(of: row, matching: find.text('RoliBot Is Up to Date')), findsOneWidget);
       expect(find.descendant(of: row, matching: find.text('Version 0.1.0 (138)')), findsOneWidget);
       expect(find.textContaining('0.1.134'), findsNothing);
       debugDefaultTargetPlatformOverride = null;
@@ -238,7 +238,7 @@ void main() {
       debugCheckForUpdatesNow = () async => nativeTriggered++;
       SharedPreferences.setMockInitialValues({});
       PackageInfo.setMockInitialValues(
-        appName: 'Casama',
+        appName: 'RoliBot',
         packageName: 'ai.casama.app',
         version: '0.1.0',
         buildNumber: '134',
@@ -253,12 +253,12 @@ void main() {
       await tester.tap(row);
       await tester.pumpAndSettle();
       expect(nativeTriggered, 1);
-      expect(find.descendant(of: row, matching: find.text('Casama 0.1.0 (138) is available')), findsOneWidget);
+      expect(find.descendant(of: row, matching: find.text('RoliBot 0.1.0 (138) is available')), findsOneWidget);
 
       readUpdateFeed = () async => (status: 200, body: _feed('134'));
       await tester.tap(row);
       await tester.pumpAndSettle();
-      expect(find.descendant(of: row, matching: find.text('Casama is up to date (0.1.0 (134)).')), findsOneWidget);
+      expect(find.descendant(of: row, matching: find.text('RoliBot is up to date (0.1.0 (134)).')), findsOneWidget);
       await tester.pump(const Duration(seconds: 10));
       debugDefaultTargetPlatformOverride = null;
     });
@@ -268,7 +268,7 @@ void main() {
       debugMicrosoftStoreBuild = true;
       SharedPreferences.setMockInitialValues({});
       PackageInfo.setMockInitialValues(
-        appName: 'Casama',
+        appName: 'RoliBot',
         packageName: 'ai.casama.app',
         version: '0.1.0',
         buildNumber: '134',

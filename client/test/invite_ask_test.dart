@@ -121,7 +121,7 @@ void main() {
         final context = await _context(tester);
         expect(
           inviteShareText(context, _referral(invites: _invites())),
-          'I saved you one of my 3 Casama invites. Casama is invite-only for now. This gets you in '
+          'I saved you one of my 3 RoliBot invites. RoliBot is invite-only for now. This gets you in '
           'right away, and you get \$2 of free usage after your first chat: '
           'https://casama.ai/invite/K7M2QX',
         );
@@ -131,13 +131,13 @@ void main() {
             _referral(invites: _invites(total: 1), welcome: 0),
             name: 'Maya',
           ),
-          'Maya, I saved you my Casama invite. Casama is invite-only for now, and this gets you in '
+          'Maya, I saved you my RoliBot invite. RoliBot is invite-only for now, and this gets you in '
           'right away: https://casama.ai/invite/K7M2QX?to=Maya',
         );
         // Sign-up open: D-211's text, as before.
         expect(
           inviteShareText(context, _referral(welcome: 0)),
-          'Join me on Casama, where AI teammates get things done for you: '
+          'Join me on RoliBot, where AI teammates get things done for you: '
           'https://casama.ai/invite/K7M2QX (invite code K7M2QX)',
         );
       },
@@ -265,7 +265,7 @@ void main() {
     );
 
     testWidgets(
-      'never off Casama Cloud, with none to give, or on a reply another ask took',
+      'never off RoliBot Cloud, with none to give, or on a reply another ask took',
       (tester) async {
         await pumpHost(tester);
         for (final cloud in [false, null]) {
@@ -325,7 +325,7 @@ void main() {
         expect(find.text('Who Else Would Use This?'), findsOneWidget);
         expect(
           find.text(
-            'You have 2 invites to Casama. Each one lets a friend in right away.',
+            'You have 2 invites to RoliBot. Each one lets a friend in right away.',
           ),
           findsOneWidget,
         );

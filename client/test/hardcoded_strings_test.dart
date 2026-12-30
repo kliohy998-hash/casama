@@ -107,7 +107,7 @@ void main() {
           Text('$count');
           Text('${a} · ${b}');
           Text('×');
-          Text('Casama Cloud');
+          Text('RoliBot Cloud');
           TextField(decoration: InputDecoration(hintText: 'https://example.com'));
           Field(hintText: 'OPENAI_API_KEY');
           Icon(icon, key: Key('closeButton'));

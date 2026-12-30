@@ -513,7 +513,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(
       backend.sent.single,
-      contains('Here is my Casama usage for This month'),
+      contains('Here is my RoliBot usage for This month'),
     );
     expect(backend.sent.single, contains('Ada: \$0.01'));
     expect(find.text('chat $convId'), findsOneWidget);

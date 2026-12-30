@@ -144,12 +144,12 @@ void main() {
   });
 
   testWidgets(
-    'a free plan says it is free from Casama, until when, with nothing to manage',
+    'a free plan says it is free from RoliBot, until when, with nothing to manage',
     (tester) async {
       await setSize(tester, const Size(430, 1800));
       await tester.pumpWidget(app(comped(left: const Duration(days: 60))));
       await tester.pumpAndSettle();
-      expect(find.text('Free from Casama'), findsOneWidget);
+      expect(find.text('Free from RoliBot'), findsOneWidget);
       expect(find.byKey(const Key('compFreeUntil')), findsOneWidget);
       expect(find.byKey(const Key('manageSubscription')), findsNothing);
       expect(find.byKey(const Key('keepCompPlan')), findsNothing);
@@ -323,7 +323,7 @@ void main() {
 
     expect(find.byKey(const Key('redeemCodeAppsCard')), findsNothing);
     expect(find.text('Start chatting'), findsOneWidget);
-    expect(find.text('Get Casama on other devices'), findsOneWidget);
+    expect(find.text('Get RoliBot on other devices'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('redeemCodeDownloadApps')));
     await tester.pumpAndSettle();

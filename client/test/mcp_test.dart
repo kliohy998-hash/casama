@@ -15,8 +15,8 @@ void main() {
     final backend = FakeBackend();
     await tester.pumpWidget(harness(backend, const McpConsentScreen(requestId: 'r1')));
     await tester.pumpAndSettle();
-    expect(find.text('Phone AI wants to use Casama'), findsOneWidget);
-    // An app Casama doesn't recognize: where it sends people stands out, with a warning.
+    expect(find.text('Phone AI wants to use RoliBot'), findsOneWidget);
+    // An app RoliBot doesn't recognize: where it sends people stands out, with a warning.
     expect(find.byKey(const Key('mcpUnknownApp')), findsOneWidget);
     expect(find.text('ai.example'), findsOneWidget);
     // Opened from a link with nothing behind it: it can still be left.

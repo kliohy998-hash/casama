@@ -22,7 +22,7 @@ GalleryItem _item(
   id: 'sample',
   type: type,
   name: 'Sample',
-  authorName: 'Casama',
+  authorName: 'RoliBot',
   license: 'CC0-1.0',
   document: doc,
   requires: requires,
@@ -97,7 +97,7 @@ void main() {
       }
     });
 
-    test('the Casama scheme is the data', () {
+    test('the RoliBot scheme is the data', () {
       final doc = _look('schemes/casama.json');
       final light = doc['light']! as Map;
       final dark = doc['dark']! as Map;

@@ -1,4 +1,4 @@
-// Casama's own Telegram bot and Discord app (CHAT-APPS-HOSTED-PLAN): the connect tiles on a bot's
+// RoliBot's own Telegram bot and Discord app (CHAT-APPS-HOSTED-PLAN): the connect tiles on a bot's
 // chat apps, the wait for Telegram or Discord, Settings → Chat apps, and Slack's "anyone" switch.
 import 'package:casama/features/bots/channels_screen.dart';
 import 'package:casama/features/bots/telegram_link.dart';
@@ -47,7 +47,7 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.text("Use Casama's Telegram bot"), findsOneWidget);
+    expect(find.text("Use RoliBot's Telegram bot"), findsOneWidget);
     await tester.tap(find.byKey(const Key('telegramConnect')));
     // The waiting sheet's spinner never settles: pump for a fixed time instead.
     for (var i = 0; i < 10; i++) {
@@ -123,7 +123,7 @@ void main() {
     await tester.pumpAndSettle();
     // No Telegram bot on this server: only Discord's tile.
     expect(find.byKey(const Key('telegramConnect')), findsNothing);
-    expect(find.text("Use Casama's Discord bot"), findsOneWidget);
+    expect(find.text("Use RoliBot's Discord bot"), findsOneWidget);
     await tester.tap(find.byKey(const Key('discordConnect')));
     for (var i = 0; i < 10; i++) {
       await tester.pump(const Duration(milliseconds: 50));
@@ -170,7 +170,7 @@ void main() {
     expect(find.byKey(const Key('settingsDiscordUnavailable')), findsNothing);
   });
 
-  testWidgets("Casama's Slack app: anyone in the workspace may talk to it, switched in the detail", (tester) async {
+  testWidgets("RoliBot's Slack app: anyone in the workspace may talk to it, switched in the detail", (tester) async {
     await setSize(tester, const Size(900, 1400));
     final backend = FakeBackend()
       ..channelList.add(

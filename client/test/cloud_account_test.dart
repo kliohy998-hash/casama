@@ -1,4 +1,4 @@
-// The Casama Cloud account kept on a device that uses a self-hosted server
+// The RoliBot Cloud account kept on a device that uses a self-hosted server
 // (docs/SELFHOST-CLOUD-MODELS-PLAN.md §7.2, §7.4.1): the license sign-in keeps the session, the
 // session refreshes, and Settings shows who is signed in with sign out and delete account.
 import 'package:casama/core/cloud_account.dart';
@@ -144,14 +144,14 @@ void main() {
   test('a Cloud refusal reads as words, never a code', () {
     expect(
       cloudErrorOf(
-        const CloudError('plan_required', 'Casama Cloud needs a plan.'),
+        const CloudError('plan_required', 'RoliBot Cloud needs a plan.'),
       )?.message,
-      'Casama Cloud needs a plan.',
+      'RoliBot Cloud needs a plan.',
     );
     expect(cloudErrorOf(StateError('x')), isNull);
   });
 
-  group('Settings → Casama Cloud account', () {
+  group('Settings → RoliBot Cloud account', () {
     Future<(MemoryCloudAccountStore, FakeCloudApi)> open(
       WidgetTester tester, {
       bool kept = true,
@@ -177,7 +177,7 @@ void main() {
 
     testWidgets('hidden when no Cloud session is kept', (tester) async {
       await open(tester, kept: false);
-      expect(find.text('Casama Cloud account'), findsNothing);
+      expect(find.text('RoliBot Cloud account'), findsNothing);
       expect(find.byKey(const Key('cloudAccountRow')), findsNothing);
     });
 
@@ -185,12 +185,12 @@ void main() {
       tester,
     ) async {
       final (store, _) = await open(tester);
-      expect(find.text('Casama Cloud account'), findsOneWidget);
+      expect(find.text('RoliBot Cloud account'), findsOneWidget);
       expect(find.text('Signed in as oliver@example.test'), findsOneWidget);
       await tester.ensureVisible(find.byKey(const Key('cloudAccountSignOut')));
       await tester.tap(find.byKey(const Key('cloudAccountSignOut')));
       await settle(tester);
-      await tester.tap(find.text('Sign Out of Casama Cloud').last);
+      await tester.tap(find.text('Sign Out of RoliBot Cloud').last);
       await settle(tester);
       expect(await store.load(), isNull);
       expect(find.byKey(const Key('cloudAccountRow')), findsNothing);

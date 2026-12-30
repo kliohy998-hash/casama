@@ -299,7 +299,7 @@ void main() {
         reason: 'nothing behind the lock is drawn',
       );
       // It asked by itself once, and that failed.
-      expect(unlockers.reasons, ['Unlock Casama']);
+      expect(unlockers.reasons, ['Unlock RoliBot']);
       expect(find.text("That didn't work. Try again."), findsOneWidget);
 
       unlockers.deviceResult = UnlockResult.ok;
@@ -446,7 +446,7 @@ void main() {
       expect(find.byKey(const Key('appLockRequired')), findsOneWidget);
       expect(
         find.text(
-          'Test Org requires the app lock on every device that opens Casama.',
+          'Test Org requires the app lock on every device that opens RoliBot.',
         ),
         findsOneWidget,
       );
@@ -682,7 +682,7 @@ void main() {
         debugDefaultTargetPlatformOverride = null;
       });
 
-      testWidgets('with a Casama PIN set, it asks for the PIN; the PIN sheet times out too', (tester) async {
+      testWidgets('with a RoliBot PIN set, it asks for the PIN; the PIN sheet times out too', (tester) async {
         identityCheckTimeout = const Duration(seconds: 30);
         final unlockers = FakeUnlockers(deviceOn: true, pinValue: '123456');
         expect(await check(tester, unlockers, action: 'take_control'), isNull);
@@ -695,7 +695,7 @@ void main() {
         debugDefaultTargetPlatformOverride = null;
       });
 
-      testWidgets('turning on the app lock sets a Casama PIN instead of using Windows Hello', (tester) async {
+      testWidgets('turning on the app lock sets a RoliBot PIN instead of using Windows Hello', (tester) async {
         final unlockers = FakeUnlockers(deviceOn: true);
         await tester.pumpWidget(
           harness(

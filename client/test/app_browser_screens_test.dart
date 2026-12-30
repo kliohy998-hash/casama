@@ -1413,7 +1413,7 @@ void main() {
       await tester.pump();
 
       expect(find.byKey(const Key('appBrowserBackgroundHint')), findsOneWidget);
-      expect(find.text('Keep Casama open while Kelly browses'), findsOneWidget);
+      expect(find.text('Keep RoliBot open while Kelly browses'), findsOneWidget);
       expect(find.byKey(const Key('appBrowserDoneBar')), findsNothing);
       expect(find.byKey(const Key('appBrowserHeaderButton')), findsOneWidget);
 

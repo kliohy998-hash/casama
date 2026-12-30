@@ -61,7 +61,7 @@ void main() {
     await tester.pump();
     await tester.pump(ServerReachabilityBar.defaultGraceDuration);
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text("Can't reach your Casama server"), findsOneWidget);
+    expect(find.text("Can't reach your RoliBot server"), findsOneWidget);
     expect(find.byKey(const Key('serverReachabilityOpenDocker')), findsNothing);
     serverReachability.value = Reachability.ok;
     await tester.pump(ServerReachabilityBar.recoveredDuration);

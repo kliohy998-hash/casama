@@ -91,7 +91,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('setappLimitNotice')), findsOneWidget);
       expect(find.byType(PaywallScreen), findsNothing);
-      expect(find.text('You\'ve used Casama Cloud\'s free allowance'), findsOneWidget);
+      expect(find.text('You\'ve used RoliBot Cloud\'s free allowance'), findsOneWidget);
       expect(find.byKey(const Key('setappAddKey')), findsOneWidget);
       await tester.tap(find.byKey(const Key('setappLimitDismiss')));
       await tester.pumpAndSettle();
@@ -133,7 +133,7 @@ void main() {
       expect(find.byType(OutOfCreditsSheet), findsNothing);
     });
 
-    testWidgets('Add a model key goes to Model keys: the way on that costs Casama nothing', (tester) async {
+    testWidgets('Add a model key goes to Model keys: the way on that costs RoliBot nothing', (tester) async {
       debugSetappBuild = true;
       await setSize(tester, const Size(430, 900));
       await tester.pumpWidget(harness((c) => openPaywall(c, source: 'own_provider_required')));
@@ -145,7 +145,7 @@ void main() {
     });
   });
 
-  group('Settings → Casama on Setapp', () {
+  group('Settings → RoliBot on Setapp', () {
     testWidgets('lists what the membership includes and sells nothing', (tester) async {
       debugSetappBuild = true;
       await setSize(tester, const Size(430, 1000));

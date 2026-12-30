@@ -156,7 +156,7 @@ void main() {
     final meter = tester.widget<AdminMeter>(find.byKey(const Key('vendorMeter-resend')));
     expect(meter.fraction, closeTo(0.82, 0.001));
     expect(meter.tone, AdminTone.warning);
-    expect(find.text('Counted by Casama'), findsOneWidget);
+    expect(find.text('Counted by RoliBot'), findsOneWidget);
   });
 
   testWidgets('groups put out before low before healthy, and hide services not set up', (tester) async {

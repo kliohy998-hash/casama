@@ -18,7 +18,7 @@ class _Backend extends FakeBackend {
 }
 
 void main() {
-  testWidgets('names Casama Cloud, and a self-hosted server by its host', (
+  testWidgets('names RoliBot Cloud, and a self-hosted server by its host', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -30,7 +30,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Signing in as'), findsOneWidget);
     expect(find.text('robin@example.com'), findsOneWidget);
-    expect(find.text('Casama Cloud'), findsOneWidget);
+    expect(find.text('RoliBot Cloud'), findsOneWidget);
 
     await tester.pumpWidget(
       harness(
@@ -43,7 +43,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('casama.example.org'), findsOneWidget);
-    expect(find.text('Casama Cloud'), findsNothing);
+    expect(find.text('RoliBot Cloud'), findsNothing);
   });
 
   testWidgets('shows just the server when the email is not known', (

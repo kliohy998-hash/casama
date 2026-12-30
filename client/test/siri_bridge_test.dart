@@ -185,7 +185,7 @@ void main() {
     s.backend.storedMessages = [_reply('secret numbers')];
     final r = await ask(s.bridge, {'text': 'Numbers?'});
     expect(r['status'], SiriStatus.hidden);
-    expect(r['say'], 'Ada replied. Open Casama to read it.');
+    expect(r['say'], 'Ada replied. Open RoliBot to read it.');
     expect(r.containsKey('text'), isFalse);
   });
 

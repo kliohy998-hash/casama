@@ -21,9 +21,9 @@ const excludedPaths = [
 
 /// Names that are the same in every language.
 const allowedLiterals = {
-  'Casama',
-  'Casama Cloud',
-  'Casama Link',
+  'RoliBot',
+  'RoliBot Cloud',
+  'RoliBot Link',
   'Anthropic',
   'Apple',
   'ChatGPT',

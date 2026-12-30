@@ -8,7 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app_test.dart' show harness, setSize;
 import 'fake_backend.dart';
 
-/// Casama's monthly email (D-408): the Settings switch, the one-time card and the sign-up box,
+/// RoliBot's monthly email (D-408): the Settings switch, the one-time card and the sign-up box,
 /// all hidden where the server doesn't send it.
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -20,7 +20,7 @@ void main() {
         harness(backend, const Scaffold(body: NewsletterTile())),
       );
       await tester.pumpAndSettle();
-      expect(find.text("Casama's monthly email"), findsOneWidget);
+      expect(find.text("RoliBot's monthly email"), findsOneWidget);
       expect(
         find.text("What's new and what's next, once a month at most."),
         findsOneWidget,
@@ -75,7 +75,7 @@ void main() {
 
     testWidgets('Yes subscribes and the card goes', (tester) async {
       final backend = await pumpCard(tester);
-      expect(find.text("Get Casama's monthly email?"), findsOneWidget);
+      expect(find.text("Get RoliBot's monthly email?"), findsOneWidget);
       await tester.tap(find.byKey(const Key('newsletterCardYes')));
       await tester.pumpAndSettle();
       expect(backend.newsletterCalls.single, (subscribed: true, from: 'card'));

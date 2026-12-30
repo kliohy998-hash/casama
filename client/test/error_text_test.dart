@@ -33,9 +33,9 @@ void main() {
       );
       expect(
         errorText(ctx, noAnswer),
-        "Couldn't reach your Casama server. Check your connection and try again.",
+        "Couldn't reach your RoliBot server. Check your connection and try again.",
       );
-      // An answer without Casama's error body never shows Dio's developer text.
+      // An answer without RoliBot's error body never shows Dio's developer text.
       final answered = DioException(
         requestOptions: options,
         type: DioExceptionType.badResponse,
@@ -52,12 +52,12 @@ void main() {
       );
       expect(
         errorText(ctx, down),
-        "Your Casama server isn't responding right now. Try again in a moment.",
+        "Your RoliBot server isn't responding right now. Try again in a moment.",
       );
       // Microphone permission denial reads as a friendly permission prompt, never raw "Bad state:".
       expect(
         errorText(ctx, StateError('Microphone permission denied')),
-        "Casama doesn't have permission. Allow it in the system settings, then try again.",
+        "RoliBot doesn't have permission. Allow it in the system settings, then try again.",
       );
       expect(
         errorText(ctx, StateError('Something else failed')),

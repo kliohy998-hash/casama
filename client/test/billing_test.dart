@@ -267,7 +267,7 @@ void main() {
     expect(backend.checkouts, ['plus_yearly']);
   });
 
-  testWidgets('desktop and web: web checkout, credit packs, usage and Casama Link servers and keys', (tester) async {
+  testWidgets('desktop and web: web checkout, credit packs, usage and RoliBot Link servers and keys', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await setSize(tester, const Size(900, 1800));
     final backend = FakeBackend()..billingEnabled = true;
@@ -293,7 +293,7 @@ void main() {
     expect(find.text(r'This month so far: $0.10'), findsOneWidget);
     expect(find.text('Cloud computers: 2.00 h · home-server'), findsNothing);
 
-    // Casama Link servers and keys are under Advanced.
+    // RoliBot Link servers and keys are under Advanced.
     expect(find.byKey(const Key('createLinkKey')), findsNothing);
     await tester.ensureVisible(find.byKey(const Key('advanced-billing')));
     await tester.tap(find.byKey(const Key('advanced-billing')));
@@ -311,7 +311,7 @@ void main() {
     expect(find.text('kcc_abcd…wxyz'), findsOneWidget);
   });
 
-  testWidgets('Casama Link lists the workspace\'s linked servers and removes one (D-296)', (tester) async {
+  testWidgets('RoliBot Link lists the workspace\'s linked servers and removes one (D-296)', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await setSize(tester, const Size(900, 1800));
     final backend = FakeBackend()
@@ -352,7 +352,7 @@ void main() {
     expect(find.text('Attic server'), findsNothing);
   });
 
-  testWidgets('the plan stays up top, the usage row opens Usage, Casama Link folds under Advanced', (tester) async {
+  testWidgets('the plan stays up top, the usage row opens Usage, RoliBot Link folds under Advanced', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await setSize(tester, const Size(430, 1800));
     await tester.pumpWidget(app(FakeBackend()
@@ -361,7 +361,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('currentPlan')), findsOneWidget);
     expect(find.byKey(const Key('openPaywall')), findsOneWidget);
-    expect(find.text('Charges by server, Casama Link servers and keys'), findsOneWidget);
+    expect(find.text('Charges by server, RoliBot Link servers and keys'), findsOneWidget);
     expect(find.byKey(const Key('createLinkKey')), findsNothing);
     expect(find.byKey(const Key('billedItems')), findsNothing);
 

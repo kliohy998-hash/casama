@@ -17,7 +17,7 @@ void main() {
     await tester.pumpAndSettle();
     await unlockAdmin(tester);
     expect(find.byKey(const Key('updateNotice')), findsOneWidget);
-    expect(find.text('Casama 0.9.1 is available (you run 0.6.0)'), findsOneWidget);
+    expect(find.text('RoliBot 0.9.1 is available (you run 0.6.0)'), findsOneWidget);
     expect(find.text('12'), findsOneWidget);
 
     await openAdminSection(tester, 'workspaces');
@@ -143,7 +143,7 @@ void main() {
     await openAdminSection(tester, 'services');
     await tester.pumpAndSettle();
     expect(find.text('App Connections'), findsOneWidget);
-    expect(find.text("Casama's Composio Account"), findsOneWidget);
+    expect(find.text("RoliBot's Composio Account"), findsOneWidget);
     // The decision models card above pushes this below the fold.
     await tester.ensureVisible(find.byKey(const Key('connectionsOwn')));
     await tester.pumpAndSettle();

@@ -105,7 +105,7 @@ void main() {
           'name': 'Morning set',
           'summary': 'Start the day',
           'icon': 'sun',
-          'author': {'name': 'Casama'},
+          'author': {'name': 'RoliBot'},
           'featured': false,
           'reviewed': true,
           'url': null,
@@ -163,7 +163,7 @@ void main() {
     await tester.pumpWidget(_routed(backend, '/settings/gallery/packs/add?url=$_url'));
     await tester.pumpAndSettle();
     expect(backend.packActions, ['preview:$_url']);
-    expect(find.text('Not reviewed by Casama'), findsOneWidget);
+    expect(find.text('Not reviewed by RoliBot'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('packAdd')));
     await tester.pumpAndSettle();

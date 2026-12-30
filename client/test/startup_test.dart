@@ -26,7 +26,7 @@ void main() {
     }
 
     await tester.pumpWidget(StartupGate(config: const AppConfig(apiUrl: 'http://casama.invalid'), connect: connect));
-    await pumpUntil(tester, find.text("Can't reach your Casama server"));
+    await pumpUntil(tester, find.text("Can't reach your RoliBot server"));
     expect(find.text('casama.invalid'), findsOneWidget);
     expect(find.text('Trying again in 5s'), findsOneWidget);
     await tester.tap(find.byKey(const Key('startupRetry')));
@@ -54,7 +54,7 @@ void main() {
 
     await tester.pumpWidget(StartupGate(config: const AppConfig(apiUrl: 'http://casama.invalid'), connect: connect));
     await pumpUntil(tester, find.text('app ready'));
-    expect(find.text("Can't reach your Casama server"), findsNothing);
+    expect(find.text("Can't reach your RoliBot server"), findsNothing);
     expect(attempts, 2);
   });
 
@@ -69,7 +69,7 @@ void main() {
     }
 
     await tester.pumpWidget(StartupGate(config: const AppConfig(apiUrl: 'http://casama.invalid'), connect: connect));
-    await pumpUntil(tester, find.text("Can't reach your Casama server"));
+    await pumpUntil(tester, find.text("Can't reach your RoliBot server"));
     expect(find.byKey(const Key('startupRetry')), findsOneWidget);
     expect(attempts, 2);
   });

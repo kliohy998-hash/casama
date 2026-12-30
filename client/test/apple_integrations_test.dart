@@ -412,7 +412,7 @@ void main() {
       expect(find.byKey(const Key('under13BlockedGate')), findsOneWidget);
       expect(find.text('Main App'), findsNothing);
       // In the app's words (app_en.arb), not hard-coded ones.
-      expect(find.text('Casama is for people 13 and older'), findsOneWidget);
+      expect(find.text('RoliBot is for people 13 and older'), findsOneWidget);
       expect(find.byKey(const Key('under13SignOut')), findsOneWidget);
       expect(find.text('Sign Out'), findsOneWidget);
     });

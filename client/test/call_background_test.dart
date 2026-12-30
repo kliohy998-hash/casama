@@ -299,7 +299,7 @@ void main() {
     await tester.pump();
     expect(titles.last, startsWith('On a call · 0:0'));
     await tester.pumpWidget(const SizedBox());
-    expect(titles.last, 'Casama');
+    expect(titles.last, 'RoliBot');
     await tester.runAsync(() => c.end(CallEnd.hungUp));
     c.dispose();
   });

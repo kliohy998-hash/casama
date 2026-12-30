@@ -143,7 +143,7 @@ void main() {
       await tester.tap(find.byKey(const Key('sidebarGetNativeApp')));
       await tester.pumpAndSettle();
 
-      expect(find.text('Get Casama for Mac'), findsOneWidget);
+      expect(find.text('Get RoliBot for Mac'), findsOneWidget);
       expect(find.byKey(const Key('webGetAppPhoneQr')), findsOneWidget);
       expect(find.byKey(const Key('webGetAppCopyHomebrew')), findsOneWidget);
 
@@ -241,7 +241,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('webNativeAppCard')), findsOneWidget);
-      expect(find.text('Get Casama for Android'), findsOneWidget);
+      expect(find.text('Get RoliBot for Android'), findsOneWidget);
 
       await tester.tap(find.byKey(const Key('webNativeAppCardClose')));
       await tester.pumpAndSettle();
