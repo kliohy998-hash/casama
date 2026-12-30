@@ -44,6 +44,13 @@ jobs:
         run: |
           flutter pub get --enforce-lockfile
           flutter gen-l10n
+      # :firebase_core's lintVitalAnalyzeRelease crashes on CI (JavaDocParser
+      # NoSuchMethodError in AGP's lint) while the app itself compiles fine;
+      # vital lint is a release gate we don't need for this sideload build.
+      - name: Disable lintVital tasks
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          printf '%s\n' 'allprojects { tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false } }' > "$HOME/.gradle/init.d/rolibot-disable-lintvital.gradle"
       - name: Build release APK (arm64)
         working-directory: client
         run: |
