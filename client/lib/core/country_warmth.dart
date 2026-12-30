@@ -60,14 +60,14 @@ class CountryWarmth {
   /// are true, preventing inaccurate discount claims on storefronts billed at standard tiers.
   String paywallNote({required bool regionalPricingActive}) {
     if (pppTier && regionalPricingActive) {
-      return 'We truly love $displayNameWithArticle and want you to experience the best of Casama, '
+      return 'We truly love $displayNameWithArticle and want you to experience the best of RoliBot, '
           'so we\'ve adjusted our pricing for your region.';
     }
     if (communityLabel != null) {
-      return 'We truly love $communityLabel and want you to experience the best of Casama, '
+      return 'We truly love $communityLabel and want you to experience the best of RoliBot, '
           'crafted around your day and local currency.';
     }
-    return 'We truly love $displayNameWithArticle and want you to experience the best of Casama, '
+    return 'We truly love $displayNameWithArticle and want you to experience the best of RoliBot, '
         'crafted for your language, time zone, and local currency.';
   }
 
@@ -77,7 +77,7 @@ class CountryWarmth {
 
   /// Optional founder post-purchase note tailored to the user's country.
   String get founderThankYouLine =>
-      'Thank you for backing Casama from $displayNameWithArticle — every subscription directly '
+      'Thank you for backing RoliBot from $displayNameWithArticle — every subscription directly '
       'helps our small team build this for you. Hit support anytime; I read every note.';
 }
 

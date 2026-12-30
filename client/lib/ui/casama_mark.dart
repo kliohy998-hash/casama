@@ -24,6 +24,6 @@ class _CasamaMarkState extends State<CasamaMark> {
     _mascot,
     size: widget.size,
     animate: widget.animate,
-    semanticLabel: 'Casama',
+    semanticLabel: 'RoliBot',
   );
 }

@@ -180,7 +180,7 @@ class _HapticsLabSheetState extends State<HapticsLabSheet> {
                 ),
               ),
             ),
-          const SectionHeader(title: 'Casama Signatures (4)'),
+          const SectionHeader(title: 'RoliBot Signatures (4)'),
           GroupedCard(children: [for (final e in signatures) entryTile(e)]),
           const SectionHeader(title: 'Signature Tuning'),
           GroupedCard(

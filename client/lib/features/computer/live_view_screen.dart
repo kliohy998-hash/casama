@@ -2840,7 +2840,7 @@ class _LiveCostPillState extends State<LiveCostPill> {
         : (rate <= 0 && todayBase <= 0 ? 'Free' : formatUsd(liveUsd));
     final label = '$costLabel · $elapsedStr';
     final tip = widget.byo
-        ? 'BYO ${widget.provider} — \$0 billed by Casama · Running $elapsedStr'
+        ? 'BYO ${widget.provider} — \$0 billed by RoliBot · Running $elapsedStr'
         : (rate <= 0
             ? 'Free (${widget.provider}) · Running $elapsedStr'
             : '${formatUsd(liveUsd)} today (${formatUsd(rate)}/hr on ${widget.provider}) · Running $elapsedStr');

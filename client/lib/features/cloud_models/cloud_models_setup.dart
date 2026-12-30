@@ -168,7 +168,7 @@ class _CloudModelsSetupScreenState
     final l10n = context.l10n;
     final local = (_email ?? '').split('@').first;
     final who = local.isEmpty
-        ? 'Casama'
+        ? 'RoliBot'
         : '${local[0].toUpperCase()}${local.substring(1)}';
     return l10n.shCloudWorkspaceNamed(who);
   }

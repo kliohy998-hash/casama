@@ -42,7 +42,7 @@ class DesktopNotifier {
     try {
       if (_windows != null) {
         _ready = await _windows.initialize(
-          settings: const WindowsInitializationSettings(appName: 'Casama', appUserModelId: windowsAppId, guid: windowsGuid),
+          settings: const WindowsInitializationSettings(appName: 'RoliBot', appUserModelId: windowsAppId, guid: windowsGuid),
           onDidReceiveNotificationResponse: _tapped,
         );
       } else if (_linux != null) {

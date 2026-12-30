@@ -163,7 +163,7 @@ class _SandboxProviderScreenState extends ConsumerState<SandboxProviderScreen> {
         _statusOk = true;
         _statusMsg = _selected == 'default'
             ? 'Switched back to default sandbox provider.'
-            : 'Saved. New computers will run on ${descriptor?['displayName'] ?? _selected} (\$0 Casama computer hours).';
+            : 'Saved. New computers will run on ${descriptor?['displayName'] ?? _selected} (\$0 RoliBot computer hours).';
       });
     } catch (e) {
       if (!mounted) return;
@@ -260,7 +260,7 @@ class _SandboxProviderScreenState extends ConsumerState<SandboxProviderScreen> {
           _showManualApiKey = false;
           _statusOk = missing.isEmpty;
           _statusMsg = missing.isEmpty
-              ? 'Connected to $displayName. New computers will run on your $displayName account (\$0 Casama computer hours).'
+              ? 'Connected to $displayName. New computers will run on your $displayName account (\$0 RoliBot computer hours).'
               : 'Connected to $displayName, but missing permissions: ${missing.join(', ')}. Reconnect to grant all permissions.';
         });
         return true;

@@ -1,5 +1,5 @@
 name: casama
-description: "Casama: persistent AI teammates."
+description: "RoliBot: persistent AI teammates."
 publish_to: none
 # The build number (+N) is shared by every platform and only goes up: raise it for each release.
 version: 0.1.0+173
@@ -205,10 +205,10 @@ dependency_overrides:
 msix_config:
   # gen-native-strings: languages
   languages: en-us, ar, de, es, fr, hi, id, it, ja, ko, nl, pl, pt-br, ru, th, tr, vi, zh-hans, zh-hant
-  display_name: Casama
-  publisher_display_name: Casama
+  display_name: RoliBot
+  publisher_display_name: RoliBot
   identity_name: ai.casama.app
-  logo_path: assets/branding/casama_icon_1024.png
+  logo_path: assets/branding/rolibot_icon_1024.png
   protocol_activation: casama
   os_min_version: 10.0.19041.0
   capabilities: internetClient, microphone, webcam, location

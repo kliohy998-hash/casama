@@ -50,7 +50,7 @@ List<TrayEntry> trayEntries(List<IslandItem> feed, AppLocalizations l10n) {
 }
 
 /// The tray's tooltip: the first row, or just "Casama".
-String trayTooltip(List<IslandItem> feed, AppLocalizations l10n) => feed.isEmpty ? 'Casama' : _row(feed.first, l10n);
+String trayTooltip(List<IslandItem> feed, AppLocalizations l10n) => feed.isEmpty ? 'RoliBot' : _row(feed.first, l10n);
 
 /// The tray's title beside the icon (Linux shows it; Windows ignores it): a dot and the bot while
 /// something needs the person or a bot works, nothing at rest.

@@ -59,7 +59,7 @@ final linkSetupProvider = FutureProvider.autoDispose<RemoteAccessSetup?>((
     stackDir: local.dir,
     runInstaller: (onLine) => manager.rerunInstaller(local.dir, onLine),
     instanceName: Platform.localHostname.trim().isEmpty
-        ? 'Casama server'
+        ? 'RoliBot server'
         : Platform.localHostname.trim(),
     platform: Platform.operatingSystem,
     // The key connecting Casama Cloud models keeps in Vault: shown when linking, so the new key

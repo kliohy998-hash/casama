@@ -74,7 +74,7 @@ class PasskeyCeremony {
     } on PasskeyAuthCancelledException {
       return null;
     } on NoCredentialsAvailableException {
-      throw const PasskeyProblem('No passkey for Casama on this device. Sign in another way, then add one in Settings.');
+      throw const PasskeyProblem('No passkey for RoliBot on this device. Sign in another way, then add one in Settings.');
     } on ExcludeCredentialsCanNotBeRegisteredException {
       throw const PasskeyProblem('This device already has a passkey for your account.');
     } on SyncAccountNotAvailableException {

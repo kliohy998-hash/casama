@@ -74,10 +74,10 @@ class LoopbackSignIn {
 String callbackPage(String? error) {
   final title = error == null ? 'You are signed in' : 'Sign-in did not finish';
   final body = error == null
-      ? 'Go back to Casama. You can close this tab.'
-      : '${const HtmlEscape().convert(error)}<br>Go back to Casama and try again.';
+      ? 'Go back to RoliBot. You can close this tab.'
+      : '${const HtmlEscape().convert(error)}<br>Go back to RoliBot and try again.';
   return '<!doctype html><html lang="en"><head><meta charset="utf-8">'
-      '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Casama</title>'
+      '<meta name="viewport" content="width=device-width, initial-scale=1"><title>RoliBot</title>'
       '<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;'
       'margin:0;background:#faf9f7;color:#1c1b1a}main{max-width:28rem;padding:1.5rem;text-align:center}'
       '@media (prefers-color-scheme:dark){body{background:#151413;color:#f2f0ed}}</style></head>'

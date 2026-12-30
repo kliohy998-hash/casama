@@ -3,8 +3,8 @@
 <!-- What Android shows outside the app: widgets, their picker, notifications and their channels. -->
 <resources>
     <string name="widget_status_off">已關閉</string>
-    <string name="siri_signed_out">請先登入 Casama。</string>
-    <string name="siri_open_to_finish">開啟 Casama 以完成。</string>
+    <string name="siri_signed_out">請先登入 RoliBot。</string>
+    <string name="siri_open_to_finish">開啟 RoliBot 以完成。</string>
     <string name="siri_nothing_needs_you">目前沒有需要你處理的事項。</string>
     <string name="siri_needs_you_bots">正等待你回應：{bots}。</string>
     <string name="widget_needs_you">待你處理</string>
@@ -44,9 +44,9 @@
     <string name="widget_in_progress">進行中</string>
     <string name="widget_in_review">審核中</string>
     <string name="widget_blocked">已封鎖</string>
-    <string name="widget_sign_in">開啟 Casama 以登入</string>
+    <string name="widget_sign_in">開啟 RoliBot 以登入</string>
     <string name="widget_no_bots">認識你的第一個機器人</string>
-    <string name="widget_update_server">請更新你的 Casama 伺服器以使用此小工具</string>
+    <string name="widget_update_server">請更新你的 RoliBot 伺服器以使用此小工具</string>
     <string name="widget_needs_ok_from">{bot} 需要你的同意</string>
     <string name="widget_suggests">{bot} 建議</string>
     <string name="widget_next_brief">下一份簡報 {time}</string>
@@ -97,7 +97,7 @@
     <string name="notif_live_bots_at_work">運作中的機器人</string>
     <string name="notif_live_step_one">1 個步驟</string>
     <string name="notif_live_steps">{count} 個步驟</string>
-    <string name="widget_ask_casama">詢問 Casama</string>
+    <string name="widget_ask_casama">詢問 RoliBot</string>
     <string name="widget_fallback_as_of">截至 {time}</string>
     <string name="widget_fallback_nothing_next">接下來無排程</string>
     <string name="widget_fallback_wants_take_over">{bot} 希望你接管</string>
@@ -139,7 +139,7 @@
     <string name="widget_config_automatic_hint">顯示各機器人接下來要執行的任務</string>
     <string name="widget_config_done">完成</string>
     <string name="widget_config_signed_out_title">尚無可選擇的項目</string>
-    <string name="widget_config_signed_out">請開啟 Casama 並登入，然後再來這裡選擇。</string>
+    <string name="widget_config_signed_out">請開啟 RoliBot 並登入，然後再來這裡選擇。</string>
     <string name="widget_config_canvas_title">選擇畫布</string>
     <string name="widget_config_canvas_automatic_hint">顯示機器人最近一次設定的畫布</string>
     <string name="widget_config_canvas_none">尚無畫布。請機器人在這裡放點內容吧。</string>
@@ -151,7 +151,7 @@
     <string name="siri_one_thing_needs_you">有一件事項待你處理。</string>
     <string name="siri_count_things_need_you">有 {count} 件事項待你處理。</string>
     <string name="siri_unlock_phone">請先解鎖手機，然後重試。</string>
-    <string name="siri_gemini_off">這支手機已關閉 Gemini 對 Casama 的存取權（Casama → 設定 → 隱私權）。</string>
+    <string name="siri_gemini_off">這支手機已關閉 Gemini 對 RoliBot 的存取權（RoliBot → 設定 → 隱私權）。</string>
     <string name="notif_turn_on">開啟</string>
     <string name="notif_open">開啟</string>
     <string name="notif_got_it">我知道了</string>
@@ -161,5 +161,5 @@
     <string name="notif_browser_using_site">{bot} 正在使用你的瀏覽器 · {site}</string>
     <string name="notif_browser_paused_battery">為節省電量已暫停</string>
     <string name="notif_browser_paused">瀏覽器任務已暫停</string>
-    <string name="notif_browser_carry_on">開啟 Casama 繼續。</string>
+    <string name="notif_browser_carry_on">開啟 RoliBot 繼續。</string>
 </resources>

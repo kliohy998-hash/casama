@@ -6976,7 +6976,7 @@ class SupabaseBackend implements Backend {
     final n = all.where((f) => f.status == sb.FactorStatus.verified).length + 1;
     final r = await supabase.auth.mfa.enroll(
       factorType: sb.FactorType.totp,
-      issuer: config?.productName ?? 'Casama',
+      issuer: config?.productName ?? 'RoliBot',
       friendlyName:
           'Authenticator $n · ${DateTime.now().millisecondsSinceEpoch}',
     );

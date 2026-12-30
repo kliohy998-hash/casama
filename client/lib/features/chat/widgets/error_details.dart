@@ -97,7 +97,7 @@ class ErrorDetails extends ConsumerWidget {
     ].whereType<String>();
     // Intentionally not translated: this report is pasted to support, who read English.
     return [
-      'Casama run failed',
+      'RoliBot run failed',
       if (e.refId != null) 'Run: ${e.refId}',
       if (e.at != null) 'When: ${e.at!.toUtc().toIso8601String()}',
       if (e.errorCode != null) 'Code: ${e.errorCode}',

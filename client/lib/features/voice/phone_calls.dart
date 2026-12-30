@@ -41,7 +41,7 @@ class IncomingCall {
     final bot = d['bot_id'];
     if (id is! String || id.isEmpty || bot is! String || bot.isEmpty) return null;
     final conv = d['conversation_id'];
-    return IncomingCall(id: id, botId: bot, botName: d['bot_name'] as String? ?? 'Casama', reason: d['reason'] as String? ?? '', conversationId: conv is String && conv.isNotEmpty ? conv : null);
+    return IncomingCall(id: id, botId: bot, botName: d['bot_name'] as String? ?? 'RoliBot', reason: d['reason'] as String? ?? '', conversationId: conv is String && conv.isNotEmpty ? conv : null);
   }
 
   Map<String, Object?> toData() => {'call_id': id, 'bot_id': botId, 'bot_name': botName, 'reason': reason, 'conversation_id': conversationId ?? ''};
@@ -93,7 +93,7 @@ class NativeCallSurface implements CallSurface {
     CallKitParams(
       id: call.id,
       nameCaller: call.botName,
-      appName: 'Casama',
+      appName: 'RoliBot',
       handle: call.reason,
       type: 0,
       duration: 45000,

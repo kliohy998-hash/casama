@@ -204,8 +204,8 @@ class _CreateStudioSheet extends StatelessWidget {
         'website_page',
         LucideIcons.globe,
         'Build a Website Page',
-        'Publish a live Casama Page URL in seconds',
-        'Build and publish a clean one-page website for me as a live Casama Page. Ask me the topic and style first.',
+        'Publish a live RoliBot Page URL in seconds',
+        'Build and publish a clean one-page website for me as a live RoliBot Page. Ask me the topic and style first.',
       ),
       (
         'slides_pdf',

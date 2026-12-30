@@ -14,18 +14,18 @@ enum ValueMilestoneId {
     ValueMilestoneId.firstRoutineRan => 'Your first routine ran while you were away',
     ValueMilestoneId.routines5 => '5 routines completed in the background',
     ValueMilestoneId.tasks10 => '10 things knocked out together',
-    ValueMilestoneId.oneMonth => 'One month with Casama',
+    ValueMilestoneId.oneMonth => 'One month with RoliBot',
   };
 
   String get body => switch (this) {
     ValueMilestoneId.firstRoutineRan =>
-      'Casama worked quietly in the background so you came back to answers, not chores.',
+      'RoliBot worked quietly in the background so you came back to answers, not chores.',
     ValueMilestoneId.routines5 =>
       'Your routines have run 5 times — quietly saving you time without you lifting a finger.',
     ValueMilestoneId.tasks10 =>
       'You\'ve knocked out 10 tasks together. Here\'s to many more calm days.',
     ValueMilestoneId.oneMonth =>
-      'Thanks for letting Casama be part of your day for a whole month.',
+      'Thanks for letting RoliBot be part of your day for a whole month.',
   };
 }
 

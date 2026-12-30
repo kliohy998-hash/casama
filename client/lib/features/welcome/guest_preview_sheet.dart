@@ -88,7 +88,7 @@ class _GuestPreviewSheetState extends ConsumerState<_GuestPreviewSheet> {
       final claimId = InstallTracker.deviceClaimId;
       if (claimId == null || claimId.length < 16) {
         setState(() {
-          _error = 'Sign in to start chatting with Casama.';
+          _error = 'Sign in to start chatting with RoliBot.';
           _requiresSignIn = true;
         });
         return;
@@ -146,11 +146,11 @@ class _GuestPreviewSheetState extends ConsumerState<_GuestPreviewSheet> {
             code == 'guest_rate_limited') {
           _requiresSignIn = true;
         }
-        _error = detail ?? 'Sign in to keep chatting with Casama.';
+        _error = detail ?? 'Sign in to keep chatting with RoliBot.';
       });
     } catch (_) {
       setState(() {
-        _error = 'Could not reach Casama right now. Try signing in to continue.';
+        _error = 'Could not reach RoliBot right now. Try signing in to continue.';
       });
     } finally {
       if (mounted) setState(() => _busy = false);
@@ -178,7 +178,7 @@ class _GuestPreviewSheetState extends ConsumerState<_GuestPreviewSheet> {
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    'Try Casama right now',
+                    'Try RoliBot right now',
                     style: context.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
                   ),
                 ),
@@ -276,7 +276,7 @@ class _GuestPreviewSheetState extends ConsumerState<_GuestPreviewSheet> {
                       textInputAction: TextInputAction.send,
                       onSubmitted: (v) => _send(v),
                       decoration: const InputDecoration(
-                        hintText: 'Ask Casama anything…',
+                        hintText: 'Ask RoliBot anything…',
                         counterText: '',
                         border: OutlineInputBorder(),
                         isDense: true,

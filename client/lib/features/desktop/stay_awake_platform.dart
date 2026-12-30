@@ -380,7 +380,7 @@ class LinuxStayAwake extends StayAwakePlatform {
     try {
       final p = await Process.start('systemd-inhibit', [
         '--what=$what',
-        '--who=Casama',
+        '--who=RoliBot',
         '--why=Bots are using this computer',
         '--mode=block',
         'tail',

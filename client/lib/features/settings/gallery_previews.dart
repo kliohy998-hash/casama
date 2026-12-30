@@ -295,7 +295,7 @@ class GalleryChatPreview extends StatelessWidget {
               child: Icon(LucideIcons.cloud, size: 13, color: scheme.onPrimary),
             ),
             const SizedBox(width: 8),
-            Text('Casama', style: heading),
+            Text('RoliBot', style: heading),
           ],
         ),
       ),

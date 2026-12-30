@@ -3,8 +3,8 @@
 <!-- What Android shows outside the app: widgets, their picker, notifications and their channels. -->
 <resources>
     <string name="widget_status_off">Đã tắt</string>
-    <string name="siri_signed_out">Hãy đăng nhập Casama trước.</string>
-    <string name="siri_open_to_finish">Mở Casama để hoàn tất.</string>
+    <string name="siri_signed_out">Hãy đăng nhập RoliBot trước.</string>
+    <string name="siri_open_to_finish">Mở RoliBot để hoàn tất.</string>
     <string name="siri_nothing_needs_you">Hiện không có gì cần bạn.</string>
     <string name="siri_needs_you_bots">Đang chờ bạn: {bots}.</string>
     <string name="widget_needs_you">Cần bạn</string>
@@ -44,9 +44,9 @@
     <string name="widget_in_progress">Đang làm</string>
     <string name="widget_in_review">Đang duyệt</string>
     <string name="widget_blocked">Bị chặn</string>
-    <string name="widget_sign_in">Mở Casama để đăng nhập</string>
+    <string name="widget_sign_in">Mở RoliBot để đăng nhập</string>
     <string name="widget_no_bots">Gặp gỡ bot đầu tiên</string>
-    <string name="widget_update_server">Cập nhật máy chủ Casama để dùng tiện ích này</string>
+    <string name="widget_update_server">Cập nhật máy chủ RoliBot để dùng tiện ích này</string>
     <string name="widget_needs_ok_from">{bot} cần bạn đồng ý</string>
     <string name="widget_suggests">{bot} gợi ý</string>
     <string name="widget_next_brief">Tóm tắt tiếp theo {time}</string>
@@ -97,7 +97,7 @@
     <string name="notif_live_bots_at_work">Bot đang làm việc</string>
     <string name="notif_live_step_one">1 bước</string>
     <string name="notif_live_steps">{count} bước</string>
-    <string name="widget_ask_casama">Hỏi Casama</string>
+    <string name="widget_ask_casama">Hỏi RoliBot</string>
     <string name="widget_fallback_as_of">Tính đến {time}</string>
     <string name="widget_fallback_nothing_next">Chưa có lịch hẹn nào</string>
     <string name="widget_fallback_wants_take_over">{bot} muốn bạn tiếp quản</string>
@@ -139,7 +139,7 @@
     <string name="widget_config_automatic_hint">Các lượt chạy sắp tới trên toàn bộ bot</string>
     <string name="widget_config_done">Xong</string>
     <string name="widget_config_signed_out_title">Chưa có gì để chọn</string>
-    <string name="widget_config_signed_out">Mở Casama và đăng nhập, rồi quay lại đây chọn.</string>
+    <string name="widget_config_signed_out">Mở RoliBot và đăng nhập, rồi quay lại đây chọn.</string>
     <string name="widget_config_canvas_title">Chọn canvas</string>
     <string name="widget_config_canvas_automatic_hint">Canvas được bot cập nhật gần nhất</string>
     <string name="widget_config_canvas_none">Chưa có canvas nào. Hãy bảo bot đặt nội dung lên đây.</string>
@@ -151,7 +151,7 @@
     <string name="siri_one_thing_needs_you">Có một việc cần bạn.</string>
     <string name="siri_count_things_need_you">Có {count} việc cần bạn.</string>
     <string name="siri_unlock_phone">Mở khóa điện thoại rồi thử lại.</string>
-    <string name="siri_gemini_off">Gemini đang tắt đối với Casama trên điện thoại này (Casama → Cài đặt → Quyền riêng tư).</string>
+    <string name="siri_gemini_off">Gemini đang tắt đối với RoliBot trên điện thoại này (RoliBot → Cài đặt → Quyền riêng tư).</string>
     <string name="notif_turn_on">Bật</string>
     <string name="notif_open">Mở</string>
     <string name="notif_got_it">Đã hiểu</string>
@@ -161,5 +161,5 @@
     <string name="notif_browser_using_site">{bot} đang dùng trình duyệt của bạn · {site}</string>
     <string name="notif_browser_paused_battery">Đã tạm dừng để tiết kiệm pin</string>
     <string name="notif_browser_paused">Đã tạm dừng tác vụ trình duyệt</string>
-    <string name="notif_browser_carry_on">Mở Casama để tiếp tục.</string>
+    <string name="notif_browser_carry_on">Mở RoliBot để tiếp tục.</string>
 </resources>

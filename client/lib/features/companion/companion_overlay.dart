@@ -31,7 +31,7 @@ class _CompanionOverlayState extends ConsumerState<CompanionOverlay> {
   /// it can be seen on the web, where there's no companion. Stop hides it.
   final _preview = ValueNotifier<CompanionActivity?>(
     kDebugMode && Uri.base.queryParameters.containsKey('previewActing')
-        ? const CompanionActivity(runId: 'preview', bot: 'Casama', tool: 'shell.exec', summary: 'cd "/Users/you/Downloads/drive-download-20261118T082042Z-1-001" && rm -f "Filing Dates (old).docx" "Itinerary draft.docx" && python3 fix_dates.py --filing 2027-01-01 --itinerary-start 2027-02-02')
+        ? const CompanionActivity(runId: 'preview', bot: 'RoliBot', tool: 'shell.exec', summary: 'cd "/Users/you/Downloads/drive-download-20261118T082042Z-1-001" && rm -f "Filing Dates (old).docx" "Itinerary draft.docx" && python3 fix_dates.py --filing 2027-01-01 --itinerary-start 2027-02-02')
         : null,
   );
 

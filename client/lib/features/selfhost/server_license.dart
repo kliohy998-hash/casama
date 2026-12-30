@@ -318,7 +318,7 @@ class _ServerLicensePanelState extends ConsumerState<ServerLicensePanel> {
         ),
         InkWell(
           key: const Key('licensePartners'),
-          onTap: () => openWebLink(Uri(scheme: 'mailto', path: partnersEmail, queryParameters: {'subject': 'Casama Business license'})),
+          onTap: () => openWebLink(Uri(scheme: 'mailto', path: partnersEmail, queryParameters: {'subject': 'RoliBot Business license'})),
           child: Text(
             l10n.licenseBusinessPrices(
               _businessMonthlyUsd.humanizedCurrency(l10n.localeName, 'USD', decimalDigits: 0),

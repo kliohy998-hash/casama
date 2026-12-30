@@ -104,7 +104,7 @@ class DesktopShell {
         Telemetry.captureException(StateError('tray icon not created'), StackTrace.current, context: {'service': 'tray'}, warning: true);
       } else {
         tray.icon = ImageAsset.fromAsset('assets/tray_icon.png');
-        tray.setTooltip('Casama');
+        tray.setTooltip('RoliBot');
         tray.setContextMenuTrigger(ContextMenuTrigger.clicked);
         _showFeed(ref.read(islandFeedProvider));
         tray.setVisible(true);

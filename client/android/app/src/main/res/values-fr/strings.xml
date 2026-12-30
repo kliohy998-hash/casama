@@ -3,8 +3,8 @@
 <!-- What Android shows outside the app: widgets, their picker, notifications and their channels. -->
 <resources>
     <string name="widget_status_off">Désactivé</string>
-    <string name="siri_signed_out">Connectez-vous d\'abord à Casama.</string>
-    <string name="siri_open_to_finish">Ouvrez Casama pour terminer.</string>
+    <string name="siri_signed_out">Connectez-vous d\'abord à RoliBot.</string>
+    <string name="siri_open_to_finish">Ouvrez RoliBot pour terminer.</string>
     <string name="siri_nothing_needs_you">Rien ne vous attend pour le moment.</string>
     <string name="siri_needs_you_bots">En attente de votre réponse : {bots}.</string>
     <string name="widget_needs_you">Vous attend</string>
@@ -44,9 +44,9 @@
     <string name="widget_in_progress">En cours</string>
     <string name="widget_in_review">En révision</string>
     <string name="widget_blocked">Bloquées</string>
-    <string name="widget_sign_in">Ouvrir Casama pour se connecter</string>
+    <string name="widget_sign_in">Ouvrir RoliBot pour se connecter</string>
     <string name="widget_no_bots">Rencontrez votre premier bot</string>
-    <string name="widget_update_server">Mettez à jour votre serveur Casama pour utiliser ce widget</string>
+    <string name="widget_update_server">Mettez à jour votre serveur RoliBot pour utiliser ce widget</string>
     <string name="widget_needs_ok_from">{bot} attend votre accord</string>
     <string name="widget_suggests">{bot} suggère</string>
     <string name="widget_next_brief">Prochain résumé {time}</string>
@@ -97,7 +97,7 @@
     <string name="notif_live_bots_at_work">Bots au travail</string>
     <string name="notif_live_step_one">1 étape</string>
     <string name="notif_live_steps">{count} étapes</string>
-    <string name="widget_ask_casama">Demander à Casama</string>
+    <string name="widget_ask_casama">Demander à RoliBot</string>
     <string name="widget_fallback_as_of">À {time}</string>
     <string name="widget_fallback_nothing_next">Rien à venir</string>
     <string name="widget_fallback_wants_take_over">{bot} vous demande de prendre le contrôle</string>
@@ -139,7 +139,7 @@
     <string name="widget_config_automatic_hint">Les prochaines exécutions, tous bots confondus</string>
     <string name="widget_config_done">Terminé</string>
     <string name="widget_config_signed_out_title">Rien à choisir pour le moment</string>
-    <string name="widget_config_signed_out">Ouvrez Casama et connectez-vous, puis choisissez ici.</string>
+    <string name="widget_config_signed_out">Ouvrez RoliBot et connectez-vous, puis choisissez ici.</string>
     <string name="widget_config_canvas_title">Choisir un canevas</string>
     <string name="widget_config_canvas_automatic_hint">Celui qu\'un bot a défini le plus récemment</string>
     <string name="widget_config_canvas_none">Aucun canevas pour le moment. Demandez à un bot de mettre quelque chose ici.</string>
@@ -151,7 +151,7 @@
     <string name="siri_one_thing_needs_you">Une chose vous attend.</string>
     <string name="siri_count_things_need_you">{count} choses vous attendent.</string>
     <string name="siri_unlock_phone">Déverrouillez votre téléphone et réessayez.</string>
-    <string name="siri_gemini_off">Gemini est désactivé pour Casama sur ce téléphone (Casama → Réglages → Confidentialité).</string>
+    <string name="siri_gemini_off">Gemini est désactivé pour RoliBot sur ce téléphone (RoliBot → Réglages → Confidentialité).</string>
     <string name="notif_turn_on">Activer</string>
     <string name="notif_open">Ouvrir</string>
     <string name="notif_got_it">Compris</string>
@@ -161,5 +161,5 @@
     <string name="notif_browser_using_site">{bot} utilise votre navigateur · {site}</string>
     <string name="notif_browser_paused_battery">En pause pour économiser la batterie</string>
     <string name="notif_browser_paused">Tâche du navigateur en pause</string>
-    <string name="notif_browser_carry_on">Ouvrez Casama pour continuer.</string>
+    <string name="notif_browser_carry_on">Ouvrez RoliBot pour continuer.</string>
 </resources>

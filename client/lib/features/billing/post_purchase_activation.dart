@@ -117,7 +117,7 @@ class PostPurchaseActivationSheet extends ConsumerWidget {
         ? 'You now have higher daily limits, cloud computer time, and proactive routines. Cancel anytime in Billing.'
         : 'Your upgraded daily limits, cloud computer time, and proactive routines are ready to use.';
     final founderLine = country?.founderThankYouLine ??
-        'Thank you for backing Casama — every subscription directly helps our small team build this for you. Hit support anytime; I read every note.';
+        'Thank you for backing RoliBot — every subscription directly helps our small team build this for you. Hit support anytime; I read every note.';
 
     return SingleChildScrollView(
       padding: EdgeInsets.fromLTRB(
@@ -174,7 +174,7 @@ class PostPurchaseActivationSheet extends ConsumerWidget {
                     children: [
                       Expanded(
                         child: Text(
-                          '— Oliver, founder of Casama',
+                          '— Oliver, founder of RoliBot',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: theme.textTheme.labelSmall?.copyWith(

@@ -155,7 +155,7 @@ class _CallTabTitleState extends State<CallTabTitle> {
     _tick?.cancel();
     unawaited(
       SystemChrome.setApplicationSwitcherDescription(
-        const ApplicationSwitcherDescription(label: 'Casama'),
+        const ApplicationSwitcherDescription(label: 'RoliBot'),
       ),
     );
     super.dispose();

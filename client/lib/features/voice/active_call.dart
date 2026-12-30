@@ -515,7 +515,7 @@ class CallController extends ChangeNotifier {
     _maxWarnTimer = Timer(left - warning < Duration.zero ? Duration.zero : left - warning, () {
       // Intentionally not translated: these go to the voice model, not the user.
       _call?.tellModel(
-        '(Note from Casama, not from the user: this call reaches its ${max.inMinutes}-minute limit '
+        '(Note from RoliBot, not from the user: this call reaches its ${max.inMinutes}-minute limit '
         'in about ${_roughly(warning)}. At the next natural pause, tell the user in one short '
         "sentence that the call is reaching its time limit and you'll have to hang up soon, then "
         'carry on.)',
@@ -534,7 +534,7 @@ class CallController extends ChangeNotifier {
     if (call == null || _ending || over || _wrappingUp) return;
     _wrappingUp = true;
     call.tellModel(
-      '(Note from Casama, not from the user: this call has reached its time limit, so it ends '
+      '(Note from RoliBot, not from the user: this call has reached its time limit, so it ends '
       'now. Say goodbye in one or two short sentences: say why, and that anything left carries on '
       "in the chat. Don't call tools or start anything new.)",
     );
@@ -1309,7 +1309,7 @@ final activeCallProvider = Provider<ActiveCall>((ref) {
       defaultComputerId: ref.read(botProvider(botId))?.defaultComputerId,
       places: ref.read(botPlacesProvider(botId)).value,
     )?.id,
-    botNameOf: (botId) => ref.read(botProvider(botId))?.name ?? 'Casama',
+    botNameOf: (botId) => ref.read(botProvider(botId))?.name ?? 'RoliBot',
     botAvatarOf: (botId) => ref.read(botProvider(botId))?.avatarUrl,
     system: () => ref.read(callSystemProvider)(),
     interruptionsOf: () => ref.read(callInterruptionsProvider)(),

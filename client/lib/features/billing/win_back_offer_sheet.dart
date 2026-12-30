@@ -245,14 +245,14 @@ class _WinBackOfferSheetState extends ConsumerState<_WinBackOfferSheet> {
             ),
             const SizedBox(height: AppSpace.sm),
             Text(
-              widget.isPrepaid ? 'Prefer no subscription?' : 'Unlock a full year of Casama Lite',
+              widget.isPrepaid ? 'Prefer no subscription?' : 'Unlock a full year of RoliBot Lite',
               style: context.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: AppSpace.xs),
             Text(
               widget.isPrepaid
-                  ? 'Pay once for 1 full year of Casama Lite — AI chat, image editing, pages, slides, and connected apps. No recurring billing.'
-                  : 'Get 1 full year of Casama Lite at our best annual rate — AI chat, image editing, pages, slides, and connected apps.',
+                  ? 'Pay once for 1 full year of RoliBot Lite — AI chat, image editing, pages, slides, and connected apps. No recurring billing.'
+                  : 'Get 1 full year of RoliBot Lite at our best annual rate — AI chat, image editing, pages, slides, and connected apps.',
               style: context.textTheme.bodyMedium?.copyWith(
                 color: scheme.onSurfaceVariant,
                 height: 1.4,
@@ -272,7 +272,7 @@ class _WinBackOfferSheetState extends ConsumerState<_WinBackOfferSheet> {
               label: Text(
                 widget.isPrepaid
                     ? 'Get 1-Year Pass — ${widget.priceText}'
-                    : 'Get Casama Lite — ${widget.priceText}',
+                    : 'Get RoliBot Lite — ${widget.priceText}',
               ),
             ),
             const SizedBox(height: AppSpace.xs),

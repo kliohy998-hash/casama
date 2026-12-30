@@ -84,7 +84,7 @@ class LimitCard extends ConsumerWidget {
     }
     if (code == 'plan_required') {
       return upsellsAllowed
-          ? 'Upgrade to unlock this feature on Casama Cloud, or add your own model key in Settings.'
+          ? 'Upgrade to unlock this feature on RoliBot Cloud, or add your own model key in Settings.'
           : 'Add a model key or use a local model in Settings to use this feature.';
     }
     return null;

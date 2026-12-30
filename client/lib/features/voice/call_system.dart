@@ -135,7 +135,7 @@ class CallKitCallSystem implements CallSystem {
         CallKitParams(
           id: id,
           nameCaller: call.botName,
-          appName: 'Casama',
+          appName: 'RoliBot',
           handle: call.botName,
           type: 0,
           extra: {'live_call_id': call.id},

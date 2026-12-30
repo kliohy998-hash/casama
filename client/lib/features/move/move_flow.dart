@@ -159,7 +159,7 @@ class _MoveCheckScreenState extends ConsumerState<MoveCheckScreen> {
         Text(
           l10n.wsMoveCheckTo(
             c.toCloud
-                ? 'Casama Cloud'
+                ? 'RoliBot Cloud'
                 : moveServerName(context, widget.target.url),
           ),
           style: text.titleMedium,

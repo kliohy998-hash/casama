@@ -139,5 +139,5 @@ class _MovedWorkspaceGateState extends ConsumerState<MovedWorkspaceGate> {
 /// Casama Cloud's address in the words ("Casama Cloud") or the server's host.
 String moveServerName(BuildContext context, String url) =>
     Uri.tryParse(url)?.host == Uri.parse(casamaCloudApi).host
-    ? 'Casama Cloud'
+    ? 'RoliBot Cloud'
     : (Uri.tryParse(url)?.host ?? url);

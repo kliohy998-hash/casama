@@ -235,7 +235,7 @@ class AppBrowserService with WidgetsBindingObserver {
         keepGoing: keepGoing,
         settingOn: settingOn,
         runId: run.id,
-        botName: run.botName.isEmpty ? 'Casama' : run.botName,
+        botName: run.botName.isEmpty ? 'RoliBot' : run.botName,
         conversationId: run.conversationId,
         site: session.host,
       );
@@ -252,7 +252,7 @@ class AppBrowserService with WidgetsBindingObserver {
         final tag = 'browser-wait-${run.id}';
         _lastReminderTag = tag;
         background.markReminderScheduled(run.id);
-        final bot = run.botName.isEmpty ? 'Casama' : run.botName;
+        final bot = run.botName.isEmpty ? 'RoliBot' : run.botName;
         await channel.scheduleReminder(
           delayMs: background.reminderDelay.inMilliseconds,
           title: AppLanguage.strings().appBrowserStillUsingTitle(bot),
@@ -352,10 +352,10 @@ class AppBrowserService with WidgetsBindingObserver {
       final (title, body) = switch (reason) {
         'battery_saver' || 'low_battery' => (
           'Paused to save battery',
-          'Open Casama to carry on.',
+          'Open RoliBot to carry on.',
         ),
-        'cap' => ('Browser task paused', 'Open Casama to carry on.'),
-        'idle' => ('Browser task paused', 'Open Casama to carry on.'),
+        'cap' => ('Browser task paused', 'Open RoliBot to carry on.'),
+        'idle' => ('Browser task paused', 'Open RoliBot to carry on.'),
         _ => (null, null),
       };
       await _ref
@@ -379,7 +379,7 @@ class AppBrowserService with WidgetsBindingObserver {
     final channel = _ref.read(appBrowserChannelProvider);
     final status = await channel.batteryStatus();
     background.markBackgroundDone(endBattery: status.battery);
-    final bot = run.botName.isEmpty ? 'Casama' : run.botName;
+    final bot = run.botName.isEmpty ? 'RoliBot' : run.botName;
     final linkPath = run.conversationId != null
         ? '/bots/${run.botId}/chat?c=${run.conversationId}'
         : '/bots/${run.botId}/chat';

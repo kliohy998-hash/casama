@@ -424,7 +424,7 @@ class AppBrowserController extends Notifier<AppBrowserSession>
             active: active,
             keepGoing: keepGoing,
             runId: run?.id,
-            bot: run?.botName.isNotEmpty == true ? run!.botName : 'Casama',
+            bot: run?.botName.isNotEmpty == true ? run!.botName : 'RoliBot',
             site: state.host ?? '',
             step: stepLabel ?? 'Working in your browser',
             link: linkPath,
@@ -507,7 +507,7 @@ class AppBrowserController extends Notifier<AppBrowserSession>
     if (const {'console', 'network', 'page_text'}.contains(call.action)) {
       return _fail(
         'unsupported',
-        "That isn't available in the browser inside Casama; use your own computer for it.",
+        "That isn't available in the browser inside RoliBot; use your own computer for it.",
       );
     }
     if (_stopped.contains(run.id)) return _stoppedFail();
@@ -567,7 +567,7 @@ class AppBrowserController extends Notifier<AppBrowserSession>
           );
         }
         if (call.action == 'ask' || call.action == 'handoff') {
-          final bot = run.botName.isNotEmpty ? run.botName : 'Casama';
+          final bot = run.botName.isNotEmpty ? run.botName : 'RoliBot';
           final linkPath = run.conversationId != null
               ? '/bots/${run.botId}/chat?c=${run.conversationId}'
               : '/bots/${run.botId}/chat';
@@ -1124,7 +1124,7 @@ class AppBrowserController extends Notifier<AppBrowserSession>
     AppSiteRefused r,
   ) => _fail('refused', switch (r.why) {
     'not_web' => "The phone's browser opens web pages only (http or https).",
-    'casama' => "Casama's own pages can't be opened in the browser inside Casama.",
+    'casama' => "RoliBot's own pages can't be opened in the browser inside RoliBot.",
     'blocked' => '${r.host} is on the never list; the phone won\'t open it.',
     _ =>
       '${r.host} is a ${r.why} site, which is off in the phone\'s browser unless the person turns it on.',
@@ -1816,12 +1816,12 @@ class AppBrowserController extends Notifier<AppBrowserSession>
 
   Map<String, Object?> _stoppedFail() => _fail(
     'away',
-    'The person stopped you using the browser inside Casama on their device. Carry on with your own computer, or ask them.',
+    'The person stopped you using the browser inside RoliBot on their device. Carry on with your own computer, or ask them.',
   );
 
   Map<String, Object?> _away() => _fail(
     'away',
-    "The person's chat isn't open on their device, so the browser inside Casama can't be used now. Carry on with your own computer, or wait for them.",
+    "The person's chat isn't open on their device, so the browser inside RoliBot can't be used now. Carry on with your own computer, or wait for them.",
   );
 
   /// [main], or [onTimeout] after [after], or [onCancel] once [cancelled] completes; the timer is

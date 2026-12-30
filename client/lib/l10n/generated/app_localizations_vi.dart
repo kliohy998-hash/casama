@@ -10,7 +10,7 @@ class AppLocalizationsVi extends AppLocalizations {
   AppLocalizationsVi([String locale = 'vi']) : super(locale);
 
   @override
-  String get appTitle => 'Casama';
+  String get appTitle => 'RoliBot';
 
   @override
   String tabTitle(String page, String app) {
@@ -82,7 +82,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Khởi động lại ứng dụng có thể sẽ khắc phục được.';
 
   @override
-  String get signInTitle => 'Đăng nhập Casama';
+  String get signInTitle => 'Đăng nhập RoliBot';
 
   @override
   String get signUpTitle => 'Tạo tài khoản';
@@ -169,7 +169,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get authEmailCheckFailed =>
-      'Hiện chưa gửi được email đó. Hãy cập nhật Casama nếu có bản cập nhật, rồi thử lại.';
+      'Hiện chưa gửi được email đó. Hãy cập nhật RoliBot nếu có bản cập nhật, rồi thử lại.';
 
   @override
   String tooManyRequestsWait(int seconds) {
@@ -1907,7 +1907,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get dictationDeviceFailed =>
-      'Tính năng đọc chính tả của thiết bị đã ngừng hoạt động, nên micro đã chuyển lại sang Casama.';
+      'Tính năng đọc chính tả của thiết bị đã ngừng hoạt động, nên micro đã chuyển lại sang RoliBot.';
 
   @override
   String get dictationDevicePermission =>
@@ -2292,7 +2292,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get callVoiceConsentBody =>
-      'Trong cuộc gọi trực tiếp, Casama gửi giọng nói và nội dung bạn nói thẳng tới Google Gemini Live; Gemini nghe và đọc to câu trả lời của bot. Trên Casama Cloud, lời thoại cuộc gọi còn đi qua OpenRouter tới DeepSeek (để tạo câu trả lời) và tới TypeSafe, Perplexity, OpenAI (để kiểm tra an toàn và hành động), với mức bảo vệ dữ liệu tương đương và không bao giờ dùng để huấn luyện AI. Không có gì được gửi đi cho đến khi bạn đồng ý. Bạn có thể dừng việc này bất cứ lúc nào trong Cài đặt › Quyền riêng tư.';
+      'Trong cuộc gọi trực tiếp, RoliBot gửi giọng nói và nội dung bạn nói thẳng tới Google Gemini Live; Gemini nghe và đọc to câu trả lời của bot. Trên RoliBot Cloud, lời thoại cuộc gọi còn đi qua OpenRouter tới DeepSeek (để tạo câu trả lời) và tới TypeSafe, Perplexity, OpenAI (để kiểm tra an toàn và hành động), với mức bảo vệ dữ liệu tương đương và không bao giờ dùng để huấn luyện AI. Không có gì được gửi đi cho đến khi bạn đồng ý. Bạn có thể dừng việc này bất cứ lúc nào trong Cài đặt › Quyền riêng tư.';
 
   @override
   String get callVoiceConsentAgree => 'Đồng ý và gọi';
@@ -2674,7 +2674,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Đang bật: bot bạn cho phép có thể dùng máy tính này';
 
   @override
-  String get companionError => 'Không kết nối được Casama; đang thử lại';
+  String get companionError => 'Không kết nối được RoliBot; đang thử lại';
 
   @override
   String get companionOff => 'Đang tắt';
@@ -2800,7 +2800,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String botYourComputerHow(String bot) {
-    return 'Để cho phép $bot làm việc trên máy tính của bạn, hãy mở Casama trên máy đó và bật tại Cài đặt → Dùng máy tính này cho bot → Bot được phép. Dù sao bot vẫn giữ máy tính riêng của mình.';
+    return 'Để cho phép $bot làm việc trên máy tính của bạn, hãy mở RoliBot trên máy đó và bật tại Cài đặt → Dùng máy tính này cho bot → Bot được phép. Dù sao bot vẫn giữ máy tính riêng của mình.';
   }
 
   @override
@@ -2875,14 +2875,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminAboutCosts =>
-      'What Casama spends, what it charges, and the margin.';
+      'What RoliBot spends, what it charges, and the margin.';
 
   @override
   String get adminAboutPricing => 'Plans, credit packs and markup.';
 
   @override
   String get adminAboutVendors =>
-      'Usage and balances at the services Casama pays for.';
+      'Usage and balances at the services RoliBot pays for.';
 
   @override
   String get adminAboutResets =>
@@ -2901,7 +2901,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Who\'s waiting to get in, invites and the sign-up gate.';
 
   @override
-  String get adminAboutSupport => 'Help requests from people using Casama.';
+  String get adminAboutSupport => 'Help requests from people using RoliBot.';
 
   @override
   String get adminAboutReports => 'Content and links people reported.';
@@ -4226,7 +4226,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get connectionsTitle => 'Kết nối ứng dụng';
 
   @override
-  String get connectionsServerComposio => 'Tài khoản Composio của Casama';
+  String get connectionsServerComposio => 'Tài khoản Composio của RoliBot';
 
   @override
   String get connectionsServerComposioHelp =>
@@ -4241,7 +4241,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get connectionsNoComposioKey =>
-      'Thêm COMPOSIO_API_KEY vào máy chủ này để dùng tài khoản của Casama.';
+      'Thêm COMPOSIO_API_KEY vào máy chủ này để dùng tài khoản của RoliBot.';
 
   @override
   String get connectionsGoogleTitle => 'Ứng dụng Google';
@@ -4290,12 +4290,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String updateAvailable(String latest, String current) {
-    return 'Đã có Casama $latest (bạn đang chạy $current)';
+    return 'Đã có RoliBot $latest (bạn đang chạy $current)';
   }
 
   @override
   String casamaVersion(String version) {
-    return 'Casama $version';
+    return 'RoliBot $version';
   }
 
   @override
@@ -4361,18 +4361,18 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get connectingToServer => 'Đang kết nối với Casama…';
+  String get connectingToServer => 'Đang kết nối với RoliBot…';
 
   @override
-  String get cannotReachServer => 'Không kết nối được máy chủ Casama';
+  String get cannotReachServer => 'Không kết nối được máy chủ RoliBot';
 
   @override
   String get connectionFailed =>
-      'Không kết nối được máy chủ Casama. Kiểm tra kết nối mạng rồi thử lại.';
+      'Không kết nối được máy chủ RoliBot. Kiểm tra kết nối mạng rồi thử lại.';
 
   @override
   String get serverNotResponding =>
-      'Máy chủ Casama hiện không phản hồi. Thử lại sau giây lát.';
+      'Máy chủ RoliBot hiện không phản hồi. Thử lại sau giây lát.';
 
   @override
   String cannotReachServerHelp(String url) {
@@ -4533,7 +4533,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get manageSubscription => 'Quản lý gói đăng ký';
 
   @override
-  String get compViaCasama => 'Miễn phí từ Casama';
+  String get compViaCasama => 'Miễn phí từ RoliBot';
 
   @override
   String compFreeUntil(String date) {
@@ -4597,15 +4597,15 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String redeemCodeDoneBody(String plan, String date) {
-    return 'Không gian làm việc của bạn có $plan miễn phí đến $date. Mở Casama trên bất kỳ thiết bị nào để sử dụng.';
+    return 'Không gian làm việc của bạn có $plan miễn phí đến $date. Mở RoliBot trên bất kỳ thiết bị nào để sử dụng.';
   }
 
   @override
-  String get redeemCodeAppsTitle => 'Tải ứng dụng Casama';
+  String get redeemCodeAppsTitle => 'Tải ứng dụng RoliBot';
 
   @override
   String redeemCodeAppsBody(String plan) {
-    return 'Casama hoạt động tốt nhất trên ứng dụng gốc cho iPhone, Android, Mac, Windows và Linux. Đăng nhập bằng tài khoản này và gói $plan đã sẵn sàng.';
+    return 'RoliBot hoạt động tốt nhất trên ứng dụng gốc cho iPhone, Android, Mac, Windows và Linux. Đăng nhập bằng tài khoản này và gói $plan đã sẵn sàng.';
   }
 
   @override
@@ -4618,7 +4618,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get redeemCodeStartNow => 'Bắt đầu trò chuyện';
 
   @override
-  String get redeemCodeOtherDevices => 'Cài Casama trên thiết bị khác';
+  String get redeemCodeOtherDevices => 'Cài RoliBot trên thiết bị khác';
 
   @override
   String get redeemCodeOpenBilling => 'Mở Thanh toán';
@@ -4648,14 +4648,14 @@ class AppLocalizationsVi extends AppLocalizations {
   String get noBillableUsage => 'Chưa có mức sử dụng tính phí.';
 
   @override
-  String get linkCloud => 'Casama Link';
+  String get linkCloud => 'RoliBot Link';
 
   @override
   String get linkCloudHelp =>
-      'Kết nối Casama tự lưu trữ với không gian làm việc này. Địa chỉ công khai và thông báo được miễn phí; máy tính đám mây và tín dụng mô hình được tính phí tại đây.';
+      'Kết nối RoliBot tự lưu trữ với không gian làm việc này. Địa chỉ công khai và thông báo được miễn phí; máy tính đám mây và tín dụng mô hình được tính phí tại đây.';
 
   @override
-  String get linkCloudNewKey => 'Khóa Casama Link mới';
+  String get linkCloudNewKey => 'Khóa RoliBot Link mới';
 
   @override
   String get linkCloudKeyCreated => 'Đã tạo khóa';
@@ -4684,7 +4684,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Nhập địa chỉ máy chủ như https://casama.example.com hoặc http://192.168.1.20:8080.';
 
   @override
-  String get serverResetToDefault => 'Đặt lại về Casama Cloud';
+  String get serverResetToDefault => 'Đặt lại về RoliBot Cloud';
 
   @override
   String get connect => 'Kết nối';
@@ -4835,12 +4835,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String serverNotChecked(String host) {
-    return 'Casama chưa kiểm tra máy chủ này. Chỉ kết nối nếu bạn tin tưởng $host.';
+    return 'RoliBot chưa kiểm tra máy chủ này. Chỉ kết nối nếu bạn tin tưởng $host.';
   }
 
   @override
   String get serverNotCheckedShort =>
-      'Casama chưa kiểm tra máy chủ này. Chỉ kết nối nếu bạn tin tưởng người vận hành.';
+      'RoliBot chưa kiểm tra máy chủ này. Chỉ kết nối nếu bạn tin tưởng người vận hành.';
 
   @override
   String get serverAddressLabel => 'Địa chỉ máy chủ';
@@ -4865,7 +4865,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String serverSignInUnavailable(String name) {
-    return '$name không hỗ trợ đăng nhập qua trình duyệt từ máy chủ Casama này. Hãy dùng khóa.';
+    return '$name không hỗ trợ đăng nhập qua trình duyệt từ máy chủ RoliBot này. Hãy dùng khóa.';
   }
 
   @override
@@ -4888,7 +4888,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String serverNeedsThisComputer(String name) {
-    return '$name chạy trên máy tính của bạn. Mở Casama trên máy đó và bật Dùng máy tính này để thêm.';
+    return '$name chạy trên máy tính của bạn. Mở RoliBot trên máy đó và bật Dùng máy tính này để thêm.';
   }
 
   @override
@@ -4961,33 +4961,33 @@ class AppLocalizationsVi extends AppLocalizations {
   String get autoUpdatesHelp => 'Cài đặt phiên bản mới khi bạn thoát ứng dụng.';
 
   @override
-  String get upToDate => 'Casama đã ở bản mới nhất';
+  String get upToDate => 'RoliBot đã ở bản mới nhất';
 
   @override
   String get noReleasesToCheck =>
       'Chưa có bản phát hành nào cho máy tính này, nên chưa có gì để so sánh với phiên bản này.';
 
   @override
-  String get updateBannerTitle => 'Đã có phiên bản Casama mới';
+  String get updateBannerTitle => 'Đã có phiên bản RoliBot mới';
 
   @override
   String get updateNewVersion => 'Có bản cập nhật mới';
 
   @override
-  String get updateDownloaded => 'Đã tải xuống phiên bản Casama mới';
+  String get updateDownloaded => 'Đã tải xuống phiên bản RoliBot mới';
 
   @override
   String get updateRestart => 'Khởi động lại';
 
   @override
-  String get updateWebUpdated => 'Casama đã được cập nhật';
+  String get updateWebUpdated => 'RoliBot đã được cập nhật';
 
   @override
   String get updateReload => 'Tải lại';
 
   @override
   String updateReady(String version) {
-    return 'Đã có Casama $version';
+    return 'Đã có RoliBot $version';
   }
 
   @override
@@ -4997,7 +4997,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String whatsNewTitle(String version) {
-    return 'Điểm mới trong Casama $version';
+    return 'Điểm mới trong RoliBot $version';
   }
 
   @override
@@ -5008,7 +5008,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get whatsNew162Updates =>
-      'Casama sẽ báo cho bạn khi có phiên bản mới, và ứng dụng web tự cập nhật khi bạn không có mặt.';
+      'RoliBot sẽ báo cho bạn khi có phiên bản mới, và ứng dụng web tự cập nhật khi bạn không có mặt.';
 
   @override
   String get whatsNew010Calls =>
@@ -5016,7 +5016,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get whatsNew010Looks =>
-      'Tùy biến Casama theo ý bạn: diện mạo, bảng màu, phông chữ và hình nền trong Cài đặt → Giao diện, cùng nhiều lựa chọn từ Kho mẫu.';
+      'Tùy biến RoliBot theo ý bạn: diện mạo, bảng màu, phông chữ và hình nền trong Cài đặt → Giao diện, cùng nhiều lựa chọn từ Kho mẫu.';
 
   @override
   String get whatsNew010AboutYou =>
@@ -5635,7 +5635,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get casamaCloudIncluded => 'Đi kèm gói';
 
   @override
-  String get casamaCloudModelLocked => 'Casama chọn mô hình này.';
+  String get casamaCloudModelLocked => 'RoliBot chọn mô hình này.';
 
   @override
   String get serverVoiceSetUp =>
@@ -5772,7 +5772,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String personalComputerOfflineNamed(String name) {
-    return '$name đang ngoại tuyến. Hãy mở Casama trên máy đó và bật “Dùng máy tính này cho bot”. Máy tính của bạn không bao giờ tốn giờ máy tính trong gói.';
+    return '$name đang ngoại tuyến. Hãy mở RoliBot trên máy đó và bật “Dùng máy tính này cho bot”. Máy tính của bạn không bao giờ tốn giờ máy tính trong gói.';
   }
 
   @override
@@ -5815,7 +5815,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get measureAdsHelp =>
-      'Cho phép Casama báo cho Meta biết khi người đã xem quảng cáo của chúng tôi tham gia hoặc đăng ký trả phí. Casama không bao giờ hiển thị quảng cáo.';
+      'Cho phép RoliBot báo cho Meta biết khi người đã xem quảng cáo của chúng tôi tham gia hoặc đăng ký trả phí. RoliBot không bao giờ hiển thị quảng cáo.';
 
   @override
   String get measureAdsNeedsUsageData =>
@@ -5826,7 +5826,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get trackingAllowed =>
-      'Được phép. SDK của Meta chạy trên thiết bị này và Casama có thể báo cho Meta biết khi bạn tham gia hoặc đăng ký trả phí sau khi xem quảng cáo của chúng tôi. Bạn có thể thay đổi trong ứng dụng Cài đặt.';
+      'Được phép. SDK của Meta chạy trên thiết bị này và RoliBot có thể báo cho Meta biết khi bạn tham gia hoặc đăng ký trả phí sau khi xem quảng cáo của chúng tôi. Bạn có thể thay đổi trong ứng dụng Cài đặt.';
 
   @override
   String get trackingNotAllowed =>
@@ -5834,7 +5834,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get trackingNotAsked =>
-      'Casama chưa hỏi. Cho đến khi bạn cho phép, không có dữ liệu nào từ thiết bị này được gửi tới Meta.';
+      'RoliBot chưa hỏi. Cho đến khi bạn cho phép, không có dữ liệu nào từ thiết bị này được gửi tới Meta.';
 
   @override
   String get trackingOpenSettings => 'Mở Cài đặt';
@@ -6034,7 +6034,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get serverHelp =>
-      'Dùng máy chủ Casama của riêng bạn. Nhập địa chỉ bạn hoặc quản trị viên đã thiết lập.';
+      'Dùng máy chủ RoliBot của riêng bạn. Nhập địa chỉ bạn hoặc quản trị viên đã thiết lập.';
 
   @override
   String get ssoHelp =>
@@ -6316,7 +6316,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Dán mã ai đó đã chia sẻ với bạn. Mã bắt đầu bằng casama-theme:';
 
   @override
-  String get invalidThemeCode => 'Đây không phải mã diện mạo Casama.';
+  String get invalidThemeCode => 'Đây không phải mã diện mạo RoliBot.';
 
   @override
   String themeImported(String name) {
@@ -6527,7 +6527,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String usageAskPrompt(String period, String summary) {
-    return 'Đây là mức sử dụng Casama của tôi trong $period. Hãy giúp tôi hiểu tiền đã chi vào đâu và cách tiết kiệm hơn. Bạn cũng có thể kiểm tra số liệu trực tiếp bằng công cụ mức sử dụng.\n\n$summary';
+    return 'Đây là mức sử dụng RoliBot của tôi trong $period. Hãy giúp tôi hiểu tiền đã chi vào đâu và cách tiết kiệm hơn. Bạn cũng có thể kiểm tra số liệu trực tiếp bằng công cụ mức sử dụng.\n\n$summary';
   }
 
   @override
@@ -6591,7 +6591,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get creditsDailyExplainer =>
-      'Mức mà gói của bạn có thể chi mỗi ngày cho các mô hình, giọng nói và ứng dụng của Casama, bất kể còn bao nhiêu tín dụng.';
+      'Mức mà gói của bạn có thể chi mỗi ngày cho các mô hình, giọng nói và ứng dụng của RoliBot, bất kể còn bao nhiêu tín dụng.';
 
   @override
   String get creditsDailyReached =>
@@ -6692,7 +6692,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get serviceKeysIntro =>
-      'Casama vận hành sẵn mô hình, giọng nói và hình ảnh cho bạn. Chỉ thêm khóa ở đây nếu muốn dùng dịch vụ tìm kiếm, bản đồ hoặc dữ liệu riêng. Khóa được lưu mã hóa và không bao giờ hiển thị lại.';
+      'RoliBot vận hành sẵn mô hình, giọng nói và hình ảnh cho bạn. Chỉ thêm khóa ở đây nếu muốn dùng dịch vụ tìm kiếm, bản đồ hoặc dữ liệu riêng. Khóa được lưu mã hóa và không bao giờ hiển thị lại.';
 
   @override
   String get choosePersona => 'Chọn hình mẫu';
@@ -6880,7 +6880,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String adminSetupNeeded(String app) {
-    return 'One-click sign-in for $app needs a one-time setup by whoever runs this Casama server.';
+    return 'One-click sign-in for $app needs a one-time setup by whoever runs this RoliBot server.';
   }
 
   @override
@@ -7022,7 +7022,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get providerReconnectHint =>
-      'Đăng nhập trực tiếp với Casama để giảm chi phí gọi ứng dụng';
+      'Đăng nhập trực tiếp với RoliBot để giảm chi phí gọi ứng dụng';
 
   @override
   String get noProviderAccounts =>
@@ -7341,7 +7341,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get twoStepPromptAccount => 'Đang đăng nhập với';
 
   @override
-  String get casamaCloudName => 'Casama Cloud';
+  String get casamaCloudName => 'RoliBot Cloud';
 
   @override
   String get newPasswordFor => 'Mật khẩu mới cho';
@@ -7613,7 +7613,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get workspaceSuspendedBannerCloud =>
-      'Không gian làm việc này bị đình chỉ vì vi phạm điều khoản sử dụng của Casama. Bot không thể chạy và máy tính không thể khởi động, nhưng không có gì bị xóa.';
+      'Không gian làm việc này bị đình chỉ vì vi phạm điều khoản sử dụng của RoliBot. Bot không thể chạy và máy tính không thể khởi động, nhưng không có gì bị xóa.';
 
   @override
   String get suspendNotifyOwners =>
@@ -7754,7 +7754,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get localMcpOAuthHelp =>
-      'Casama mở trình duyệt để bạn đăng nhập vào máy chủ này. Phiên đăng nhập chỉ lưu trên máy tính này.';
+      'RoliBot mở trình duyệt để bạn đăng nhập vào máy chủ này. Phiên đăng nhập chỉ lưu trên máy tính này.';
 
   @override
   String get localMcpNetworkWarning =>
@@ -7841,12 +7841,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String mcpSignInElsewhereHelp(String device) {
-    return 'Mở Casama trên $device và đăng nhập tại đó.';
+    return 'Mở RoliBot trên $device và đăng nhập tại đó.';
   }
 
   @override
   String get mcpSignInElsewhereUnknownHelp =>
-      'Mở Casama trên máy tính chạy công cụ này rồi đăng nhập tại đó.';
+      'Mở RoliBot trên máy tính chạy công cụ này rồi đăng nhập tại đó.';
 
   @override
   String mcpQuestionTitle(String connection) {
@@ -7919,7 +7919,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String ownAgentCommandHelp(String task, String folder, String result_file) {
-    return 'Đặt $task vào vị trí tác vụ; Casama sẽ trích dẫn nó. Mọi câu lệnh trong đó phải bắt đầu bằng tên câu lệnh. Bạn cũng có thể dùng $folder, và $result_file khi agent ghi câu trả lời ra tệp.';
+    return 'Đặt $task vào vị trí tác vụ; RoliBot sẽ trích dẫn nó. Mọi câu lệnh trong đó phải bắt đầu bằng tên câu lệnh. Bạn cũng có thể dùng $folder, và $result_file khi agent ghi câu trả lời ra tệp.';
   }
 
   @override
@@ -8283,7 +8283,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get changedByPerson => 'Thay đổi bởi người dùng';
 
   @override
-  String get changedBySystem => 'Thay đổi bởi Casama';
+  String get changedBySystem => 'Thay đổi bởi RoliBot';
 
   @override
   String get fieldName => 'tên';
@@ -8712,7 +8712,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get saveAsFile => 'Lưu thành tệp';
 
   @override
-  String get notABotTemplate => 'Tệp này không phải mẫu bot Casama.';
+  String get notABotTemplate => 'Tệp này không phải mẫu bot RoliBot.';
 
   @override
   String get importBot => 'Nhập bot';
@@ -9222,7 +9222,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String connectAiAppAsk(String app) {
-    return '$app muốn dùng Casama';
+    return '$app muốn dùng RoliBot';
   }
 
   @override
@@ -9234,7 +9234,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get connectAiAppUnknown =>
-      'Casama không nhận ra địa chỉ này. Bất kỳ ai cũng có thể đặt tên bất kỳ cho ứng dụng, nên chỉ cho phép nếu chính bạn đã bắt đầu kết nối này và tin tưởng trang web này.';
+      'RoliBot không nhận ra địa chỉ này. Bất kỳ ai cũng có thể đặt tên bất kỳ cho ứng dụng, nên chỉ cho phép nếu chính bạn đã bắt đầu kết nối này và tin tưởng trang web này.';
 
   @override
   String get connectAiAppDone => 'Xong. Bạn có thể quay lại ứng dụng AI.';
@@ -9627,7 +9627,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get pluginsHelp =>
-      'Plugin là các gói Agent Plugins 1.0 trên GitHub. Chúng mang lại kỹ năng và công cụ MCP; máy chủ của chúng chạy trên máy tính của bot này, không bao giờ chạy trên máy chủ Casama.';
+      'Plugin là các gói Agent Plugins 1.0 trên GitHub. Chúng mang lại kỹ năng và công cụ MCP; máy chủ của chúng chạy trên máy tính của bot này, không bao giờ chạy trên máy chủ RoliBot.';
 
   @override
   String get addPlugin => 'Thêm plugin';
@@ -9692,7 +9692,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get pluginRunsOnDeviceOffline =>
-      'Ngoại tuyến: công cụ sẽ chạy lại khi ứng dụng Casama được mở trên máy đó';
+      'Ngoại tuyến: công cụ sẽ chạy lại khi ứng dụng RoliBot được mở trên máy đó';
 
   @override
   String get pluginUpToDate => 'Đã ở bản mới nhất';
@@ -9976,7 +9976,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get gitSyncHelp =>
-      'Thay đổi trong Casama được commit lên kho lưu trữ, và các lần push lên kho sẽ cập nhật lại Casama sau khi kiểm tra. Nếu một tệp đổi ở cả hai nơi, Casama giữ bản của mình và mở pull request. Cần bí mật GITHUB_TOKEN được phép cho api.github.com.';
+      'Thay đổi trong RoliBot được commit lên kho lưu trữ, và các lần push lên kho sẽ cập nhật lại RoliBot sau khi kiểm tra. Nếu một tệp đổi ở cả hai nơi, RoliBot giữ bản của mình và mở pull request. Cần bí mật GITHUB_TOKEN được phép cho api.github.com.';
 
   @override
   String get gitSyncNeedsToken => 'Cần bí mật GITHUB_TOKEN';
@@ -10340,15 +10340,15 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get inviteFriendsRowPlain => 'Chia sẻ Casama với bạn bè';
+  String get inviteFriendsRowPlain => 'Chia sẻ RoliBot với bạn bè';
 
   @override
   String inviteFriendsHeadline(String amount) {
-    return 'Tặng Casama, nhận $amount';
+    return 'Tặng RoliBot, nhận $amount';
   }
 
   @override
-  String get inviteFriendsHeadlinePlain => 'Chia sẻ Casama với bạn bè';
+  String get inviteFriendsHeadlinePlain => 'Chia sẻ RoliBot với bạn bè';
 
   @override
   String inviteFriendsHelp(String amount) {
@@ -10373,7 +10373,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String inviteFriendsShareText(String link, String code) {
-    return 'Tham gia Casama cùng mình nhé, nơi có các đồng đội AI làm việc giúp bạn: $link (mã mời $code)';
+    return 'Tham gia RoliBot cùng mình nhé, nơi có các đồng đội AI làm việc giúp bạn: $link (mã mời $code)';
   }
 
   @override
@@ -10452,11 +10452,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get referralUse => 'Dùng';
 
   @override
-  String get referralRedeemed => 'Đã thêm mã mời. Chào mừng đến với Casama!';
+  String get referralRedeemed => 'Đã thêm mã mời. Chào mừng đến với RoliBot!';
 
   @override
   String referralRedeemedFrom(String name) {
-    return 'Bạn đã tham gia qua lời mời của $name. Chào mừng đến với Casama!';
+    return 'Bạn đã tham gia qua lời mời của $name. Chào mừng đến với RoliBot!';
   }
 
   @override
@@ -10477,7 +10477,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get referralInvitedByFriend => 'Một người bạn đã mời bạn';
 
   @override
-  String get referralWelcomeTitle => 'Chào mừng đến với Casama';
+  String get referralWelcomeTitle => 'Chào mừng đến với RoliBot';
 
   @override
   String get referralWelcomeHelp =>
@@ -10494,7 +10494,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get referralInvalidHelp =>
-      'Mã có thể bị gõ nhầm. Bạn vẫn có thể đăng ký và dùng Casama.';
+      'Mã có thể bị gõ nhầm. Bạn vẫn có thể đăng ký và dùng RoliBot.';
 
   @override
   String inviteFriendsHeadlineBoth(String amount) {
@@ -10523,7 +10523,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String inviteFriendsShareTextBonus(String link, String code, String amount) {
-    return 'Tham gia Casama cùng mình nhé, nơi có các đồng đội AI làm việc giúp bạn. Đăng ký bằng mã mời $code của mình để nhận $amount hạn mức miễn phí: $link';
+    return 'Tham gia RoliBot cùng mình nhé, nơi có các đồng đội AI làm việc giúp bạn. Đăng ký bằng mã mời $code của mình để nhận $amount hạn mức miễn phí: $link';
   }
 
   @override
@@ -10556,7 +10556,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String connectManagedHelp(String app) {
-    return 'Casama kết nối $app qua Composio để xử lý đăng nhập. Bạn có thể ngắt kết nối bất cứ lúc nào.';
+    return 'RoliBot kết nối $app qua Composio để xử lý đăng nhập. Bạn có thể ngắt kết nối bất cứ lúc nào.';
   }
 
   @override
@@ -11371,7 +11371,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get encryptionKeyManaged =>
-      'Casama tạo và giữ khóa của không gian làm việc này giúp bạn, được bọc bằng khóa riêng của máy chủ. Không cần lưu hay sao chép gì.';
+      'RoliBot tạo và giữ khóa của không gian làm việc này giúp bạn, được bọc bằng khóa riêng của máy chủ. Không cần lưu hay sao chép gì.';
 
   @override
   String get encryptionRotateTitle => 'Xoay vòng khóa?';
@@ -11407,7 +11407,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get memoryHonchoWorkspaceHelp =>
-      'Để trống để dùng không gian tạo riêng cho không gian làm việc Casama này';
+      'Để trống để dùng không gian tạo riêng cho không gian làm việc RoliBot này';
 
   @override
   String get memoryBaseUrl => 'Địa chỉ máy chủ (tùy chọn)';
@@ -11442,7 +11442,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Agent bên ngoài có thể giao tác vụ cho bot bạn xuất bản.';
 
   @override
-  String get chromeExtensionSwitch => 'Casama cho Chrome';
+  String get chromeExtensionSwitch => 'RoliBot cho Chrome';
 
   @override
   String get chromeExtensionSwitchHelp =>
@@ -11610,7 +11610,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get linksInviteHelp =>
-      'Gửi lời mời cho người liên hệ. Họ chấp nhận trong Casama bằng một bot của họ. Lời mời chỉ dùng được một lần, trong 7 ngày.';
+      'Gửi lời mời cho người liên hệ. Họ chấp nhận trong RoliBot bằng một bot của họ. Lời mời chỉ dùng được một lần, trong 7 ngày.';
 
   @override
   String get linksAccept => 'Chấp nhận lời mời';
@@ -11660,7 +11660,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get wakeWordHelp =>
-      'Khi Casama đang mở, thiết bị này lắng nghe cụm từ của bạn và bắt đầu cuộc gọi trực tiếp với bot bạn chọn.';
+      'Khi RoliBot đang mở, thiết bị này lắng nghe cụm từ của bạn và bắt đầu cuộc gọi trực tiếp với bot bạn chọn.';
 
   @override
   String get wakeWordListen => 'Nghe từ đánh thức';
@@ -11701,7 +11701,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get secretStoreHelp =>
-      'Lưu bí mật có tên của bot trong dự án Infisical của riêng bạn. Casama chỉ giữ tên từng bí mật và nơi nó được phép sử dụng.';
+      'Lưu bí mật có tên của bot trong dự án Infisical của riêng bạn. RoliBot chỉ giữ tên từng bí mật và nơi nó được phép sử dụng.';
 
   @override
   String get secretStoreSite => 'Địa chỉ Infisical';
@@ -11725,13 +11725,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get secretStoreBack => 'Dùng lại két của máy chủ này';
 
   @override
-  String get localServer => 'Chạy Casama trên máy tính này';
+  String get localServer => 'Chạy RoliBot trên máy tính này';
 
   @override
-  String get setupTitleMac => 'Thiết lập Casama trên máy Mac này';
+  String get setupTitleMac => 'Thiết lập RoliBot trên máy Mac này';
 
   @override
-  String get setupTitle => 'Thiết lập Casama trên máy tính này';
+  String get setupTitle => 'Thiết lập RoliBot trên máy tính này';
 
   @override
   String get setupEntryMac => 'Chạy trên máy Mac này';
@@ -11766,11 +11766,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setupDockerMissingBodyMac =>
-      'Máy chủ Casama chạy trong Docker Desktop, ứng dụng miễn phí giúp tách biệt khỏi phần còn lại của máy Mac.';
+      'Máy chủ RoliBot chạy trong Docker Desktop, ứng dụng miễn phí giúp tách biệt khỏi phần còn lại của máy Mac.';
 
   @override
   String get setupDockerMissingBodyLinux =>
-      'Máy chủ Casama chạy trong Docker, giúp máy chủ tách biệt khỏi phần còn lại của máy tính.';
+      'Máy chủ RoliBot chạy trong Docker, giúp máy chủ tách biệt khỏi phần còn lại của máy tính.';
 
   @override
   String get setupDockerGetMac => 'Tải Docker Desktop';
@@ -11862,7 +11862,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setupDockerSlowOther =>
-      'Đang dùng OrbStack hay Colima? Hãy khởi động nó. Casama hoạt động với mọi Docker phản hồi lệnh docker info.';
+      'Đang dùng OrbStack hay Colima? Hãy khởi động nó. RoliBot hoạt động với mọi Docker phản hồi lệnh docker info.';
 
   @override
   String get setupDockerSlowTerminal =>
@@ -11932,7 +11932,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get setupServerStageWait => 'Đang chờ phản hồi';
 
   @override
-  String get setupServerKeepOpen => 'Giữ Casama mở cho đến khi hoàn tất.';
+  String get setupServerKeepOpen => 'Giữ RoliBot mở cho đến khi hoàn tất.';
 
   @override
   String get setupServerFailed => 'Máy chủ không khởi động được.';
@@ -11997,7 +11997,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setupPhoneBody =>
-      'Casama Link cấp cho máy tính này một địa chỉ riêng để điện thoại truy cập từ bất cứ đâu. Bạn phê duyệt một lần bằng tài khoản Casama Cloud miễn phí. Cuộc trò chuyện vẫn nằm trên máy tính này.';
+      'RoliBot Link cấp cho máy tính này một địa chỉ riêng để điện thoại truy cập từ bất cứ đâu. Bạn phê duyệt một lần bằng tài khoản RoliBot Cloud miễn phí. Cuộc trò chuyện vẫn nằm trên máy tính này.';
 
   @override
   String get setupPhoneTurnOn => 'Cấp địa chỉ cho máy tính này';
@@ -12007,7 +12007,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setupPhoneScanBody =>
-      'Mã sẽ mở Casama trên điện thoại và đăng nhập cho bạn. Nếu điện thoại chưa cài Casama, trang mở ra sẽ hướng dẫn nơi tải.';
+      'Mã sẽ mở RoliBot trên điện thoại và đăng nhập cho bạn. Nếu điện thoại chưa cài RoliBot, trang mở ra sẽ hướng dẫn nơi tải.';
 
   @override
   String get setupPhoneWaiting => 'Đang chờ điện thoại…';
@@ -12148,7 +12148,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get deviceBrowserAsksHelp =>
-      'Casama cho Chrome trả lời trực tiếp các yêu cầu này và không lưu lại gì. Bật hoặc tắt trong cài đặt tiện ích mở rộng.';
+      'RoliBot cho Chrome trả lời trực tiếp các yêu cầu này và không lưu lại gì. Bật hoặc tắt trong cài đặt tiện ích mở rộng.';
 
   @override
   String deviceBrowserAskRevoke(String bot) {
@@ -12164,7 +12164,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get deviceConnectionsNone =>
-      'Thiết bị này chưa thể chia sẻ dữ liệu. Mở Casama trên điện thoại và bật những mục bạn muốn chia sẻ.';
+      'Thiết bị này chưa thể chia sẻ dữ liệu. Mở RoliBot trên điện thoại và bật những mục bạn muốn chia sẻ.';
 
   @override
   String get deviceKeepFor => 'Giữ trong';
@@ -12223,7 +12223,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get devicePermissionDenied =>
-      'Casama chưa có quyền. Hãy cấp quyền trong cài đặt hệ thống rồi thử lại.';
+      'RoliBot chưa có quyền. Hãy cấp quyền trong cài đặt hệ thống rồi thử lại.';
 
   @override
   String get deviceOtherDevices => 'Thiết bị khác của bạn';
@@ -12236,7 +12236,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get deviceBrowsersHelp =>
-      'Đã ghép nối trong Casama cho Chrome. Các bot được phép làm việc trong nhóm thẻ riêng dưới phiên đăng nhập của bạn.';
+      'Đã ghép nối trong RoliBot cho Chrome. Các bot được phép làm việc trong nhóm thẻ riêng dưới phiên đăng nhập của bạn.';
 
   @override
   String deviceBrowserBots(int count) {
@@ -12263,11 +12263,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get deviceBrowserAllBots => 'Tất cả bot';
 
   @override
-  String get deviceChromeNotPaired => 'Casama cho Chrome: chưa ghép nối';
+  String get deviceChromeNotPaired => 'RoliBot cho Chrome: chưa ghép nối';
 
   @override
   String get deviceChromeHowToPair =>
-      'Cài đặt Casama cho Chrome, đăng nhập rồi mở Thêm → “Cho phép bot dùng trình duyệt này”.';
+      'Cài đặt RoliBot cho Chrome, đăng nhập rồi mở Thêm → “Cho phép bot dùng trình duyệt này”.';
 
   @override
   String get deviceConnectionsRowHelp =>
@@ -12287,7 +12287,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appleHealthAbout =>
-      'Đọc tóm tắt hằng ngày về giấc ngủ, hoạt động, bài tập và nhịp tim từ Apple Health (HealthKit), chỉ khi mục này đang bật. Casama không bao giờ ghi dữ liệu vào Apple Health.';
+      'Đọc tóm tắt hằng ngày về giấc ngủ, hoạt động, bài tập và nhịp tim từ Apple Health (HealthKit), chỉ khi mục này đang bật. RoliBot không bao giờ ghi dữ liệu vào Apple Health.';
 
   @override
   String get healthNotMedical =>
@@ -12305,7 +12305,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get placeNoLocation =>
-      'Vị trí của bạn chưa khả dụng. Hãy cấp quyền vị trí cho Casama rồi thử lại.';
+      'Vị trí của bạn chưa khả dụng. Hãy cấp quyền vị trí cho RoliBot rồi thử lại.';
 
   @override
   String get placesHelp =>
@@ -12337,7 +12337,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get ctxScreenshotFailed =>
-      'Không chụp được màn hình. Hãy cho phép ghi màn hình cho Casama trong cài đặt hệ thống.';
+      'Không chụp được màn hình. Hãy cho phép ghi màn hình cho RoliBot trong cài đặt hệ thống.';
 
   @override
   String get watchedFolders => 'Thư mục được theo dõi';
@@ -12444,7 +12444,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get openLinksInAppHelp =>
-      'Liên kết web mở trong trình duyệt bên trong Casama. Tắt: mở bằng trình duyệt mặc định.';
+      'Liên kết web mở trong trình duyệt bên trong RoliBot. Tắt: mở bằng trình duyệt mặc định.';
 
   @override
   String replyUsageTokens(String count) {
@@ -12513,7 +12513,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String replyUsageCreditsValue(String price) {
-    return '1 tín dụng = $price. Khóa API và gói riêng của bạn do nhà cung cấp tính phí, không phải Casama.';
+    return '1 tín dụng = $price. Khóa API và gói riêng của bạn do nhà cung cấp tính phí, không phải RoliBot.';
   }
 
   @override
@@ -12727,7 +12727,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String inviteShareText(String workspace, String url) {
-    return 'Tham gia $workspace trên Casama: $url';
+    return 'Tham gia $workspace trên RoliBot: $url';
   }
 
   @override
@@ -12875,7 +12875,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get billingAdvancedSummary =>
-      'Phí theo máy chủ, máy chủ Casama Link và khóa';
+      'Phí theo máy chủ, máy chủ RoliBot Link và khóa';
 
   @override
   String get billingChargesSummary => 'Phí theo máy chủ';
@@ -12976,7 +12976,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String oauthNeedsHttps(String app, String address) {
-    return '$app chỉ đăng nhập trên địa chỉ bảo mật (https), còn máy chủ Casama này đang ở $address. Hãy chạy Casama qua https để dùng tính năng đăng nhập.';
+    return '$app chỉ đăng nhập trên địa chỉ bảo mật (https), còn máy chủ RoliBot này đang ở $address. Hãy chạy RoliBot qua https để dùng tính năng đăng nhập.';
   }
 
   @override
@@ -13007,7 +13007,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get photoUnreadable =>
-      'Tệp này không phải ảnh mà Casama dùng được. Hãy thử ảnh JPEG hoặc PNG.';
+      'Tệp này không phải ảnh mà RoliBot dùng được. Hãy thử ảnh JPEG hoặc PNG.';
 
   @override
   String get whatToCallYou => 'Bot nên gọi bạn là gì?';
@@ -13064,7 +13064,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adultSitesConfirmBody =>
-      'Bạn xác nhận mình từ 18 tuổi trở lên. Khi bạn yêu cầu, bot có thể mở trang web người lớn giúp bạn và liệt kê nội dung trên đó dưới dạng văn bản. Tính năng này hoạt động khi bạn yêu cầu từ Casama trên web hoặc ứng dụng máy tính, không hoạt động trong trò chuyện chung.';
+      'Bạn xác nhận mình từ 18 tuổi trở lên. Khi bạn yêu cầu, bot có thể mở trang web người lớn giúp bạn và liệt kê nội dung trên đó dưới dạng văn bản. Tính năng này hoạt động khi bạn yêu cầu từ RoliBot trên web hoặc ứng dụng máy tính, không hoạt động trong trò chuyện chung.';
 
   @override
   String get adultSitesConfirm => 'Tôi từ 18 tuổi trở lên';
@@ -13358,7 +13358,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get galleryContribute =>
-      'Bạn tạo được diện mạo ưng ý? Chia sẻ để mọi người trên Casama cùng tìm thấy ở đây.';
+      'Bạn tạo được diện mạo ưng ý? Chia sẻ để mọi người trên RoliBot cùng tìm thấy ở đây.';
 
   @override
   String get galleryTypeTheme => 'Diện mạo';
@@ -13709,7 +13709,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get aiConsentBody =>
-      'Để trả lời bạn và thực hiện tác vụ, Casama gửi dữ liệu bên dưới đến các nhà cung cấp AI bên thứ ba. Không có dữ liệu nào được gửi cho đến khi bạn nhấn Cho phép và tiếp tục.';
+      'Để trả lời bạn và thực hiện tác vụ, RoliBot gửi dữ liệu bên dưới đến các nhà cung cấp AI bên thứ ba. Không có dữ liệu nào được gửi cho đến khi bạn nhấn Cho phép và tiếp tục.';
 
   @override
   String get aiConsentUpdatedNotice =>
@@ -13727,7 +13727,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get aiConsentWho =>
-      'Trên Casama Cloud: OpenRouter chuyển yêu cầu đến DeepSeek (trò chuyện và tóm tắt), Google (hình ảnh, đọc to và video), OpenAI (đọc chính tả, tin nhắn thoại và tìm kiếm trí nhớ) cùng TypeSafe, Perplexity và OpenAI (kiểm tra an toàn và hành động). Cuộc gọi thoại trực tiếp đi thẳng đến Google Gemini Live. Truy vấn tìm kiếm web đi đến Parallel, Serper hoặc DeepSeek. Nếu bạn thêm khóa API riêng, dữ liệu sẽ đi thẳng đến nhà cung cấp đó.';
+      'Trên RoliBot Cloud: OpenRouter chuyển yêu cầu đến DeepSeek (trò chuyện và tóm tắt), Google (hình ảnh, đọc to và video), OpenAI (đọc chính tả, tin nhắn thoại và tìm kiếm trí nhớ) cùng TypeSafe, Perplexity và OpenAI (kiểm tra an toàn và hành động). Cuộc gọi thoại trực tiếp đi thẳng đến Google Gemini Live. Truy vấn tìm kiếm web đi đến Parallel, Serper hoặc DeepSeek. Nếu bạn thêm khóa API riêng, dữ liệu sẽ đi thẳng đến nhà cung cấp đó.';
 
   @override
   String get aiConsentWhyTitle => 'Cách bảo vệ & quyền kiểm soát';
@@ -13747,7 +13747,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get dictationConsentBody =>
-      'Để chuyển giọng nói thành văn bản chính xác, Casama gửi bản ghi giọng nói của bạn đến OpenAI (qua OpenRouter) chỉ nhằm mục đích chuyển thành văn bản — không bao giờ dùng để huấn luyện AI, theo cùng mức bảo vệ dữ liệu trong Chính sách quyền riêng tư của chúng tôi. Không có gì được gửi cho đến khi bạn đồng ý. Bạn có thể rút lại bất cứ lúc nào trong Cài đặt › Quyền riêng tư.';
+      'Để chuyển giọng nói thành văn bản chính xác, RoliBot gửi bản ghi giọng nói của bạn đến OpenAI (qua OpenRouter) chỉ nhằm mục đích chuyển thành văn bản — không bao giờ dùng để huấn luyện AI, theo cùng mức bảo vệ dữ liệu trong Chính sách quyền riêng tư của chúng tôi. Không có gì được gửi cho đến khi bạn đồng ý. Bạn có thể rút lại bất cứ lúc nào trong Cài đặt › Quyền riêng tư.';
 
   @override
   String get dictationConsentAgree => 'Đồng ý và đọc chính tả';
@@ -13762,7 +13762,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String deviceAiConsentBody(String kind, String summary) {
-    return 'Khi bạn cho phép bot đọc $kind ($summary), dữ liệu đó có thể được gửi đến các nhà cung cấp AI bên thứ ba của Casama Cloud — OpenRouter và DeepSeek (cùng TypeSafe, Perplexity và OpenAI để kiểm tra an toàn) — chỉ để trả lời yêu cầu của bạn, không bao giờ dùng cho huấn luyện AI hay quảng cáo, với mức bảo vệ dữ liệu tương đương. Bạn có thể giới hạn Chỉ mô hình riêng tư hoặc tắt bất cứ lúc nào.';
+    return 'Khi bạn cho phép bot đọc $kind ($summary), dữ liệu đó có thể được gửi đến các nhà cung cấp AI bên thứ ba của RoliBot Cloud — OpenRouter và DeepSeek (cùng TypeSafe, Perplexity và OpenAI để kiểm tra an toàn) — chỉ để trả lời yêu cầu của bạn, không bao giờ dùng cho huấn luyện AI hay quảng cáo, với mức bảo vệ dữ liệu tương đương. Bạn có thể giới hạn Chỉ mô hình riêng tư hoặc tắt bất cứ lúc nào.';
   }
 
   @override
@@ -13779,7 +13779,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get deviceSummaryHealth =>
-      'tóm tắt hằng ngày về giấc ngủ, hoạt động, bài tập và nhịp tim từ Apple Sức khỏe — dữ liệu gốc ở lại trên thiết bị và Casama không bao giờ ghi vào Apple Sức khỏe';
+      'tóm tắt hằng ngày về giấc ngủ, hoạt động, bài tập và nhịp tim từ Apple Sức khỏe — dữ liệu gốc ở lại trên thiết bị và RoliBot không bao giờ ghi vào Apple Sức khỏe';
 
   @override
   String get deviceSummaryPlaces =>
@@ -13800,7 +13800,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get watchAiConsentBody =>
-      'Để trả lời, Casama gửi giọng nói và tin nhắn qua OpenRouter đến OpenAI (giọng nói thành văn bản), DeepSeek (trả lời) cùng TypeSafe, Perplexity và OpenAI (kiểm tra an toàn) với mức bảo vệ tương đương, không huấn luyện AI. Quản lý trong Cài đặt trên iPhone.';
+      'Để trả lời, RoliBot gửi giọng nói và tin nhắn qua OpenRouter đến OpenAI (giọng nói thành văn bản), DeepSeek (trả lời) cùng TypeSafe, Perplexity và OpenAI (kiểm tra an toàn) với mức bảo vệ tương đương, không huấn luyện AI. Quản lý trong Cài đặt trên iPhone.';
 
   @override
   String get watchAiConsentAgree => 'Cho phép';
@@ -13820,7 +13820,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get aiConsentWithdrawBody =>
-      'Bot không thể trả lời nếu thiếu các nhà cung cấp này. Casama sẽ hỏi lại trước khi gửi thêm bất kỳ dữ liệu nào.';
+      'Bot không thể trả lời nếu thiếu các nhà cung cấp này. RoliBot sẽ hỏi lại trước khi gửi thêm bất kỳ dữ liệu nào.';
 
   @override
   String get aiConsentWithdraw => 'Dừng chia sẻ';
@@ -14406,18 +14406,18 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get remoteUpdateTitle => 'Đã đến lúc cập nhật Casama';
+  String get remoteUpdateTitle => 'Đã đến lúc cập nhật RoliBot';
 
   @override
   String get remoteUpdateBody =>
-      'Phiên bản Casama này không còn được hỗ trợ. Hãy cập nhật để tiếp tục.';
+      'Phiên bản RoliBot này không còn được hỗ trợ. Hãy cập nhật để tiếp tục.';
 
   @override
   String get remoteUpdateNoLink =>
-      'Phiên bản Casama này không còn được hỗ trợ. Hãy cập nhật từ nơi bạn đã cài đặt.';
+      'Phiên bản RoliBot này không còn được hỗ trợ. Hãy cập nhật từ nơi bạn đã cài đặt.';
 
   @override
-  String get remoteMaintenanceTitle => 'Casama đang bảo trì';
+  String get remoteMaintenanceTitle => 'RoliBot đang bảo trì';
 
   @override
   String get openLink => 'Mở';
@@ -14434,7 +14434,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get pluginDirectoryHelp =>
-      'Đã được Casama kiểm tra và ghim đúng phiên bản đã kiểm tra.';
+      'Đã được RoliBot kiểm tra và ghim đúng phiên bản đã kiểm tra.';
 
   @override
   String get pluginOrPaste => 'Hoặc thêm từ liên kết GitHub';
@@ -14460,7 +14460,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminEmailCopyHelp =>
-      'The welcome emails and the monthly gallery picks, in your words. Leave a field out to use Casama\'s.';
+      'The welcome emails and the monthly gallery picks, in your words. Leave a field out to use RoliBot\'s.';
 
   @override
   String get adminModelCatalog => 'Model catalog';
@@ -14481,7 +14481,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminGuardSitesHelp =>
-      'Sites Casama for Chrome and bots\' browsers keep out, on top of the built-in list. You can only add to it.';
+      'Sites RoliBot for Chrome and bots\' browsers keep out, on top of the built-in list. You can only add to it.';
 
   @override
   String get adminBuiltInValues => 'Built-in values';
@@ -14673,7 +14673,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminCreditGateHelp =>
-      'Runs on Casama\'s keys stop when the workspace\'s credits run out.';
+      'Runs on RoliBot\'s keys stop when the workspace\'s credits run out.';
 
   @override
   String get adminPaywallDefault => 'Paywall opens here';
@@ -14780,11 +14780,11 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get adminMarkupHelp => '1.3 = charge 30% over what Casama pays';
+  String get adminMarkupHelp => '1.3 = charge 30% over what RoliBot pays';
 
   @override
   String get adminMarkupTooLow =>
-      'Use 1 or more. 1 charges exactly what Casama pays.';
+      'Use 1 or more. 1 charges exactly what RoliBot pays.';
 
   @override
   String get adminNumberInvalid => 'Enter a number of 0 or more';
@@ -14962,7 +14962,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get casamaLink => 'Casama Link';
+  String get casamaLink => 'RoliBot Link';
 
   @override
   String get linkRow => 'Dùng máy chủ này trên điện thoại';
@@ -14973,7 +14973,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get linkIntroDetails =>
-      'Tính năng này liên kết máy chủ với một tài khoản Casama Cloud miễn phí. Lưu lượng từ điện thoại đi qua Cloudflare thẳng tới máy tính này, không bao giờ qua máy chủ của Casama.';
+      'Tính năng này liên kết máy chủ với một tài khoản RoliBot Cloud miễn phí. Lưu lượng từ điện thoại đi qua Cloudflare thẳng tới máy tính này, không bao giờ qua máy chủ của RoliBot.';
 
   @override
   String get linkTurnOn => 'Dùng trên điện thoại';
@@ -15047,31 +15047,31 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get linkProblemNotLinked =>
-      'Máy chủ này chưa liên kết với Casama Cloud. Hãy bật lại để liên kết.';
+      'Máy chủ này chưa liên kết với RoliBot Cloud. Hãy bật lại để liên kết.';
 
   @override
   String get linkProblemCloudUnreachable =>
-      'Hiện không kết nối được với Casama Cloud. Nếu địa chỉ vẫn đang chạy thì nó vẫn hoạt động bình thường.';
+      'Hiện không kết nối được với RoliBot Cloud. Nếu địa chỉ vẫn đang chạy thì nó vẫn hoạt động bình thường.';
 
   @override
   String get linkProblemKeyRejected =>
-      'Casama Cloud không còn chấp nhận khóa của máy chủ này. Hãy bật lại để liên kết.';
+      'RoliBot Cloud không còn chấp nhận khóa của máy chủ này. Hãy bật lại để liên kết.';
 
   @override
   String get linkProblemSuspended =>
-      'Casama Cloud đã tắt truy cập từ xa cho máy chủ này.';
+      'RoliBot Cloud đã tắt truy cập từ xa cho máy chủ này.';
 
   @override
   String get linkProblemRemoved =>
-      'Máy chủ này đã bị xóa khỏi không gian làm việc trên Casama Cloud. Hãy bật lại để liên kết.';
+      'Máy chủ này đã bị xóa khỏi không gian làm việc trên RoliBot Cloud. Hãy bật lại để liên kết.';
 
   @override
   String get linkProblemPlanLimit =>
-      'Gói Casama Cloud của bạn kết nối được ít máy chủ hơn. Hãy gỡ bớt một máy ở đó hoặc nâng cấp.';
+      'Gói RoliBot Cloud của bạn kết nối được ít máy chủ hơn. Hãy gỡ bớt một máy ở đó hoặc nâng cấp.';
 
   @override
   String get linkProblemUnknownServer =>
-      'Casama Cloud không còn địa chỉ cho máy chủ này nữa. Hãy bật lại.';
+      'RoliBot Cloud không còn địa chỉ cho máy chủ này nữa. Hãy bật lại.';
 
   @override
   String get linkProblemAddressChanged =>
@@ -15105,7 +15105,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get linkServersNone =>
-      'Chưa liên kết máy chủ nào. Trên máy chủ của bạn, mở Cài đặt rồi chọn Casama Link.';
+      'Chưa liên kết máy chủ nào. Trên máy chủ của bạn, mở Cài đặt rồi chọn RoliBot Link.';
 
   @override
   String linkServerRemoveConfirm(String name) {
@@ -15128,7 +15128,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get pairDeviceRow => 'Hiện mã để điện thoại quét';
 
   @override
-  String get otherDevicesTitle => 'Cài Casama trên thiết bị khác';
+  String get otherDevicesTitle => 'Cài RoliBot trên thiết bị khác';
 
   @override
   String get otherDevicesRowApple =>
@@ -15218,7 +15218,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get otherDevicesItemWindowsTitle => 'Windows';
 
   @override
-  String get otherDevicesItemWindowsSubtitle => 'Tải Casama từ Microsoft Store';
+  String get otherDevicesItemWindowsSubtitle => 'Tải RoliBot từ Microsoft Store';
 
   @override
   String get otherDevicesItemLinuxTitle => 'Linux';
@@ -15269,7 +15269,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String webGetAppSheetTitle(String os) {
-    return 'Tải Casama cho $os';
+    return 'Tải RoliBot cho $os';
   }
 
   @override
@@ -15331,7 +15331,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String webNativeCardTitle(String os) {
-    return 'Tải Casama cho $os';
+    return 'Tải RoliBot cho $os';
   }
 
   @override
@@ -15351,16 +15351,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String get webNativeCardAllDevices => 'Mọi thiết bị';
 
   @override
-  String get webOpenInAppLabel => 'Mở trong ứng dụng Casama';
+  String get webOpenInAppLabel => 'Mở trong ứng dụng RoliBot';
 
   @override
   String webNotificationsNativeFallback(String os) {
-    return 'Hoặc tải Casama cho $os để nhận cảnh báo ổn định hơn';
+    return 'Hoặc tải RoliBot cho $os để nhận cảnh báo ổn định hơn';
   }
 
   @override
   String get pairDeviceHelp =>
-      'Quét mã bằng camera điện thoại. Hoặc trong Casama trên điện thoại: Đăng nhập, rồi Quét mã.';
+      'Quét mã bằng camera điện thoại. Hoặc trong RoliBot trên điện thoại: Đăng nhập, rồi Quét mã.';
 
   @override
   String get pairDeviceWarning =>
@@ -15390,25 +15390,25 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get pairDeviceLinkCopied =>
-      'Đã sao chép liên kết. Dán vào Casama cho Chrome hoặc trên thiết bị khác.';
+      'Đã sao chép liên kết. Dán vào RoliBot cho Chrome hoặc trên thiết bị khác.';
 
   @override
   String get pairDeviceConnectChrome => 'Kết nối Chrome';
 
   @override
-  String get pairDeviceChromeDone => 'Casama cho Chrome đã đăng nhập.';
+  String get pairDeviceChromeDone => 'RoliBot cho Chrome đã đăng nhập.';
 
   @override
   String get pairDeviceChromeFinish =>
-      'Hoàn tất trong tab Casama cho Chrome vừa mở.';
+      'Hoàn tất trong tab RoliBot cho Chrome vừa mở.';
 
   @override
   String get pairDeviceChromeMissing =>
-      'Casama cho Chrome chưa được cài trong trình duyệt này.';
+      'RoliBot cho Chrome chưa được cài trong trình duyệt này.';
 
   @override
   String pairDeviceChromeFailed(String error) {
-    return 'Casama cho Chrome không thể đăng nhập. $error';
+    return 'RoliBot cho Chrome không thể đăng nhập. $error';
   }
 
   @override
@@ -15443,14 +15443,14 @@ class AppLocalizationsVi extends AppLocalizations {
       'Mã đó không còn hợp lệ. Hãy tạo mã mới rồi quét lại.';
 
   @override
-  String get pairLinkInvalid => 'Đây không phải mã đăng nhập Casama.';
+  String get pairLinkInvalid => 'Đây không phải mã đăng nhập RoliBot.';
 
   @override
   String get linkServerTitle => 'Liên kết máy chủ';
 
   @override
   String linkServerBody(String name) {
-    return '$name muốn kết nối với tài khoản Casama Cloud của bạn.';
+    return '$name muốn kết nối với tài khoản RoliBot Cloud của bạn.';
   }
 
   @override
@@ -15495,7 +15495,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get localDockerStoppedBody =>
-      'Máy chủ Casama của bạn chạy trong Docker trên máy tính này. Mở Docker lên và Casama sẽ tự kết nối lại khi máy chủ chạy lại, việc này có thể mất một phút.';
+      'Máy chủ RoliBot của bạn chạy trong Docker trên máy tính này. Mở Docker lên và RoliBot sẽ tự kết nối lại khi máy chủ chạy lại, việc này có thể mất một phút.';
 
   @override
   String get serverOfflineTitle => 'Máy chủ của bạn đang ngoại tuyến';
@@ -15517,7 +15517,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get linkPrivateNotificationsHelp =>
-      'Thông báo đi đến điện thoại qua Casama Cloud. Khi bật, thông báo không mang nội dung mà chỉ báo \"Có hoạt động mới\"; ứng dụng sẽ tự tải phần còn lại từ máy chủ này.';
+      'Thông báo đi đến điện thoại qua RoliBot Cloud. Khi bật, thông báo không mang nội dung mà chỉ báo \"Có hoạt động mới\"; ứng dụng sẽ tự tải phần còn lại từ máy chủ này.';
 
   @override
   String get linkInvites => 'Cho phép người được mời đăng ký';
@@ -15544,7 +15544,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get stayAwakeNotNeeded =>
-      'Bắt đầu khi «Dùng máy tính này cho bot» hoặc máy chủ Casama của bạn đang bật.';
+      'Bắt đầu khi «Dùng máy tính này cho bot» hoặc máy chủ RoliBot của bạn đang bật.';
 
   @override
   String get stayAwakeHoldingPlugged =>
@@ -15560,14 +15560,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get stayAwakeNeedsApproval =>
-      'Để tiếp tục hoạt động khi đóng nắp, hãy cho phép Casama trong Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập. Cho đến lúc đó, máy chỉ thức khi mở nắp.';
+      'Để tiếp tục hoạt động khi đóng nắp, hãy cho phép RoliBot trong Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập. Cho đến lúc đó, máy chỉ thức khi mở nắp.';
 
   @override
   String get stayAwakeOpenLoginItems => 'Mở Mục đăng nhập';
 
   @override
   String get stayAwakeHelperMissing =>
-      'Bản Casama này không thể tiếp tục hoạt động khi đóng nắp. Hãy dùng bản tải về từ casama.ai cho việc đó. Máy vẫn thức khi mở nắp.';
+      'Bản RoliBot này không thể tiếp tục hoạt động khi đóng nắp. Hãy dùng bản tải về từ casama.ai cho việc đó. Máy vẫn thức khi mở nắp.';
 
   @override
   String get stayAwakeFailed =>
@@ -15578,15 +15578,15 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get linkLiveViewIncluded =>
-      'Đã bao gồm trong gói của bạn. Khi ở xa máy tính này, màn hình của bot phát trực tiếp qua máy chủ chuyển tiếp của Casama Cloud.';
+      'Đã bao gồm trong gói của bạn. Khi ở xa máy tính này, màn hình của bot phát trực tiếp qua máy chủ chuyển tiếp của RoliBot Cloud.';
 
   @override
   String get linkLiveViewPlan =>
-      'Có từ gói Plus trở lên trên Casama Cloud. Khi ở xa máy tính này, bạn thấy màn hình bot cập nhật khoảng mỗi giây một lần. Trên máy tính này thì luôn trực tiếp.';
+      'Có từ gói Plus trở lên trên RoliBot Cloud. Khi ở xa máy tính này, bạn thấy màn hình bot cập nhật khoảng mỗi giây một lần. Trên máy tính này thì luôn trực tiếp.';
 
   @override
   String get liveAwayNeedsPlan =>
-      'Khi ở xa máy tính chạy máy chủ, video trực tiếp có từ gói Plus trở lên trên Casama Cloud. Trước khi nâng cấp, màn hình cập nhật khoảng mỗi giây một lần.';
+      'Khi ở xa máy tính chạy máy chủ, video trực tiếp có từ gói Plus trở lên trên RoliBot Cloud. Trước khi nâng cấp, màn hình cập nhật khoảng mỗi giây một lần.';
 
   @override
   String get chatShareExport => 'Chia sẻ hoặc xuất';
@@ -15665,10 +15665,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get helpAndSupportRow =>
-      'Hỏi Casama Help, liên hệ với chúng tôi, hướng dẫn';
+      'Hỏi RoliBot Help, liên hệ với chúng tôi, hướng dẫn';
 
   @override
-  String get casamaHelp => 'Casama Help';
+  String get casamaHelp => 'RoliBot Help';
 
   @override
   String get casamaHelpPitch =>
@@ -15703,7 +15703,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get feedbackHelp =>
-      'Hãy cho biết bạn muốn Casama làm được gì, điều bạn yêu thích hoặc điều gì đang cản trở bạn.';
+      'Hãy cho biết bạn muốn RoliBot làm được gì, điều bạn yêu thích hoặc điều gì đang cản trở bạn.';
 
   @override
   String get feedbackKindPrompt => 'Bạn muốn phản hồi về điều gì?';
@@ -15866,7 +15866,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get supportIncludeChat =>
-      'Gửi kèm cuộc trò chuyện của tôi với Casama Help';
+      'Gửi kèm cuộc trò chuyện của tôi với RoliBot Help';
 
   @override
   String get supportIncludeChatHelp =>
@@ -15894,10 +15894,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get supportGuidesHelp =>
-      'Hướng dẫn từng bước cho mọi tính năng trong Casama';
+      'Hướng dẫn từng bước cho mọi tính năng trong RoliBot';
 
   @override
-  String get introVideoTitle => 'Xem cách Casama hoạt động';
+  String get introVideoTitle => 'Xem cách RoliBot hoạt động';
 
   @override
   String get introVideoSubtitle => 'Video dài 1 phút rưỡi';
@@ -15917,10 +15917,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get supportIntroVideoHelp =>
-      'Xem những gì Casama làm được trong 1 phút rưỡi';
+      'Xem những gì RoliBot làm được trong 1 phút rưỡi';
 
   @override
-  String get supportRate => 'Đánh giá Casama';
+  String get supportRate => 'Đánh giá RoliBot';
 
   @override
   String get supportRateHelp =>
@@ -15956,15 +15956,15 @@ class AppLocalizationsVi extends AppLocalizations {
   String get supportNewChat => 'Cuộc trò chuyện mới';
 
   @override
-  String get supportAskHint => 'Hỏi bất cứ điều gì về Casama';
+  String get supportAskHint => 'Hỏi bất cứ điều gì về RoliBot';
 
   @override
   String get supportAiNote =>
-      'Casama Help là AI nên có thể nhầm lẫn. Casama Help xem được gói và lỗi bot của bạn, không xem cuộc trò chuyện.';
+      'RoliBot Help là AI nên có thể nhầm lẫn. RoliBot Help xem được gói và lỗi bot của bạn, không xem cuộc trò chuyện.';
 
   @override
   String get supportGreeting =>
-      'Chào bạn! Tôi là Casama Help. Hãy hỏi tôi về Casama, gói của bạn hoặc sự cố bạn đang gặp. Nếu không tự xử lý được, tôi sẽ chuyển cho đội ngũ hỗ trợ.';
+      'Chào bạn! Tôi là RoliBot Help. Hãy hỏi tôi về RoliBot, gói của bạn hoặc sự cố bạn đang gặp. Nếu không tự xử lý được, tôi sẽ chuyển cho đội ngũ hỗ trợ.';
 
   @override
   String get supportStarterPurchase => 'Giao dịch mua của tôi không thành công';
@@ -15992,11 +15992,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get supportAssistantError =>
-      'Casama Help chưa trả lời được. Hãy thử lại hoặc hỏi nhân viên hỗ trợ.';
+      'RoliBot Help chưa trả lời được. Hãy thử lại hoặc hỏi nhân viên hỗ trợ.';
 
   @override
   String get supportAssistantLimit =>
-      'Casama Help tạm thời hết lượt trả lời. Nhân viên hỗ trợ có thể giúp bạn.';
+      'RoliBot Help tạm thời hết lượt trả lời. Nhân viên hỗ trợ có thể giúp bạn.';
 
   @override
   String get purchaseHelp => 'Gặp trục trặc khi mua hàng? Nhận trợ giúp';
@@ -16170,7 +16170,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get reportDismiss => 'Bỏ qua: không có gì sai';
 
   @override
-  String get supportWebTitle => 'Casama Help trên trang web';
+  String get supportWebTitle => 'RoliBot Help trên trang web';
 
   @override
   String get supportWebOn => 'Bật';
@@ -16216,7 +16216,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get serviceStatus => 'Trạng thái';
 
   @override
-  String get supportStatus => 'Trạng thái Casama Cloud';
+  String get supportStatus => 'Trạng thái RoliBot Cloud';
 
   @override
   String get supportStatusHelp =>
@@ -16512,7 +16512,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Tối đa sáu kỹ năng, ứng dụng và quy trình mới phù hợp với những gì bạn đang dùng, mỗi tháng một lần.';
 
   @override
-  String get newsletterTitle => 'Email hằng tháng của Casama';
+  String get newsletterTitle => 'Email hằng tháng của RoliBot';
 
   @override
   String get newsletterHelp =>
@@ -16520,10 +16520,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get newsletterSignUp =>
-      'Gửi cho tôi email hằng tháng của Casama: tính năng mới và kế hoạch sắp tới, tối đa mỗi tháng một lần.';
+      'Gửi cho tôi email hằng tháng của RoliBot: tính năng mới và kế hoạch sắp tới, tối đa mỗi tháng một lần.';
 
   @override
-  String get newsletterCardTitle => 'Nhận email hằng tháng của Casama?';
+  String get newsletterCardTitle => 'Nhận email hằng tháng của RoliBot?';
 
   @override
   String get newsletterCardBody =>
@@ -16624,7 +16624,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get galleryRequestThis => 'Yêu cầu mục này';
 
   @override
-  String get galleryAskCasama => 'Nhờ Casama tạo giúp';
+  String get galleryAskCasama => 'Nhờ RoliBot tạo giúp';
 
   @override
   String galleryAskPrompt(String query) {
@@ -16684,7 +16684,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get galleryAbout => 'Giới thiệu';
 
   @override
-  String get galleryMadeByCasama => 'Do Casama tạo';
+  String get galleryMadeByCasama => 'Do RoliBot tạo';
 
   @override
   String get galleryMadeByCommunity => 'Do cộng đồng tạo';
@@ -17153,7 +17153,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get islandOnThisMac => 'Trên máy Mac này';
 
   @override
-  String get islandStale => 'Mở Casama để xem mới nhất';
+  String get islandStale => 'Mở RoliBot để xem mới nhất';
 
   @override
   String get islandOpen => 'Mở';
@@ -17177,13 +17177,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get islandQuickAsk => 'Hỏi nhanh…';
 
   @override
-  String get islandOpenCasama => 'Mở Casama';
+  String get islandOpenCasama => 'Mở RoliBot';
 
   @override
   String get islandSettings => 'Cài đặt…';
 
   @override
-  String get islandQuit => 'Thoát Casama';
+  String get islandQuit => 'Thoát RoliBot';
 
   @override
   String get islandAskHint => 'Hỏi một bot…';
@@ -17195,35 +17195,35 @@ class AppLocalizationsVi extends AppLocalizations {
   String get islandDropHere => 'Thả vào đây để hỏi bot';
 
   @override
-  String get siriSignedOut => 'Hãy đăng nhập Casama trước.';
+  String get siriSignedOut => 'Hãy đăng nhập RoliBot trước.';
 
   @override
-  String get siriOpenToFinish => 'Mở Casama để hoàn tất.';
+  String get siriOpenToFinish => 'Mở RoliBot để hoàn tất.';
 
   @override
   String get siriTooMany =>
-      'Bạn hỏi hơi nhiều trong một phút qua. Mở Casama để tiếp tục.';
+      'Bạn hỏi hơi nhiều trong một phút qua. Mở RoliBot để tiếp tục.';
 
   @override
   String get siriNoCredits =>
-      'Bạn đã hết tín dụng. Mở Casama để thêm tín dụng.';
+      'Bạn đã hết tín dụng. Mở RoliBot để thêm tín dụng.';
 
   @override
-  String get siriOffline => 'Casama hiện không kết nối được internet.';
+  String get siriOffline => 'RoliBot hiện không kết nối được internet.';
 
   @override
   String siriNeedsYou(String bot) {
-    return '$bot cần bạn đồng ý trước. Mở Casama để xem xét.';
+    return '$bot cần bạn đồng ý trước. Mở RoliBot để xem xét.';
   }
 
   @override
   String siriBotFailed(String bot) {
-    return '$bot gặp sự cố. Mở Casama để xem chuyện gì đã xảy ra.';
+    return '$bot gặp sự cố. Mở RoliBot để xem chuyện gì đã xảy ra.';
   }
 
   @override
   String siriRepliedHidden(String bot) {
-    return '$bot đã trả lời. Mở Casama để đọc.';
+    return '$bot đã trả lời. Mở RoliBot để đọc.';
   }
 
   @override
@@ -17303,11 +17303,11 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get under13Title => 'Casama dành cho người từ 13 tuổi trở lên';
+  String get under13Title => 'RoliBot dành cho người từ 13 tuổi trở lên';
 
   @override
   String get under13Body =>
-      'Tài khoản này không thể dùng Casama dựa trên độ tuổi đã khai báo. Bạn có thể đăng xuất hoặc xuất dữ liệu từ một tài khoản khác.';
+      'Tài khoản này không thể dùng RoliBot dựa trên độ tuổi đã khai báo. Bạn có thể đăng xuất hoặc xuất dữ liệu từ một tài khoản khác.';
 
   @override
   String get siriSpotlightSetting => 'Hiện trong Spotlight và Siri';
@@ -17317,15 +17317,15 @@ class AppLocalizationsVi extends AppLocalizations {
       'Tên bot, tên quy trình và tiêu đề trò chuyện sẽ hiện trong Spotlight và Siri trên thiết bị này. Nội dung trò chuyện không bao giờ bị lộ. Mục này tắt khi bật khóa ứng dụng.';
 
   @override
-  String get geminiSetting => 'Cho phép Gemini dùng Casama';
+  String get geminiSetting => 'Cho phép Gemini dùng RoliBot';
 
   @override
   String get geminiSettingHelp =>
-      'Khi bạn yêu cầu Gemini dùng Casama, Gemini có thể hỏi bot của bạn, xem việc nào cần bạn và chạy quy trình trên điện thoại này. Gemini không bao giờ tự phê duyệt: các yêu cầu sẽ mở tại đây. Câu trả lời được ẩn trong không gian làm việc riêng tư, khi bật Ẩn nội dung trả lời hoặc khi bật khóa ứng dụng.';
+      'Khi bạn yêu cầu Gemini dùng RoliBot, Gemini có thể hỏi bot của bạn, xem việc nào cần bạn và chạy quy trình trên điện thoại này. Gemini không bao giờ tự phê duyệt: các yêu cầu sẽ mở tại đây. Câu trả lời được ẩn trong không gian làm việc riêng tư, khi bật Ẩn nội dung trả lời hoặc khi bật khóa ứng dụng.';
 
   @override
   String get geminiOff =>
-      'Gemini đang bị tắt đối với Casama trên điện thoại này. Bật lại trong Casama: Cài đặt, Quyền riêng tư.';
+      'Gemini đang bị tắt đối với RoliBot trên điện thoại này. Bật lại trong RoliBot: Cài đặt, Quyền riêng tư.';
 
   @override
   String get islandBotWorking => 'Một bot đang làm việc';
@@ -17974,7 +17974,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get dnsRecordEdit => 'Sửa bản ghi';
 
   @override
-  String get dnsRecordManaged => 'Được trang web Casama của bạn sử dụng';
+  String get dnsRecordManaged => 'Được trang web RoliBot của bạn sử dụng';
 
   @override
   String get dnsRecordType => 'Loại';
@@ -18312,7 +18312,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get packReviewed => 'Đã kiểm duyệt';
 
   @override
-  String get packNotReviewed => 'Chưa được Casama kiểm duyệt';
+  String get packNotReviewed => 'Chưa được RoliBot kiểm duyệt';
 
   @override
   String packCountBots(int count) {
@@ -18523,7 +18523,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get packReachTitle => 'Phạm vi tiếp cận';
 
   @override
-  String get packReachHelp => 'Do Casama phân tích từ các tệp của bộ gói.';
+  String get packReachHelp => 'Do RoliBot phân tích từ các tệp của bộ gói.';
 
   @override
   String get packReachRunsCode => 'Chạy mã';
@@ -18558,7 +18558,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get packUnreviewedWarning =>
-      'Casama chưa kiểm duyệt bộ gói này. Chỉ thêm nếu bạn tin tưởng nguồn gốc. Các quy trình bên trong sẽ tắt sẵn khi mới thêm.';
+      'RoliBot chưa kiểm duyệt bộ gói này. Chỉ thêm nếu bạn tin tưởng nguồn gốc. Các quy trình bên trong sẽ tắt sẵn khi mới thêm.';
 
   @override
   String get packPickBotTitle => 'Thêm cho bot nào?';
@@ -18785,7 +18785,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String sharePackLinkHelp(String date) {
-    return 'Bất kỳ ai đã đăng nhập Casama đều có thể mở liên kết này cho đến $date.';
+    return 'Bất kỳ ai đã đăng nhập RoliBot đều có thể mở liên kết này cho đến $date.';
   }
 
   @override
@@ -18842,17 +18842,17 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appLock => 'Khóa ứng dụng';
 
   @override
-  String get appLockRow => 'Yêu cầu mở khóa Casama khi mở ứng dụng';
+  String get appLockRow => 'Yêu cầu mở khóa RoliBot khi mở ứng dụng';
 
   @override
   String get appLockHelp =>
-      'Casama yêu cầu mở khóa mỗi khi mở ứng dụng hoặc sau một khoảng thời gian rời đi. Khi bật, thông tin đăng nhập được lưu trong chuỗi khóa của thiết bị này.';
+      'RoliBot yêu cầu mở khóa mỗi khi mở ứng dụng hoặc sau một khoảng thời gian rời đi. Khi bật, thông tin đăng nhập được lưu trong chuỗi khóa của thiết bị này.';
 
   @override
-  String get appLockSwitch => 'Khóa Casama';
+  String get appLockSwitch => 'Khóa RoliBot';
 
   @override
-  String get appLockLocked => 'Casama đang bị khóa';
+  String get appLockLocked => 'RoliBot đang bị khóa';
 
   @override
   String get appLockUnlock => 'Mở khóa';
@@ -18861,7 +18861,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appLockUnlockWithPasskey => 'Mở khóa bằng khóa truy cập';
 
   @override
-  String get appLockUnlockReason => 'Mở khóa Casama';
+  String get appLockUnlockReason => 'Mở khóa RoliBot';
 
   @override
   String get appLockTurnOnReason => 'Bật khóa ứng dụng';
@@ -18930,18 +18930,18 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appLockPinStopped =>
-      'Nhập sai mã PIN quá nhiều lần. Hãy đăng xuất rồi đăng nhập lại để mở Casama.';
+      'Nhập sai mã PIN quá nhiều lần. Hãy đăng xuất rồi đăng nhập lại để mở RoliBot.';
 
   @override
   String get appLockFailed => 'Không thành công. Hãy thử lại.';
 
   @override
   String get appLockUnavailable =>
-      'Thiết bị này hiện không mở khóa Casama được. Hãy đăng xuất rồi đăng nhập lại để vào tiếp.';
+      'Thiết bị này hiện không mở khóa RoliBot được. Hãy đăng xuất rồi đăng nhập lại để vào tiếp.';
 
   @override
   String get appLockSignOutConfirm =>
-      'Đăng xuất sẽ tắt khóa ứng dụng trên thiết bị này. Đăng nhập lại để mở Casama.';
+      'Đăng xuất sẽ tắt khóa ứng dụng trên thiết bị này. Đăng nhập lại để mở RoliBot.';
 
   @override
   String get appLockCallRinging =>
@@ -18952,12 +18952,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String appLockRequiredBody(String workspace) {
-    return '$workspace yêu cầu bật khóa ứng dụng trên mọi thiết bị mở Casama.';
+    return '$workspace yêu cầu bật khóa ứng dụng trên mọi thiết bị mở RoliBot.';
   }
 
   @override
   String get appLockRequiredNoWay =>
-      'Trình duyệt này không dùng được khóa truy cập với máy chủ này nên không thể khóa Casama. Hãy mở Casama bằng ứng dụng trên điện thoại hoặc máy tính.';
+      'Trình duyệt này không dùng được khóa truy cập với máy chủ này nên không thể khóa RoliBot. Hãy mở RoliBot bằng ứng dụng trên điện thoại hoặc máy tính.';
 
   @override
   String appLockRequiredBy(String workspace) {
@@ -18972,7 +18972,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appLockNoWayHere =>
-      'Trình duyệt này không dùng được khóa truy cập với máy chủ này nên không thể khóa Casama tại đây.';
+      'Trình duyệt này không dùng được khóa truy cập với máy chủ này nên không thể khóa RoliBot tại đây.';
 
   @override
   String get appLockNotChecked => 'Không thể xác nhận đó là bạn.';
@@ -18985,7 +18985,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appLockPinSetupBody =>
-      '6 chữ số. Bạn sẽ nhập mã này khi mở Casama.';
+      '6 chữ số. Bạn sẽ nhập mã này khi mở RoliBot.';
 
   @override
   String get appLockPinNext => 'Tiếp tục';
@@ -19029,7 +19029,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appLockBlockScreenshotsHelp =>
-      'Ảnh chụp màn hình, quay màn hình và chia sẻ màn hình sẽ không thấy nội dung Casama.';
+      'Ảnh chụp màn hình, quay màn hình và chia sẻ màn hình sẽ không thấy nội dung RoliBot.';
 
   @override
   String get appLockLockNow => 'Khóa ngay';
@@ -19049,7 +19049,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get requireAppLockHelp =>
-      'Thành viên phải khóa Casama trên mọi thiết bị trước khi mở. Trên web cần dùng khóa truy cập.';
+      'Thành viên phải khóa RoliBot trên mọi thiết bị trước khi mở. Trên web cần dùng khóa truy cập.';
 
   @override
   String get requireAppLockOwnFirst =>
@@ -19133,7 +19133,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get permStateUnavailable => 'Không khả dụng trên thiết bị này';
 
   @override
-  String get permStateUpdate => 'Cập nhật Casama để bật mục này tại đây';
+  String get permStateUpdate => 'Cập nhật RoliBot để bật mục này tại đây';
 
   @override
   String get permTurnOn => 'Bật';
@@ -19146,16 +19146,16 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get permHealthIosHow =>
-      'Trong ứng dụng Sức khỏe, chạm vào ảnh đại diện, chọn Ứng dụng, chọn Casama rồi bật các mục bot được phép đọc.';
+      'Trong ứng dụng Sức khỏe, chạm vào ảnh đại diện, chọn Ứng dụng, chọn RoliBot rồi bật các mục bot được phép đọc.';
 
   @override
   String get permChoose => 'Chọn';
 
   @override
-  String get permRestart => 'Khởi động lại Casama';
+  String get permRestart => 'Khởi động lại RoliBot';
 
   @override
-  String get permRestartToFinish => 'Khởi động lại Casama để hoàn tất';
+  String get permRestartToFinish => 'Khởi động lại RoliBot để hoàn tất';
 
   @override
   String permOpenedOn(String device) {
@@ -19174,7 +19174,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String permRestarting(String device) {
-    return 'Đang khởi động lại Casama trên $device';
+    return 'Đang khởi động lại RoliBot trên $device';
   }
 
   @override
@@ -19199,7 +19199,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get permissionsScreenHelp =>
-      'Những gì bot được dùng trên thiết bị này. Casama chỉ hỏi quyền khi bạn chạm vào.';
+      'Những gì bot được dùng trên thiết bị này. RoliBot chỉ hỏi quyền khi bạn chạm vào.';
 
   @override
   String get permissionsRowHelp =>
@@ -19207,7 +19207,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String permOtherDevice(String device) {
-    return 'Mục này dành cho $device. Mở Casama ở đó để bật.';
+    return 'Mục này dành cho $device. Mở RoliBot ở đó để bật.';
   }
 
   @override
@@ -19342,7 +19342,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get widgetBlocked => 'Bị chặn';
 
   @override
-  String get widgetSignIn => 'Mở Casama để đăng nhập';
+  String get widgetSignIn => 'Mở RoliBot để đăng nhập';
 
   @override
   String get widgetNoBots => 'Gặp gỡ bot đầu tiên';
@@ -19354,7 +19354,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetUpdateServer =>
-      'Cập nhật máy chủ Casama để dùng tiện ích này';
+      'Cập nhật máy chủ RoliBot để dùng tiện ích này';
 
   @override
   String widgetNeedsOkFrom(String bot) {
@@ -19387,7 +19387,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetsIntro =>
-      'Tiện ích hiển thị việc bot đang làm và những gì đang chờ bạn mà không cần mở Casama.';
+      'Tiện ích hiển thị việc bot đang làm và những gì đang chờ bạn mà không cần mở RoliBot.';
 
   @override
   String get widgetNameBot => 'Bot';
@@ -19427,18 +19427,18 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetsPinUnsupported =>
-      'Trình khởi chạy của bạn không thêm tiện ích từ đây được. Chạm giữ chỗ trống trên Màn hình chính, chạm Tiện ích rồi chọn Casama.';
+      'Trình khởi chạy của bạn không thêm tiện ích từ đây được. Chạm giữ chỗ trống trên Màn hình chính, chạm Tiện ích rồi chọn RoliBot.';
 
   @override
   String get widgetsHowToAdd => 'Cách thêm';
 
   @override
   String get widgetsHowToIos =>
-      'Chạm giữ chỗ trống trên Màn hình chính, chạm Sửa, chọn Thêm tiện ích rồi chọn Casama.';
+      'Chạm giữ chỗ trống trên Màn hình chính, chạm Sửa, chọn Thêm tiện ích rồi chọn RoliBot.';
 
   @override
   String get widgetsHowToMac =>
-      'Nhấp vào ngày giờ trên thanh menu, chọn Sửa tiện ích rồi chọn Casama. Hoặc nhấp chuột phải vào màn hình nền và chọn Sửa tiện ích.';
+      'Nhấp vào ngày giờ trên thanh menu, chọn Sửa tiện ích rồi chọn RoliBot. Hoặc nhấp chuột phải vào màn hình nền và chọn Sửa tiện ích.';
 
   @override
   String get widgetsLockScreen => 'Màn hình khóa và điều khiển';
@@ -19449,14 +19449,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetsControlsHelp =>
-      'Mở Trung tâm điều khiển, chạm giữ, chạm Thêm điều khiển rồi chọn Hỏi Casama, Nói chuyện với bot hoặc Chạy quy trình. Chúng cũng gắn được vào góc Màn hình khóa và nút Tác vụ.';
+      'Mở Trung tâm điều khiển, chạm giữ, chạm Thêm điều khiển rồi chọn Hỏi RoliBot, Nói chuyện với bot hoặc Chạy quy trình. Chúng cũng gắn được vào góc Màn hình khóa và nút Tác vụ.';
 
   @override
   String get widgetsShowDetails => 'Hiện chi tiết trong tiện ích';
 
   @override
   String get widgetsShowDetailsHelp =>
-      'Khi bật khóa ứng dụng, tiện ích chỉ hiện số lượng và tên bot, các nút bấm sẽ mở Casama. Bật mục này để hiện cả yêu cầu, tin nhắn và tên quy trình.';
+      'Khi bật khóa ứng dụng, tiện ích chỉ hiện số lượng và tên bot, các nút bấm sẽ mở RoliBot. Bật mục này để hiện cả yêu cầu, tin nhắn và tên quy trình.';
 
   @override
   String get widgetsShowDetailsNoLock =>
@@ -19571,15 +19571,15 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get canvasHowToIos =>
-      'Chạm giữ Màn hình chính hoặc Màn hình khóa, chạm Sửa, chọn Thêm tiện ích, chọn Casama rồi chọn Canvas.';
+      'Chạm giữ Màn hình chính hoặc Màn hình khóa, chạm Sửa, chọn Thêm tiện ích, chọn RoliBot rồi chọn Canvas.';
 
   @override
   String get canvasHowToMac =>
-      'Nhấp chuột phải vào màn hình nền, chọn Sửa tiện ích, chọn Casama rồi chọn Canvas.';
+      'Nhấp chuột phải vào màn hình nền, chọn Sửa tiện ích, chọn RoliBot rồi chọn Canvas.';
 
   @override
   String get canvasHowToElsewhere =>
-      'Thêm tiện ích Canvas của Casama trên điện thoại hoặc máy Mac để xem tại đó.';
+      'Thêm tiện ích Canvas của RoliBot trên điện thoại hoặc máy Mac để xem tại đó.';
 
   @override
   String get canvasAdded => 'Đã thêm tiện ích Canvas';
@@ -19974,17 +19974,17 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get watchOpenPhoneToFinishIphone =>
-      'Mở Casama trên iPhone để hoàn tất';
+      'Mở RoliBot trên iPhone để hoàn tất';
 
   @override
-  String get watchOpenPhoneToFinish => 'Mở Casama trên điện thoại để hoàn tất';
+  String get watchOpenPhoneToFinish => 'Mở RoliBot trên điện thoại để hoàn tất';
 
   @override
   String get watchUseCode => 'Đăng nhập bằng mã';
 
   @override
   String get watchCodeHelp =>
-      'Nhập mã trong Casama trên điện thoại hoặc máy tính: Cài đặt → Đồng hồ';
+      'Nhập mã trong RoliBot trên điện thoại hoặc máy tính: Cài đặt → Đồng hồ';
 
   @override
   String get watchNewCode => 'Mã mới';
@@ -19993,7 +19993,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get watchSignedOut => 'Đồng hồ này đã đăng xuất';
 
   @override
-  String get watchOpenToSignIn => 'Mở Casama để đăng nhập';
+  String get watchOpenToSignIn => 'Mở RoliBot để đăng nhập';
 
   @override
   String watchAsOf(String time) {
@@ -20004,13 +20004,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get watchOffline => 'Ngoại tuyến';
 
   @override
-  String get watchCouldntReach => 'Không kết nối được với Casama';
+  String get watchCouldntReach => 'Không kết nối được với RoliBot';
 
   @override
   String get watchTryAgain => 'Thử lại';
 
   @override
-  String get watchServerTooOld => 'Cập nhật máy chủ Casama để dùng đồng hồ';
+  String get watchServerTooOld => 'Cập nhật máy chủ RoliBot để dùng đồng hồ';
 
   @override
   String get watchOutOfCredits => 'Hết tín dụng';
@@ -20055,7 +20055,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get watchCompUpNext => 'Tiếp theo';
 
   @override
-  String get watchCompCasama => 'Casama';
+  String get watchCompCasama => 'RoliBot';
 
   @override
   String get watchCompDescNeedsYou => 'Số yêu cầu đang chờ và yêu cầu đầu tiên';
@@ -20076,7 +20076,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get watchNeedYouShort => 'cần bạn';
 
   @override
-  String get watchControlAsk => 'Hỏi Casama';
+  String get watchControlAsk => 'Hỏi RoliBot';
 
   @override
   String get watchControlTalk => 'Nói chuyện với bot';
@@ -20101,7 +20101,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get watchPhoneNone =>
-      'Chưa có đồng hồ nào đăng nhập. Mở Casama trên đồng hồ, thiết bị sẽ tự đăng nhập.';
+      'Chưa có đồng hồ nào đăng nhập. Mở RoliBot trên đồng hồ, thiết bị sẽ tự đăng nhập.';
 
   @override
   String watchPhoneLastUsed(String time) {
@@ -20201,15 +20201,15 @@ class AppLocalizationsVi extends AppLocalizations {
   String get watchPhoneQuickReset => 'Dùng các câu trả lời mặc định';
 
   @override
-  String get watchPhoneHowTo => 'Thêm Casama vào mặt đồng hồ';
+  String get watchPhoneHowTo => 'Thêm RoliBot vào mặt đồng hồ';
 
   @override
   String get watchPhoneHowToApple =>
-      'Chạm giữ mặt đồng hồ, chạm Sửa rồi chọn Casama cho một tổ hợp. Xoay Digital Crown trên mặt đồng hồ để tìm Casama trong Ngăn xếp thông minh.';
+      'Chạm giữ mặt đồng hồ, chạm Sửa rồi chọn RoliBot cho một tổ hợp. Xoay Digital Crown trên mặt đồng hồ để tìm RoliBot trong Ngăn xếp thông minh.';
 
   @override
   String get watchPhoneHowToWear =>
-      'Chạm giữ mặt đồng hồ để thêm tổ hợp Casama. Vuốt sang trái từ mặt đồng hồ và chạm + để thêm thẻ Casama.';
+      'Chạm giữ mặt đồng hồ để thêm tổ hợp RoliBot. Vuốt sang trái từ mặt đồng hồ và chạm + để thêm thẻ RoliBot.';
 
   @override
   String watchPhoneSigningInBanner(String name) {
@@ -20221,7 +20221,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get watchPhoneNudge =>
-      'Casama cũng có trên đồng hồ. Trả lời bot ngay từ cổ tay bạn.';
+      'RoliBot cũng có trên đồng hồ. Trả lời bot ngay từ cổ tay bạn.';
 
   @override
   String get watchPhoneHandoffTitle => 'Từ đồng hồ của bạn';
@@ -20259,7 +20259,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get watchPhoneCodeBody =>
-      'Trên đồng hồ, mở Casama và chọn Đăng nhập bằng mã.';
+      'Trên đồng hồ, mở RoliBot và chọn Đăng nhập bằng mã.';
 
   @override
   String get watchPhoneAppleWatch => 'Apple Watch';
@@ -20358,11 +20358,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get foldRowHelp =>
-      'Những gì Casama thấy từ các màn hình của thiết bị này';
+      'Những gì RoliBot thấy từ các màn hình của thiết bị này';
 
   @override
   String get foldScreenHelp =>
-      'Cách cầm thiết bị và vị trí nếp gập theo góc nhìn của Casama lúc này. Mở, đóng hoặc gập thiết bị để xem các con số thay đổi theo. Sao chép lại nếu thấy màn hình hiển thị sai.';
+      'Cách cầm thiết bị và vị trí nếp gập theo góc nhìn của RoliBot lúc này. Mở, đóng hoặc gập thiết bị để xem các con số thay đổi theo. Sao chép lại nếu thấy màn hình hiển thị sai.';
 
   @override
   String get foldPose => 'Tư thế gập';
@@ -20387,11 +20387,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get inviteGateLine =>
-      'Casama Cloud hiện chỉ nhận người dùng qua lời mời.';
+      'RoliBot Cloud hiện chỉ nhận người dùng qua lời mời.';
 
   @override
   String get inviteGateSelfHost =>
-      'Tự chạy Casama trên máy chủ riêng luôn mở cho tất cả mọi người.';
+      'Tự chạy RoliBot trên máy chủ riêng luôn mở cho tất cả mọi người.';
 
   @override
   String get joinTheWaitlist => 'Tham gia danh sách chờ';
@@ -20410,11 +20410,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get waitlistNoteHint => 'Không bắt buộc';
 
   @override
-  String get waitlistSelfHosting => 'Tôi tự chạy Casama trên máy chủ riêng';
+  String get waitlistSelfHosting => 'Tôi tự chạy RoliBot trên máy chủ riêng';
 
   @override
   String get waitlistNewsletter =>
-      'Gửi thêm cho tôi email hằng tháng của Casama (tối đa mỗi tháng một lần)';
+      'Gửi thêm cho tôi email hằng tháng của RoliBot (tối đa mỗi tháng một lần)';
 
   @override
   String get waitlistAppleRelay =>
@@ -20425,14 +20425,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get waitlistJoinedBody =>
-      'Chúng tôi mở dần cho từng nhóm nhỏ. Bạn sẽ chỉ nhận được một email khi đến lượt, ngoài ra không nhận thư nào khác trừ phi bạn chọn nhận email hằng tháng. Bạn quen ai đang dùng Casama? Lời mời từ họ sẽ đưa bạn vào ngay lập tức.';
+      'Chúng tôi mở dần cho từng nhóm nhỏ. Bạn sẽ chỉ nhận được một email khi đến lượt, ngoài ra không nhận thư nào khác trừ phi bạn chọn nhận email hằng tháng. Bạn quen ai đang dùng RoliBot? Lời mời từ họ sẽ đưa bạn vào ngay lập tức.';
 
   @override
   String get waitlistJoinedCode => 'Đã có mã mời? Nhập tại đây.';
 
   @override
   String get waitlistJoinedSelfHost =>
-      'Không muốn chờ đợi? Casama là mã nguồn mở. Hãy tự chạy trên máy tính của bạn ngay hôm nay.';
+      'Không muốn chờ đợi? RoliBot là mã nguồn mở. Hãy tự chạy trên máy tính của bạn ngay hôm nay.';
 
   @override
   String get waitlistRunItYourself => 'Tự chạy phiên bản riêng';
@@ -20449,11 +20449,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String inviteFromName(String name) {
-    return '$name đã mời bạn tham gia Casama';
+    return '$name đã mời bạn tham gia RoliBot';
   }
 
   @override
-  String get inviteFromFriend => 'Một người bạn đã mời bạn tham gia Casama';
+  String get inviteFromFriend => 'Một người bạn đã mời bạn tham gia RoliBot';
 
   @override
   String inviteFromCampaign(String label) {
@@ -20461,7 +20461,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get inviteFromCasama => 'Mã mời tham gia Casama của bạn';
+  String get inviteFromCasama => 'Mã mời tham gia RoliBot của bạn';
 
   @override
   String get inviteChooseSignIn =>
@@ -20500,7 +20500,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get inviteRefusedWaitlisted =>
-      'Casama Cloud hiện chỉ nhận người dùng qua lời mời. Chúng tôi sẽ gửi email khi đến lượt bạn. Có mã mời? Hãy dùng ngay.';
+      'RoliBot Cloud hiện chỉ nhận người dùng qua lời mời. Chúng tôi sẽ gửi email khi đến lượt bạn. Có mã mời? Hãy dùng ngay.';
 
   @override
   String inviteFriendsInvitesLeft(int count) {
@@ -20550,10 +20550,10 @@ class AppLocalizationsVi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Mình giữ cho bạn một trong $count lời mời Casama của mình đây.',
-      one: 'Mình giữ cho bạn lời mời Casama của mình đây.',
+      other: 'Mình giữ cho bạn một trong $count lời mời RoliBot của mình đây.',
+      one: 'Mình giữ cho bạn lời mời RoliBot của mình đây.',
     );
-    return '$_temp0 Casama hiện chỉ nhận người dùng qua lời mời, liên kết này giúp bạn vào ngay: $link';
+    return '$_temp0 RoliBot hiện chỉ nhận người dùng qua lời mời, liên kết này giúp bạn vào ngay: $link';
   }
 
   @override
@@ -20561,10 +20561,10 @@ class AppLocalizationsVi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Mình giữ cho bạn một trong $count lời mời Casama của mình đây.',
-      one: 'Mình giữ cho bạn lời mời Casama của mình đây.',
+      other: 'Mình giữ cho bạn một trong $count lời mời RoliBot của mình đây.',
+      one: 'Mình giữ cho bạn lời mời RoliBot của mình đây.',
     );
-    return '$_temp0 Casama hiện chỉ nhận người dùng qua lời mời. Liên kết này giúp bạn vào ngay và nhận thêm $amount hạn mức miễn phí sau cuộc trò chuyện đầu tiên: $link';
+    return '$_temp0 RoliBot hiện chỉ nhận người dùng qua lời mời. Liên kết này giúp bạn vào ngay và nhận thêm $amount hạn mức miễn phí sau cuộc trò chuyện đầu tiên: $link';
   }
 
   @override
@@ -20594,8 +20594,8 @@ class AppLocalizationsVi extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'Bạn có $count lời mời vào Casama. Mỗi lời mời giúp một người bạn vào ngay lập tức.',
-      one: 'Bạn có 1 lời mời vào Casama. Lời mời này giúp một người bạn vào ngay lập tức.',
+          'Bạn có $count lời mời vào RoliBot. Mỗi lời mời giúp một người bạn vào ngay lập tức.',
+      one: 'Bạn có 1 lời mời vào RoliBot. Lời mời này giúp một người bạn vào ngay lập tức.',
     );
     return '$_temp0';
   }
@@ -21380,7 +21380,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get adminGateOpenConfirm => 'Open Sign-Ups';
 
   @override
-  String get adminGateCloseTitle => 'Make Casama Cloud invite-only?';
+  String get adminGateCloseTitle => 'Make RoliBot Cloud invite-only?';
 
   @override
   String get adminGateCloseBody =>
@@ -22175,7 +22175,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get vendorSourceApi => 'Từ dịch vụ';
 
   @override
-  String get vendorSourceOwnCount => 'Do Casama đếm';
+  String get vendorSourceOwnCount => 'Do RoliBot đếm';
 
   @override
   String get vendorSourceManual => 'Nhập thủ công';
@@ -23231,7 +23231,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get cardFaresAffiliate =>
-      'Casama có thể nhận hoa hồng khi bạn đặt qua các liên kết này, nhưng giá vé không đổi.';
+      'RoliBot có thể nhận hoa hồng khi bạn đặt qua các liên kết này, nhưng giá vé không đổi.';
 
   @override
   String cardFaresCompare(String site) {
@@ -23259,7 +23259,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get cardFaresWatchBody =>
-      'Casama kiểm tra giá này vài lần mỗi ngày và gửi thông báo khi giá giảm. Tính năng tự dừng khi qua ngày bay hoặc sau 60 ngày.';
+      'RoliBot kiểm tra giá này vài lần mỗi ngày và gửi thông báo khi giá giảm. Tính năng tự dừng khi qua ngày bay hoặc sau 60 ngày.';
 
   @override
   String get cardFaresWatchTarget => 'Báo tôi khi giá dưới (không bắt buộc)';
@@ -24338,7 +24338,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get botPictureDraw => 'Tạo ảnh bằng AI';
 
   @override
-  String get botPictureDrawHelp => 'Casama vẽ hai phương án để bạn chọn';
+  String get botPictureDrawHelp => 'RoliBot vẽ hai phương án để bạn chọn';
 
   @override
   String get botPictureRecrop => 'Cắt lại';
@@ -24384,7 +24384,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get botDrawIntro =>
-      'Chọn một diện mạo, thêm vài từ mô tả nếu muốn, rồi Casama sẽ vẽ hai bức để bạn chọn.';
+      'Chọn một diện mạo, thêm vài từ mô tả nếu muốn, rồi RoliBot sẽ vẽ hai bức để bạn chọn.';
 
   @override
   String get botDrawDescribe => 'Mô tả ảnh (không bắt buộc)';
@@ -24403,13 +24403,13 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get botDrawCost =>
-      'Mỗi ảnh dùng tín dụng hình ảnh, giống mọi hình ảnh Casama tạo.';
+      'Mỗi ảnh dùng tín dụng hình ảnh, giống mọi hình ảnh RoliBot tạo.';
 
   @override
   String get botDrawWorking => 'Đang vẽ…';
 
   @override
-  String get botDrawStyleCloud => 'Casama Cloud';
+  String get botDrawStyleCloud => 'RoliBot Cloud';
 
   @override
   String get botDrawStyleSoft3d => '3D dịu mắt';
@@ -24460,11 +24460,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get modelsTitle => 'Mô hình';
 
   @override
-  String get modelsRowHelp => 'Mô hình của Casama hoặc khóa API của bạn';
+  String get modelsRowHelp => 'Mô hình của RoliBot hoặc khóa API của bạn';
 
   @override
   String get modelsIntro =>
-      'Chọn để Casama vận hành bot hoặc kết nối khóa mô hình của riêng bạn. Khóa được lưu mã hóa và không bao giờ hiển thị lại.';
+      'Chọn để RoliBot vận hành bot hoặc kết nối khóa mô hình của riêng bạn. Khóa được lưu mã hóa và không bao giờ hiển thị lại.';
 
   @override
   String get whoRunsYourBots => 'Bên vận hành bot của bạn';
@@ -24478,7 +24478,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get adminModelAccessFollowDefault => 'Follow default';
 
   @override
-  String get whoRunsCasama => 'Casama';
+  String get whoRunsCasama => 'RoliBot';
 
   @override
   String get whoRunsCasamaHelp =>
@@ -24492,11 +24492,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get whoRunsOwnHelp =>
-      'Do nhà cung cấp của bạn tính phí trực tiếp; không dùng tín dụng Casama';
+      'Do nhà cung cấp của bạn tính phí trực tiếp; không dùng tín dụng RoliBot';
 
   @override
   String get whoRunsCasamaShort =>
-      'Mô hình của Casama, đi kèm trong gói của bạn';
+      'Mô hình của RoliBot, đi kèm trong gói của bạn';
 
   @override
   String get whoRunsCasamaCost => 'Có dùng tín dụng';
@@ -24505,7 +24505,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get whoRunsOwnShort => 'Khóa API của bạn, do nhà cung cấp tính phí';
 
   @override
-  String get whoRunsOwnCost => 'Không dùng tín dụng Casama';
+  String get whoRunsOwnCost => 'Không dùng tín dụng RoliBot';
 
   @override
   String get whoRunsOwnNeedsKey =>
@@ -24526,18 +24526,18 @@ class AppLocalizationsVi extends AppLocalizations {
   String get botModelSourceWorkspace => 'Mặc định của không gian làm việc';
 
   @override
-  String get botModelSourceCasama => 'Casama';
+  String get botModelSourceCasama => 'RoliBot';
 
   @override
   String get botModelSourceOwn => 'Một trong các khóa API của bạn';
 
   @override
   String get useCasamaFallback =>
-      'Nếu nhà cung cấp của tôi gặp lỗi, hãy dùng mô hình của Casama';
+      'Nếu nhà cung cấp của tôi gặp lỗi, hãy dùng mô hình của RoliBot';
 
   @override
   String get useCasamaFallbackHelp =>
-      'Khi khóa của bạn chạm giới hạn tần suất hoặc hạn mức, tự chuyển sang mô hình của Casama bằng tín dụng không gian làm việc.';
+      'Khi khóa của bạn chạm giới hạn tần suất hoặc hạn mức, tự chuyển sang mô hình của RoliBot bằng tín dụng không gian làm việc.';
 
   @override
   String get keyCoversOpenRouter =>
@@ -24554,7 +24554,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get ownProviderPrivacyNote =>
-      'Với nhà cung cấp riêng, điều khoản của họ áp dụng cho dữ liệu bot gửi đi. Thiết lập không dùng dữ liệu để huấn luyện của Casama chỉ áp dụng trên khóa của Casama.';
+      'Với nhà cung cấp riêng, điều khoản của họ áp dụng cho dữ liệu bot gửi đi. Thiết lập không dùng dữ liệu để huấn luyện của RoliBot chỉ áp dụng trên khóa của RoliBot.';
 
   @override
   String get creditsOwnProviderNote =>
@@ -24569,7 +24569,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get ownProviderRequiredBody =>
-      'Các mô hình của Casama hiện không khả dụng trên gói này. Hãy thêm khóa mô hình riêng hoặc nâng cấp gói.';
+      'Các mô hình của RoliBot hiện không khả dụng trên gói này. Hãy thêm khóa mô hình riêng hoặc nâng cấp gói.';
 
   @override
   String get modelNoToolsWarning =>
@@ -24580,17 +24580,17 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminModelAccessHelp =>
-      'Allow workspaces to bring their own model keys, and turn Casama\'s models on or off per plan';
+      'Allow workspaces to bring their own model keys, and turn RoliBot\'s models on or off per plan';
 
   @override
   String get adminOwnProviders => 'Allow own model providers on Cloud';
 
   @override
-  String get adminCasamaModelsDefault => 'Casama\'s models (default)';
+  String get adminCasamaModelsDefault => 'RoliBot\'s models (default)';
 
   @override
   String get adminCasamaModelsNote =>
-      'Note shown when Casama\'s models are off';
+      'Note shown when RoliBot\'s models are off';
 
   @override
   String get appBrowserTitle => 'Trình duyệt trên điện thoại này';
@@ -24606,19 +24606,19 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserHelp =>
-      'Một trình duyệt nhỏ bên trong Casama mà các bot bạn cho phép có thể dùng khi bạn theo dõi, chỉ trong lúc bạn mở cuộc trò chuyện với bot trên điện thoại này. Phiên đăng nhập vẫn ở trên điện thoại này.';
+      'Một trình duyệt nhỏ bên trong RoliBot mà các bot bạn cho phép có thể dùng khi bạn theo dõi, chỉ trong lúc bạn mở cuộc trò chuyện với bot trên điện thoại này. Phiên đăng nhập vẫn ở trên điện thoại này.';
 
   @override
   String get appBrowserHelpMac =>
-      'Một trình duyệt nhỏ bên trong Casama mà các bot bạn cho phép có thể dùng khi bạn theo dõi, trong lúc Casama đang mở trên máy Mac này. Phiên đăng nhập vẫn ở trên máy Mac này.';
+      'Một trình duyệt nhỏ bên trong RoliBot mà các bot bạn cho phép có thể dùng khi bạn theo dõi, trong lúc RoliBot đang mở trên máy Mac này. Phiên đăng nhập vẫn ở trên máy Mac này.';
 
   @override
   String get appBrowserHelpLinux =>
-      'Một trình duyệt nhỏ bên trong Casama mà các bot bạn cho phép có thể dùng khi bạn theo dõi, trong lúc Casama đang mở trên máy tính này. Phiên đăng nhập vẫn ở trên máy tính này.';
+      'Một trình duyệt nhỏ bên trong RoliBot mà các bot bạn cho phép có thể dùng khi bạn theo dõi, trong lúc RoliBot đang mở trên máy tính này. Phiên đăng nhập vẫn ở trên máy tính này.';
 
   @override
   String get appBrowserHelpWindows =>
-      'Một trình duyệt nhỏ bên trong Casama mà các bot bạn cho phép có thể dùng khi bạn theo dõi, trong lúc Casama đang mở trên PC này. Phiên đăng nhập vẫn ở trên PC này.';
+      'Một trình duyệt nhỏ bên trong RoliBot mà các bot bạn cho phép có thể dùng khi bạn theo dõi, trong lúc RoliBot đang mở trên PC này. Phiên đăng nhập vẫn ở trên PC này.';
 
   @override
   String get appBrowserSwitchHelp =>
@@ -24626,15 +24626,15 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserSwitchHelpMac =>
-      'Các bot bạn cho phép có thể mở trang tại đây trong lúc Casama đang mở trên máy Mac này.';
+      'Các bot bạn cho phép có thể mở trang tại đây trong lúc RoliBot đang mở trên máy Mac này.';
 
   @override
   String get appBrowserSwitchHelpLinux =>
-      'Các bot bạn cho phép có thể mở trang tại đây trong lúc Casama đang mở trên máy tính này.';
+      'Các bot bạn cho phép có thể mở trang tại đây trong lúc RoliBot đang mở trên máy tính này.';
 
   @override
   String get appBrowserSwitchHelpWindows =>
-      'Các bot bạn cho phép có thể mở trang tại đây trong lúc Casama đang mở trên PC này.';
+      'Các bot bạn cho phép có thể mở trang tại đây trong lúc RoliBot đang mở trên PC này.';
 
   @override
   String get appBrowserOn => 'Đang bật';
@@ -24870,11 +24870,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserConsentTitle =>
-      'Cho phép bot dùng trình duyệt trong Casama?';
+      'Cho phép bot dùng trình duyệt trong RoliBot?';
 
   @override
   String get appBrowserConsentPages =>
-      'Các trang bot đọc ở đây sẽ được gửi tới Casama và mô hình AI của bot, tương tự như trang bot đọc trên máy tính riêng của nó.';
+      'Các trang bot đọc ở đây sẽ được gửi tới RoliBot và mô hình AI của bot, tương tự như trang bot đọc trên máy tính riêng của nó.';
 
   @override
   String get appBrowserConsentSignIns =>
@@ -25042,7 +25042,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserSiteAskHelp =>
-      'Trong Casama trên thiết bị này, dùng phiên đăng nhập của bạn. Chọn Luôn cho phép để bot tự mở trang web này từ nay về sau.';
+      'Trong RoliBot trên thiết bị này, dùng phiên đăng nhập của bạn. Chọn Luôn cho phép để bot tự mở trang web này từ nay về sau.';
 
   @override
   String get appBrowserSiteAskHelpMac =>
@@ -25085,7 +25085,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserStepAskHelp =>
-      'Trong Casama trên thiết bị này, với phiên đăng nhập của bạn.';
+      'Trong RoliBot trên thiết bị này, với phiên đăng nhập của bạn.';
 
   @override
   String get appBrowserStepAskHelpMac =>
@@ -25142,7 +25142,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserWorkspaceSwitchHelp =>
-      'Thành viên có thể cho bot dùng trình duyệt bên trong Casama trên điện thoại hoặc máy tính của họ trong lúc họ theo dõi.';
+      'Thành viên có thể cho bot dùng trình duyệt bên trong RoliBot trên điện thoại hoặc máy tính của họ trong lúc họ theo dõi.';
 
   @override
   String appBrowserAwaySummary(String bot, int steps) {
@@ -25157,17 +25157,17 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String appBrowserKeepOpen(String bot) {
-    return 'Keep Casama open while $bot browses';
+    return 'Keep RoliBot open while $bot browses';
   }
 
   @override
   String appBrowserKeepGoingHint(String bot) {
-    return 'You can leave Casama — $bot keeps going';
+    return 'You can leave RoliBot — $bot keeps going';
   }
 
   @override
   String appBrowserKeepGoingHintNoNotif(String bot) {
-    return 'You can leave Casama — $bot keeps going (notifications off)';
+    return 'You can leave RoliBot — $bot keeps going (notifications off)';
   }
 
   @override
@@ -25184,7 +25184,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get appBrowserNeedsYouBody => 'Mở Casama để tiếp tục.';
+  String get appBrowserNeedsYouBody => 'Mở RoliBot để tiếp tục.';
 
   @override
   String appBrowserStillUsingTitle(String bot) {
@@ -25219,7 +25219,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminAppBrowserHelp =>
-      'Who can use the browser inside the Casama app, for which reasons and on which systems';
+      'Who can use the browser inside the RoliBot app, for which reasons and on which systems';
 
   @override
   String get adminAppBrowserStage => 'Stage';
@@ -25827,7 +25827,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get telegramUseCasama => 'Dùng bot Telegram của Casama';
+  String get telegramUseCasama => 'Dùng bot Telegram của RoliBot';
 
   @override
   String telegramUseCasamaHelp(String bot) {
@@ -25932,7 +25932,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Mọi người trong không gian làm việc đều nói chuyện được với bot, không chỉ những người trong danh sách. Phê duyệt vẫn cần người thuộc danh sách.';
 
   @override
-  String get discordUseCasama => 'Dùng bot Discord của Casama';
+  String get discordUseCasama => 'Dùng bot Discord của RoliBot';
 
   @override
   String discordUseCasamaHelp(String bot) {
@@ -25958,7 +25958,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get discordFinishHelp =>
-      'Đăng nhập Discord trong trình duyệt và cho phép Casama. Chỉ thực hiện bằng tài khoản Discord của chính bạn. Mục này sẽ cập nhật sau khi kết nối.';
+      'Đăng nhập Discord trong trình duyệt và cho phép RoliBot. Chỉ thực hiện bằng tài khoản Discord của chính bạn. Mục này sẽ cập nhật sau khi kết nối.';
 
   @override
   String get discordOpenAgain => 'Mở lại trang đăng nhập Discord';
@@ -25968,12 +25968,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String discordConnectedHelp(String name) {
-    return 'Đã kết nối dưới tên $name. Nhắn cho bot Casama trên Discord hoặc dùng /ask ở bất cứ đâu; cuộc trò chuyện cũng hiện ở đây trong mục Chung.';
+    return 'Đã kết nối dưới tên $name. Nhắn cho bot RoliBot trên Discord hoặc dùng /ask ở bất cứ đâu; cuộc trò chuyện cũng hiện ở đây trong mục Chung.';
   }
 
   @override
   String get discordConnectedHelpPlain =>
-      'Nhắn cho bot Casama trên Discord hoặc dùng /ask ở bất cứ đâu; cuộc trò chuyện cũng hiện ở đây trong mục Chung.';
+      'Nhắn cho bot RoliBot trên Discord hoặc dùng /ask ở bất cứ đâu; cuộc trò chuyện cũng hiện ở đây trong mục Chung.';
 
   @override
   String get discordConnect => 'Kết nối Discord';
@@ -26001,7 +26001,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get inactiveAccountsNote =>
-      'Nếu bạn ngừng dùng Casama: sau 30 ngày các quy trình và trình theo dõi sẽ tạm nghỉ cho đến khi bạn quay lại. Sau 6 tháng tệp đã lưu trên máy tính của bạn sẽ bị xóa, và sau 12 tháng (24 tháng nếu từng thanh toán) tài khoản sẽ bị xóa. Chúng tôi luôn gửi email báo trước khi xóa bất kỳ thứ gì. Tài khoản đang dùng gói trả phí không bao giờ bị ảnh hưởng.';
+      'Nếu bạn ngừng dùng RoliBot: sau 30 ngày các quy trình và trình theo dõi sẽ tạm nghỉ cho đến khi bạn quay lại. Sau 6 tháng tệp đã lưu trên máy tính của bạn sẽ bị xóa, và sau 12 tháng (24 tháng nếu từng thanh toán) tài khoản sẽ bị xóa. Chúng tôi luôn gửi email báo trước khi xóa bất kỳ thứ gì. Tài khoản đang dùng gói trả phí không bao giờ bị ảnh hưởng.';
 
   @override
   String get adminInactivityTitle => 'Inactive accounts';
@@ -26832,7 +26832,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminGrowthLanguagesHelp =>
-      'The language Casama speaks to each person: the one they picked in Settings, else their device\'s, else English. New and back on day 2 count people who signed up in this range.';
+      'The language RoliBot speaks to each person: the one they picked in Settings, else their device\'s, else English. New and back on day 2 count people who signed up in this range.';
 
   @override
   String get adminGrowthLangPeople => 'People';
@@ -27288,7 +27288,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get adminFreeGiveHelp =>
-      'It goes on the oldest workspace they own, so they need a Casama account first.';
+      'It goes on the oldest workspace they own, so they need a RoliBot account first.';
 
   @override
   String get adminFreeGiveButton => 'Give Plan';
@@ -27388,7 +27388,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String adminFreeMessage(String what, String plan, String link) {
-    return 'Here\'s $what of Casama $plan, free: $link\n\nOpen it in Safari or Chrome, tap Redeem on the web and sign in with your Casama account. Nothing to pay, no card.';
+    return 'Here\'s $what of RoliBot $plan, free: $link\n\nOpen it in Safari or Chrome, tap Redeem on the web and sign in with your RoliBot account. Nothing to pay, no card.';
   }
 
   @override
@@ -27415,7 +27415,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get adminPartnersOff => 'Casama Partners is off on this server.';
+  String get adminPartnersOff => 'RoliBot Partners is off on this server.';
 
   @override
   String get adminPartnersOpenTolt => 'Open Tolt';
@@ -27607,11 +27607,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get adminPartnersRateInvalid => 'Enter a percent between 1 and 100.';
 
   @override
-  String get adminPartnersLinkAccount => 'Casama Account';
+  String get adminPartnersLinkAccount => 'RoliBot Account';
 
   @override
   String get adminPartnersLinkAccountHelp =>
-      'The partner\'s own Casama account: it gets Pro while they\'re active, and their own payments never count.';
+      'The partner\'s own RoliBot account: it gets Pro while they\'re active, and their own payments never count.';
 
   @override
   String get adminPartnersAccountEmail => 'Account email';
@@ -27698,7 +27698,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get adminPartnersNotFound => 'This partner isn\'t there anymore.';
 
   @override
-  String get partnerSection => 'Đối tác Casama';
+  String get partnerSection => 'Đối tác RoliBot';
 
   @override
   String get partnerProgramTitle => 'Làm video, bài viết hay bản tin?';
@@ -27718,21 +27718,21 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String partnerShareText(String link, String code) {
-    return 'Thử Casama đi, những đồng đội AI làm việc giúp bạn. Nhập mã $code của mình khi đăng ký nhé: $link';
+    return 'Thử RoliBot đi, những đồng đội AI làm việc giúp bạn. Nhập mã $code của mình khi đăng ký nhé: $link';
   }
 
   @override
   String partnerSentBy(String name) {
-    return '$name đã giới thiệu bạn đến Casama.';
+    return '$name đã giới thiệu bạn đến RoliBot.';
   }
 
   @override
   String get partnerClaimed =>
-      'Đã thêm mã nhà sáng tạo. Chào mừng đến với Casama!';
+      'Đã thêm mã nhà sáng tạo. Chào mừng đến với RoliBot!';
 
   @override
   String partnerClaimedFrom(String name) {
-    return 'Cảm ơn bạn đã ủng hộ $name. Chào mừng đến với Casama!';
+    return 'Cảm ơn bạn đã ủng hộ $name. Chào mừng đến với RoliBot!';
   }
 
   @override
@@ -27838,7 +27838,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Paste their yes. A quote can\'t go live without it.';
 
   @override
-  String get adminTestimonialAccount => 'Their Casama account email (optional)';
+  String get adminTestimonialAccount => 'Their RoliBot account email (optional)';
 
   @override
   String get adminTestimonialAccountHelp =>
@@ -27921,10 +27921,10 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get testimonialsLabel => 'Mọi người nói gì về Casama';
+  String get testimonialsLabel => 'Mọi người nói gì về RoliBot';
 
   @override
-  String get testimonialAskTitle => 'Bạn thấy Casama thế nào?';
+  String get testimonialAskTitle => 'Bạn thấy RoliBot thế nào?';
 
   @override
   String get testimonialAskSubtitle => 'Hãy chia sẻ trong một câu nhé.';
@@ -27934,12 +27934,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String testimonialAskConsent(String name) {
-    return 'Casama có thể trích dẫn lời tôi trên casama.ai và trong ứng dụng dưới tên $name';
+    return 'RoliBot có thể trích dẫn lời tôi trên casama.ai và trong ứng dụng dưới tên $name';
   }
 
   @override
   String get testimonialAskConsentAnonymous =>
-      'Casama có thể trích dẫn lời tôi trên casama.ai và trong ứng dụng với tư cách người dùng Casama';
+      'RoliBot có thể trích dẫn lời tôi trên casama.ai và trong ứng dụng với tư cách người dùng RoliBot';
 
   @override
   String get testimonialAskSend => 'Gửi';
@@ -27956,7 +27956,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get communitySentence =>
-      'Casama là phần mềm mã nguồn mở. Nếu thấy hữu ích, một ngôi sao trên GitHub sẽ giúp nhiều người hơn biết tới.';
+      'RoliBot là phần mềm mã nguồn mở. Nếu thấy hữu ích, một ngôi sao trên GitHub sẽ giúp nhiều người hơn biết tới.';
 
   @override
   String get communityStarOnGitHub => 'Tặng sao trên GitHub';
@@ -27966,20 +27966,20 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get communityDiscordHelp =>
-      'Trò chuyện cùng đội ngũ và những người khác đang dùng Casama';
+      'Trò chuyện cùng đội ngũ và những người khác đang dùng RoliBot';
 
   @override
-  String get starAskTitle => 'Casama trên GitHub';
+  String get starAskTitle => 'RoliBot trên GitHub';
 
   @override
   String get starAskNotNow => 'Để sau';
 
   @override
-  String get starAskHeadline => 'Casama là mã nguồn mở';
+  String get starAskHeadline => 'RoliBot là mã nguồn mở';
 
   @override
   String get starAskBody =>
-      'Từng dòng mã của các ứng dụng đều có trên GitHub cho bất kỳ ai đọc. Nếu thấy Casama hữu ích, một ngôi sao ở đó sẽ giúp nhiều người hơn biết tới.';
+      'Từng dòng mã của các ứng dụng đều có trên GitHub cho bất kỳ ai đọc. Nếu thấy RoliBot hữu ích, một ngôi sao ở đó sẽ giúp nhiều người hơn biết tới.';
 
   @override
   String get starAskRepoLine => 'Các ứng dụng, SDK, CLI và máy chủ MCP';
@@ -27989,11 +27989,11 @@ class AppLocalizationsVi extends AppLocalizations {
       'Mở GitHub. Cần có tài khoản GitHub miễn phí để gắn sao.';
 
   @override
-  String get cloudSignInTitle => 'Đăng nhập bằng tài khoản Casama';
+  String get cloudSignInTitle => 'Đăng nhập bằng tài khoản RoliBot';
 
   @override
   String get cloudSignInBody =>
-      'Giấy phép cá nhân miễn phí được cấp từ tài khoản Casama của bạn. Chỉ có giấy phép được gửi tới máy chủ này; cuộc trò chuyện của bạn vẫn ở nguyên đây.';
+      'Giấy phép cá nhân miễn phí được cấp từ tài khoản RoliBot của bạn. Chỉ có giấy phép được gửi tới máy chủ này; cuộc trò chuyện của bạn vẫn ở nguyên đây.';
 
   @override
   String get cloudSignInEmail => 'Email';
@@ -28017,7 +28017,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get licenseSetupBody =>
-      'Máy chủ này cần có giấy phép trước khi bot chạy được. Dùng cá nhân miễn phí cho một người: chỉ cần đăng nhập bằng tài khoản Casama, giấy phép sẽ tự gia hạn trực tuyến mỗi 30 ngày.';
+      'Máy chủ này cần có giấy phép trước khi bot chạy được. Dùng cá nhân miễn phí cho một người: chỉ cần đăng nhập bằng tài khoản RoliBot, giấy phép sẽ tự gia hạn trực tuyến mỗi 30 ngày.';
 
   @override
   String get licensePersonalButton => 'Nhận giấy phép cá nhân miễn phí';
@@ -28041,7 +28041,7 @@ class AppLocalizationsVi extends AppLocalizations {
     String yearlyMonthlyPrice,
     String email,
   ) {
-    return 'Dùng Casama cho công việc hoặc nhóm? Gói Business có giá $monthlyPrice mỗi tháng cho mỗi người dùng hoạt động ($yearlyMonthlyPrice nếu thanh toán hằng năm). Viết thư tới $email.';
+    return 'Dùng RoliBot cho công việc hoặc nhóm? Gói Business có giá $monthlyPrice mỗi tháng cho mỗi người dùng hoạt động ($yearlyMonthlyPrice nếu thanh toán hằng năm). Viết thư tới $email.';
   }
 
   @override
@@ -28109,10 +28109,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setupLicenseBody =>
-      'Đăng nhập bằng tài khoản Casama để nhận giấy phép cá nhân miễn phí cho máy chủ này: một người, dùng cho mục đích cá nhân. Bạn cũng có thể làm sau.';
+      'Đăng nhập bằng tài khoản RoliBot để nhận giấy phép cá nhân miễn phí cho máy chủ này: một người, dùng cho mục đích cá nhân. Bạn cũng có thể làm sau.';
 
   @override
-  String get setupLicenseSignIn => 'Đăng nhập với Casama';
+  String get setupLicenseSignIn => 'Đăng nhập với RoliBot';
 
   @override
   String get setupLicenseReady =>
@@ -28134,7 +28134,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setupDockerMissingBodyWindows =>
-      'Máy chủ Casama chạy trong Docker Desktop, ứng dụng miễn phí dùng WSL 2 để tách biệt với phần còn lại của máy tính Windows.';
+      'Máy chủ RoliBot chạy trong Docker Desktop, ứng dụng miễn phí dùng WSL 2 để tách biệt với phần còn lại của máy tính Windows.';
 
   @override
   String get setupDockerStep1Windows =>
@@ -28391,14 +28391,14 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get shCloudTitle => 'Casama Cloud';
+  String get shCloudTitle => 'RoliBot Cloud';
 
   @override
-  String get shCloudScreenTitle => 'Mô hình Casama Cloud';
+  String get shCloudScreenTitle => 'Mô hình RoliBot Cloud';
 
   @override
   String get shCloudPitch =>
-      'Các mô hình của Casama, không cần quản lý khóa. Thanh toán bằng gói Casama Cloud.';
+      'Các mô hình của RoliBot, không cần quản lý khóa. Thanh toán bằng gói RoliBot Cloud.';
 
   @override
   String get shCloudTurnOn => 'Bật';
@@ -28410,7 +28410,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String shCloudMemberState(String workspace) {
-    return 'Casama Cloud, do $workspace thanh toán';
+    return 'RoliBot Cloud, do $workspace thanh toán';
   }
 
   @override
@@ -28422,11 +28422,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudSignInBody =>
-      'Đăng nhập bằng tài khoản Casama để chọn bên thanh toán cho mô hình Casama Cloud. Bot, cuộc trò chuyện và trí nhớ vẫn ở trên máy chủ này.';
+      'Đăng nhập bằng tài khoản RoliBot để chọn bên thanh toán cho mô hình RoliBot Cloud. Bot, cuộc trò chuyện và trí nhớ vẫn ở trên máy chủ này.';
 
   @override
   String shCloudSignedInAs(String email) {
-    return 'Đã đăng nhập Casama Cloud với $email';
+    return 'Đã đăng nhập RoliBot Cloud với $email';
   }
 
   @override
@@ -28440,11 +28440,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudPayerBody =>
-      'Mô hình Casama Cloud được thanh toán bởi một không gian làm việc Casama Cloud bạn sở hữu hoặc quản lý. Gói, hạn mức đi kèm và giới hạn hằng ngày của gói được dùng chung với mọi thứ khác mà không gian đó sử dụng.';
+      'Mô hình RoliBot Cloud được thanh toán bởi một không gian làm việc RoliBot Cloud bạn sở hữu hoặc quản lý. Gói, hạn mức đi kèm và giới hạn hằng ngày của gói được dùng chung với mọi thứ khác mà không gian đó sử dụng.';
 
   @override
   String get shCloudPayerNone =>
-      'Bạn chưa quản lý không gian làm việc Casama Cloud nào. Hãy tạo một không gian để thanh toán; không gian mới sẽ bắt đầu trống.';
+      'Bạn chưa quản lý không gian làm việc RoliBot Cloud nào. Hãy tạo một không gian để thanh toán; không gian mới sẽ bắt đầu trống.';
 
   @override
   String get shCloudCreateWorkspace => 'Tạo ngay';
@@ -28467,19 +28467,19 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudPlanBody =>
-      'Mô hình Casama Cloud đi kèm mọi gói Casama Cloud: cùng hạn mức đi kèm, giới hạn hằng ngày và gói nạp thêm như trên Cloud. Không tính giá riêng cho tự lưu trữ.';
+      'Mô hình RoliBot Cloud đi kèm mọi gói RoliBot Cloud: cùng hạn mức đi kèm, giới hạn hằng ngày và gói nạp thêm như trên Cloud. Không tính giá riêng cho tự lưu trữ.';
 
   @override
   String get shCloudTryFirst => 'Dùng thử trước';
 
   @override
   String shCloudTryFirstBody(String amount) {
-    return 'Hạn mức dùng thử miễn phí: tin nhắn trị giá khoảng $amount, một lần cho mỗi tài khoản Casama. Không cần mua gì.';
+    return 'Hạn mức dùng thử miễn phí: tin nhắn trị giá khoảng $amount, một lần cho mỗi tài khoản RoliBot. Không cần mua gì.';
   }
 
   @override
   String get shCloudTrialUsed =>
-      'Hạn mức dùng thử miễn phí trên tài khoản Casama này đã hết. Hãy chọn một gói để tiếp tục.';
+      'Hạn mức dùng thử miễn phí trên tài khoản RoliBot này đã hết. Hãy chọn một gói để tiếp tục.';
 
   @override
   String get shCloudIntervalWeek => 'Hằng tuần';
@@ -28523,7 +28523,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Giao dịch mua không thành công. Bạn không bị tính phí.';
 
   @override
-  String get shCloudConnecting => 'Đang kết nối máy chủ này với Casama Cloud…';
+  String get shCloudConnecting => 'Đang kết nối máy chủ này với RoliBot Cloud…';
 
   @override
   String get shCloudLoading => 'Đang tải…';
@@ -28558,10 +28558,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudReviewNoBots =>
-      'Máy chủ này chưa có bot nào. Bot mới tạo có thể dùng Casama Cloud.';
+      'Máy chủ này chưa có bot nào. Bot mới tạo có thể dùng RoliBot Cloud.';
 
   @override
-  String get shCloudReviewDefault => 'Bot mới cũng dùng Casama Cloud';
+  String get shCloudReviewDefault => 'Bot mới cũng dùng RoliBot Cloud';
 
   @override
   String shCloudFromTo(String from, String to) {
@@ -28570,11 +28570,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String shCloudToCloud(String model) {
-    return '$model (Casama Cloud)';
+    return '$model (RoliBot Cloud)';
   }
 
   @override
-  String get shCloudCloudModel => 'Mô hình Casama Cloud';
+  String get shCloudCloudModel => 'Mô hình RoliBot Cloud';
 
   @override
   String get shCloudNoKeyYet => 'Chưa có khóa hoạt động';
@@ -28603,7 +28603,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get shCloudJobOwnKey => 'Khóa API của bạn';
 
   @override
-  String get shCloudJobMemoryOptIn => 'Dùng Casama Cloud cho cả trí nhớ';
+  String get shCloudJobMemoryOptIn => 'Dùng RoliBot Cloud cho cả trí nhớ';
 
   @override
   String get shCloudJobMemoryOptInHelp =>
@@ -28614,18 +28614,18 @@ class AppLocalizationsVi extends AppLocalizations {
       'Giọng nói trực tiếp, cuộc gọi điện thoại và video vẫn dùng khóa API của bạn.';
 
   @override
-  String get shCloudWhatGoes => 'Dữ liệu gửi tới Casama Cloud';
+  String get shCloudWhatGoes => 'Dữ liệu gửi tới RoliBot Cloud';
 
   @override
   String get shCloudReviewPrivacy =>
-      'Tin nhắn gửi tới mô hình đi qua Casama Cloud và không được lưu trữ lại. Mức sử dụng (mô hình, token, chi phí) hiện trên hóa đơn Cloud của bạn. Bot, cuộc trò chuyện, trí nhớ, tệp và máy tính vẫn ở nguyên trên máy chủ này.';
+      'Tin nhắn gửi tới mô hình đi qua RoliBot Cloud và không được lưu trữ lại. Mức sử dụng (mô hình, token, chi phí) hiện trên hóa đơn Cloud của bạn. Bot, cuộc trò chuyện, trí nhớ, tệp và máy tính vẫn ở nguyên trên máy chủ này.';
 
   @override
   String get shCloudWhatGoesLink => 'Những gì máy chủ này gửi đi';
 
   @override
   String get shCloudFallback =>
-      'Nếu Casama Cloud hết hạn mức hoặc không kết nối được, hãy dùng khóa API của tôi';
+      'Nếu RoliBot Cloud hết hạn mức hoặc không kết nối được, hãy dùng khóa API của tôi';
 
   @override
   String get shCloudFallbackHelp =>
@@ -28641,11 +28641,11 @@ class AppLocalizationsVi extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String seatsString = seatsNumberFormat.format(seats);
 
-    return '$usedString người dùng máy chủ này và gói $plan bao gồm $seatsString suất. Mỗi người thêm được tính theo giá mỗi người bổ sung của Casama Cloud.';
+    return '$usedString người dùng máy chủ này và gói $plan bao gồm $seatsString suất. Mỗi người thêm được tính theo giá mỗi người bổ sung của RoliBot Cloud.';
   }
 
   @override
-  String get shCloudApply => 'Bật Casama Cloud';
+  String get shCloudApply => 'Bật RoliBot Cloud';
 
   @override
   String get shCloudPickOne =>
@@ -28691,7 +28691,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get shCloudPolicySaved => 'Đã lưu';
 
   @override
-  String get shCloudDoneTitle => 'Casama Cloud đã bật';
+  String get shCloudDoneTitle => 'RoliBot Cloud đã bật';
 
   @override
   String shCloudDoneBody(int count) {
@@ -28702,9 +28702,9 @@ class AppLocalizationsVi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString bot hiện dùng Casama Cloud.',
-      one: '1 bot hiện dùng Casama Cloud.',
-      zero: 'Các bot mới dùng Casama Cloud.',
+      other: '$countString bot hiện dùng RoliBot Cloud.',
+      one: '1 bot hiện dùng RoliBot Cloud.',
+      zero: 'Các bot mới dùng RoliBot Cloud.',
     );
     return '$_temp0 Mức sử dụng hiển thị trên màn hình Mức sử dụng của máy chủ và trên hóa đơn Cloud.';
   }
@@ -28747,7 +28747,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudPriceNote =>
-      'Tính theo giá Casama Cloud. Các lượt gọi cũng hiện trên hóa đơn Cloud dưới tên máy chủ này.';
+      'Tính theo giá RoliBot Cloud. Các lượt gọi cũng hiện trên hóa đơn Cloud dưới tên máy chủ này.';
 
   @override
   String shCloudYourToday(String spend, String limit) {
@@ -28756,10 +28756,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudWarnIncluded =>
-      'Casama Cloud đã dùng 80% hạn mức đi kèm tháng này.';
+      'RoliBot Cloud đã dùng 80% hạn mức đi kèm tháng này.';
 
   @override
-  String get shCloudWarnDaily => 'Casama Cloud đã dùng 80% giới hạn hôm nay.';
+  String get shCloudWarnDaily => 'RoliBot Cloud đã dùng 80% giới hạn hôm nay.';
 
   @override
   String get shCloudTopUp => 'Nạp thêm';
@@ -28769,47 +28769,47 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudStopOutOfCredits =>
-      'Casama Cloud đã hết hạn mức cho tháng này.';
+      'RoliBot Cloud đã hết hạn mức cho tháng này.';
 
   @override
   String shCloudStopDailyCap(String time) {
-    return 'Giới hạn Casama Cloud hôm nay đã hết. Sẽ đặt lại lúc $time.';
+    return 'Giới hạn RoliBot Cloud hôm nay đã hết. Sẽ đặt lại lúc $time.';
   }
 
   @override
   String get shCloudStopDailyCapSoon =>
-      'Giới hạn Casama Cloud hôm nay đã hết. Sẽ đặt lại vào ngày mai.';
+      'Giới hạn RoliBot Cloud hôm nay đã hết. Sẽ đặt lại vào ngày mai.';
 
   @override
   String shCloudStopPlanRequired(String workspace) {
-    return 'Casama Cloud cần có một gói trên $workspace.';
+    return 'RoliBot Cloud cần có một gói trên $workspace.';
   }
 
   @override
   String shCloudStopPlanEnded(String workspace) {
-    return 'Gói Casama Cloud trên $workspace đã kết thúc.';
+    return 'Gói RoliBot Cloud trên $workspace đã kết thúc.';
   }
 
   @override
   String shCloudStopSeats(String workspace) {
-    return 'Gói trên $workspace không đủ cho tất cả mọi người dùng Casama Cloud ở đây.';
+    return 'Gói trên $workspace không đủ cho tất cả mọi người dùng RoliBot Cloud ở đây.';
   }
 
   @override
   String get shCloudStopMemberLimit =>
-      'Bạn đã chạm giới hạn Casama Cloud hôm nay trên máy chủ này.';
+      'Bạn đã chạm giới hạn RoliBot Cloud hôm nay trên máy chủ này.';
 
   @override
   String get shCloudStopMemberNotAllowed =>
-      'Quản trị viên chưa bật Casama Cloud cho bạn.';
+      'Quản trị viên chưa bật RoliBot Cloud cho bạn.';
 
   @override
   String get shCloudStopDisconnected =>
-      'Casama Cloud đã bị ngắt kết nối khỏi máy chủ này.';
+      'RoliBot Cloud đã bị ngắt kết nối khỏi máy chủ này.';
 
   @override
   String get shCloudStopUnreachable =>
-      'Hiện không kết nối được với Casama Cloud. Đang thử lại.';
+      'Hiện không kết nối được với RoliBot Cloud. Đang thử lại.';
 
   @override
   String get shCloudSeePlans => 'Xem các gói';
@@ -28822,7 +28822,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudAskAdminBody =>
-      'Chỉ quản trị viên máy chủ này mới thay đổi được Casama Cloud. Hãy nhờ một trong số họ; bot và quy trình sẽ tự chạy tiếp khi được khắc phục.';
+      'Chỉ quản trị viên máy chủ này mới thay đổi được RoliBot Cloud. Hãy nhờ một trong số họ; bot và quy trình sẽ tự chạy tiếp khi được khắc phục.';
 
   @override
   String get shCloudReconnect => 'Kết nối lại';
@@ -28836,7 +28836,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudUseOwnKeyBody =>
-      'Khi Casama Cloud chưa trả lời được, bot sẽ dùng khóa API của bạn và ghi rõ trên từng câu trả lời. Bạn có thể tắt bất cứ lúc nào tại màn hình này.';
+      'Khi RoliBot Cloud chưa trả lời được, bot sẽ dùng khóa API của bạn và ghi rõ trên từng câu trả lời. Bạn có thể tắt bất cứ lúc nào tại màn hình này.';
 
   @override
   String get shCloudAddKeyFirst =>
@@ -28865,7 +28865,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String shCloudMemberNotice(String workspace) {
-    return 'Tin nhắn gửi tới mô hình giờ đi qua Casama Cloud, do $workspace thanh toán.';
+    return 'Tin nhắn gửi tới mô hình giờ đi qua RoliBot Cloud, do $workspace thanh toán.';
   }
 
   @override
@@ -28886,23 +28886,23 @@ class AppLocalizationsVi extends AppLocalizations {
   String get shCloudChangeBots => 'Đổi bot';
 
   @override
-  String get shCloudFallbackSection => 'Khi Casama Cloud không trả lời được';
+  String get shCloudFallbackSection => 'Khi RoliBot Cloud không trả lời được';
 
   @override
   String get shCloudTurnOff => 'Tắt';
 
   @override
-  String get shCloudOffTitle => 'Tắt Casama Cloud?';
+  String get shCloudOffTitle => 'Tắt RoliBot Cloud?';
 
   @override
   String get shCloudOffBody =>
       'Các bot này sẽ quay lại dùng khóa trước đó nếu còn hoạt động, hoặc khóa mặc định của không gian làm việc. Mọi thứ khác giữ nguyên và bạn có thể bật lại bất cứ lúc nào.';
 
   @override
-  String get shCloudOffBotsNone => 'Hiện không có bot nào dùng Casama Cloud.';
+  String get shCloudOffBotsNone => 'Hiện không có bot nào dùng RoliBot Cloud.';
 
   @override
-  String get shCloudOffDoneTitle => 'Casama Cloud đã tắt';
+  String get shCloudOffDoneTitle => 'RoliBot Cloud đã tắt';
 
   @override
   String shCloudOffBackTo(String key) {
@@ -28917,10 +28917,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shCloudSignInAgain =>
-      'Phiên đăng nhập Casama Cloud của bạn đã hết hạn. Đăng nhập lại để tiếp tục.';
+      'Phiên đăng nhập RoliBot Cloud của bạn đã hết hạn. Đăng nhập lại để tiếp tục.';
 
   @override
-  String get cloudAccountSection => 'Tài khoản Casama Cloud';
+  String get cloudAccountSection => 'Tài khoản RoliBot Cloud';
 
   @override
   String cloudAccountRow(String email) {
@@ -28929,34 +28929,34 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get cloudAccountRowHelp =>
-      'Dùng cho giấy phép của máy chủ này và mô hình Casama Cloud';
+      'Dùng cho giấy phép của máy chủ này và mô hình RoliBot Cloud';
 
   @override
-  String get cloudAccountSignOut => 'Đăng xuất khỏi Casama Cloud';
+  String get cloudAccountSignOut => 'Đăng xuất khỏi RoliBot Cloud';
 
   @override
   String get cloudAccountSignOutBody =>
-      'Thiết bị này sẽ quên phiên đăng nhập Casama Cloud của bạn. Máy chủ này, giấy phép và các mô hình Casama Cloud vẫn hoạt động bình thường.';
+      'Thiết bị này sẽ quên phiên đăng nhập RoliBot Cloud của bạn. Máy chủ này, giấy phép và các mô hình RoliBot Cloud vẫn hoạt động bình thường.';
 
   @override
-  String get cloudAccountDelete => 'Xóa tài khoản Casama Cloud';
+  String get cloudAccountDelete => 'Xóa tài khoản RoliBot Cloud';
 
   @override
   String get cloudAccountDeleteHelp =>
-      'Xóa tài khoản của bạn trên Casama Cloud. Máy chủ này và dữ liệu của máy vẫn giữ nguyên.';
+      'Xóa tài khoản của bạn trên RoliBot Cloud. Máy chủ này và dữ liệu của máy vẫn giữ nguyên.';
 
   @override
   String cloudAccountDeleteConfirm(String email) {
-    return 'Nhập $email để xóa tài khoản Casama Cloud của bạn. Các không gian làm việc Cloud chỉ do mình bạn sở hữu sẽ bị xóa theo, và mô hình Casama Cloud sẽ ngừng chạy trên các máy chủ mà những không gian làm việc đó trả tiền. Gói bạn mua trên web sẽ tự động hủy. Gói mua trên App Store hoặc Google Play không tự hủy: hãy hủy tại cửa hàng đó.';
+    return 'Nhập $email để xóa tài khoản RoliBot Cloud của bạn. Các không gian làm việc Cloud chỉ do mình bạn sở hữu sẽ bị xóa theo, và mô hình RoliBot Cloud sẽ ngừng chạy trên các máy chủ mà những không gian làm việc đó trả tiền. Gói bạn mua trên web sẽ tự động hủy. Gói mua trên App Store hoặc Google Play không tự hủy: hãy hủy tại cửa hàng đó.';
   }
 
   @override
   String cloudAccountDeleted(String date) {
-    return 'Tài khoản Casama Cloud của bạn đã bị xóa. Dữ liệu sẽ bị xóa vĩnh viễn vào $date.';
+    return 'Tài khoản RoliBot Cloud của bạn đã bị xóa. Dữ liệu sẽ bị xóa vĩnh viễn vào $date.';
   }
 
   @override
-  String get wsMoveSettingsToCloud => 'Chuyển sang Casama Cloud';
+  String get wsMoveSettingsToCloud => 'Chuyển sang RoliBot Cloud';
 
   @override
   String get wsMoveSettingsToServer => 'Chuyển sang máy chủ của tôi';
@@ -28973,11 +28973,11 @@ class AppLocalizationsVi extends AppLocalizations {
       'Mọi thứ đều đi cùng: bot, cuộc trò chuyện, trí nhớ, quy trình, tệp và máy tính. Khi chuyển xong, bản sao này vẫn đọc được nhưng ngừng hoạt động.';
 
   @override
-  String get wsMoveCloudOption => 'Chuyển sang Casama Cloud';
+  String get wsMoveCloudOption => 'Chuyển sang RoliBot Cloud';
 
   @override
   String get wsMoveCloudOptionHelp =>
-      'Đăng nhập bằng tài khoản Casama của bạn rồi chọn nơi chuyển đến.';
+      'Đăng nhập bằng tài khoản RoliBot của bạn rồi chọn nơi chuyển đến.';
 
   @override
   String get wsMoveServerOption => 'Chuyển sang máy chủ của riêng tôi';
@@ -28987,7 +28987,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Trên máy chủ đó, mở Cài đặt › Đưa không gian làm việc về đây rồi sao chép mã chuyển.';
 
   @override
-  String get wsMoveInstallServer => 'Cài đặt Máy chủ Casama';
+  String get wsMoveInstallServer => 'Cài đặt Máy chủ RoliBot';
 
   @override
   String get wsMoveInstallServerHelp =>
@@ -29012,7 +29012,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String wsMoveCloudNewHelp(String name) {
-    return 'Bắt đầu trống trên Casama Cloud, đặt tên là $name.';
+    return 'Bắt đầu trống trên RoliBot Cloud, đặt tên là $name.';
   }
 
   @override
@@ -29290,7 +29290,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String wsMoveNeedsPlan(String plan) {
-    return 'Gói $plan đáp ứng được. Hãy chọn gói này trên Casama Cloud rồi kiểm tra lại.';
+    return 'Gói $plan đáp ứng được. Hãy chọn gói này trên RoliBot Cloud rồi kiểm tra lại.';
   }
 
   @override
@@ -29456,7 +29456,7 @@ class AppLocalizationsVi extends AppLocalizations {
       other: '$nString bot',
       one: '1 bot',
     );
-    return 'Kết nối mô hình Casama Cloud trong Cài đặt hoặc chọn mô hình khác cho $_temp0';
+    return 'Kết nối mô hình RoliBot Cloud trong Cài đặt hoặc chọn mô hình khác cho $_temp0';
   }
 
   @override
@@ -29490,11 +29490,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get wsMoveSubToCloud =>
-      'Bot trên Casama Cloud chạy bằng gói Cloud của bạn. Nếu đã mua giấy phép doanh nghiệp cho máy chủ này, hãy hủy khi không còn cần đến.';
+      'Bot trên RoliBot Cloud chạy bằng gói Cloud của bạn. Nếu đã mua giấy phép doanh nghiệp cho máy chủ này, hãy hủy khi không còn cần đến.';
 
   @override
   String get wsMoveSubFromCloud =>
-      'Gói Casama Cloud của bạn vẫn tiếp tục gia hạn. Hãy hủy khi bạn đã ổn định trên máy chủ riêng.';
+      'Gói RoliBot Cloud của bạn vẫn tiếp tục gia hạn. Hãy hủy khi bạn đã ổn định trên máy chủ riêng.';
 
   @override
   String get wsMoveSubManage => 'Quản lý gói';
@@ -29504,7 +29504,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get wsMovedBodyCloud =>
-      'Dữ liệu hiện ở trên Casama Cloud. Đăng nhập ở đó để tiếp tục. Bản sao này ở chế độ chỉ đọc.';
+      'Dữ liệu hiện ở trên RoliBot Cloud. Đăng nhập ở đó để tiếp tục. Bản sao này ở chế độ chỉ đọc.';
 
   @override
   String wsMovedBodyServer(String host) {
@@ -29512,7 +29512,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get wsMovedSignInCloud => 'Đăng nhập Casama Cloud';
+  String get wsMovedSignInCloud => 'Đăng nhập RoliBot Cloud';
 
   @override
   String wsMovedOpenServer(String host) {
@@ -29854,7 +29854,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get notifAlarmTitle => 'Báo thức Casama';
+  String get notifAlarmTitle => 'Báo thức RoliBot';
 
   @override
   String get notifAlarmStop => 'Dừng';
@@ -29909,7 +29909,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get widgetMacRoutinesDescription => 'Xem quy trình sắp chạy.';
 
   @override
-  String get widgetAskCasama => 'Hỏi Casama';
+  String get widgetAskCasama => 'Hỏi RoliBot';
 
   @override
   String get widgetControlAskDescription =>
@@ -29932,7 +29932,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetControlRunDescription =>
-      'Chạy quy trình bạn chọn mà không cần mở Casama.';
+      'Chạy quy trình bạn chọn mà không cần mở RoliBot.';
 
   @override
   String widgetFallbackAskBot(String bot) {
@@ -30143,7 +30143,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetConfigSignedOut =>
-      'Mở Casama và đăng nhập, rồi quay lại đây chọn.';
+      'Mở RoliBot và đăng nhập, rồi quay lại đây chọn.';
 
   @override
   String get widgetConfigCanvasTitle => 'Chọn canvas';
@@ -30158,7 +30158,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get iosUsageTracking =>
-      'Nếu bạn cho phép, Casama sẽ thông báo cho Meta khi bạn cài đặt, tham gia hoặc đăng ký trả phí sau khi xem quảng cáo Casama trên Facebook hay Instagram để chúng tôi đo lường hiệu quả quảng cáo. Casama không bao giờ hiển thị quảng cáo và không chia sẻ cuộc trò chuyện hay tệp của bạn.';
+      'Nếu bạn cho phép, RoliBot sẽ thông báo cho Meta khi bạn cài đặt, tham gia hoặc đăng ký trả phí sau khi xem quảng cáo RoliBot trên Facebook hay Instagram để chúng tôi đo lường hiệu quả quảng cáo. RoliBot không bao giờ hiển thị quảng cáo và không chia sẻ cuộc trò chuyện hay tệp của bạn.';
 
   @override
   String get iosUsageContacts =>
@@ -30166,11 +30166,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get iosUsagePhotoLibrary =>
-      'Casama mở Thư viện ảnh của bạn khi bạn chọn ảnh để gửi cho bot hoặc đặt ảnh hồ sơ.';
+      'RoliBot mở Thư viện ảnh của bạn khi bạn chọn ảnh để gửi cho bot hoặc đặt ảnh hồ sơ.';
 
   @override
   String get iosUsageLocationAlways =>
-      'Báo cho bot biết khi bạn đến hoặc rời khỏi các địa điểm đã đặt tên, ngay cả khi Casama đã đóng. Chỉ tên địa điểm và thời gian được chia sẻ, không bao giờ gửi lộ trình của bạn.';
+      'Báo cho bot biết khi bạn đến hoặc rời khỏi các địa điểm đã đặt tên, ngay cả khi RoliBot đã đóng. Chỉ tên địa điểm và thời gian được chia sẻ, không bao giờ gửi lộ trình của bạn.';
 
   @override
   String get iosUsageLocationWhenInUse =>
@@ -30178,7 +30178,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get iosUsageCamera =>
-      'Casama dùng camera khi bạn chụp ảnh gửi cho bot hoặc đặt ảnh hồ sơ.';
+      'RoliBot dùng camera khi bạn chụp ảnh gửi cho bot hoặc đặt ảnh hồ sơ.';
 
   @override
   String get iosUsageCalendars =>
@@ -30186,7 +30186,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get iosUsageSpeech =>
-      'Khi không kết nối được dịch vụ đọc chính tả của Casama, tính năng nhận dạng giọng nói ngay trên thiết bị sẽ chuyển lời nói của bạn thành văn bản.';
+      'Khi không kết nối được dịch vụ đọc chính tả của RoliBot, tính năng nhận dạng giọng nói ngay trên thiết bị sẽ chuyển lời nói của bạn thành văn bản.';
 
   @override
   String get iosUsageAlarmKit =>
@@ -30198,23 +30198,23 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get iosUsageMicrophone =>
-      'Casama dùng micrô cho đọc chính tả và gọi trực tiếp với bot. Chỉ sau khi bạn đồng ý, giọng nói mới được gửi tới các nhà cung cấp AI để phản hồi bạn: Google Gemini cho cuộc gọi, OpenAI để chuyển lời đọc chính tả thành văn bản.';
+      'RoliBot dùng micrô cho đọc chính tả và gọi trực tiếp với bot. Chỉ sau khi bạn đồng ý, giọng nói mới được gửi tới các nhà cung cấp AI để phản hồi bạn: Google Gemini cho cuộc gọi, OpenAI để chuyển lời đọc chính tả thành văn bản.';
 
   @override
   String get iosUsageHealthUpdate =>
-      'Casama chỉ đọc dữ liệu Apple Health và không bao giờ ghi vào đó.';
+      'RoliBot chỉ đọc dữ liệu Apple Health và không bao giờ ghi vào đó.';
 
   @override
   String get iosUsageFaceId =>
-      'Casama dùng Face ID để mở khóa ứng dụng khi bạn bật khóa ứng dụng và để xác nhận các thao tác rủi ro.';
+      'RoliBot dùng Face ID để mở khóa ứng dụng khi bạn bật khóa ứng dụng và để xác nhận các thao tác rủi ro.';
 
   @override
   String get iosUsageHealthShare =>
-      'Bot của bạn chỉ có thể xem tóm tắt hằng ngày về giấc ngủ, vận động, tập luyện và nhịp tim từ Apple Health khi bạn bật Apple Health trong Kết nối thiết bị. Casama không bao giờ ghi vào Apple Health và không dùng dữ liệu này cho quảng cáo.';
+      'Bot của bạn chỉ có thể xem tóm tắt hằng ngày về giấc ngủ, vận động, tập luyện và nhịp tim từ Apple Health khi bạn bật Apple Health trong Kết nối thiết bị. RoliBot không bao giờ ghi vào Apple Health và không dùng dữ liệu này cho quảng cáo.';
 
   @override
   String get iosUsageWatchMicrophone =>
-      'Casama ghi âm giọng nói khi bạn hỏi bot điều gì đó và gửi tới máy chủ Casama của bạn, nơi nhà cung cấp AI (OpenAI, trên Casama Cloud) chuyển thành văn bản cho bot.';
+      'RoliBot ghi âm giọng nói khi bạn hỏi bot điều gì đó và gửi tới máy chủ RoliBot của bạn, nơi nhà cung cấp AI (OpenAI, trên RoliBot Cloud) chuyển thành văn bản cho bot.';
 
   @override
   String get macUsageContacts =>
@@ -30222,38 +30222,38 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get macUsageSpeech =>
-      'Khi không kết nối được dịch vụ đọc chính tả của Casama, tính năng nhận dạng giọng nói ngay trên thiết bị sẽ chuyển lời nói của bạn thành văn bản.';
+      'Khi không kết nối được dịch vụ đọc chính tả của RoliBot, tính năng nhận dạng giọng nói ngay trên thiết bị sẽ chuyển lời nói của bạn thành văn bản.';
 
   @override
   String get macUsageMicrophone =>
-      'Casama dùng micrô cho đọc chính tả và gọi trực tiếp với bot. Chỉ sau khi bạn đồng ý, giọng nói mới được gửi tới các nhà cung cấp AI để phản hồi bạn: Google Gemini cho cuộc gọi, OpenAI để chuyển lời đọc chính tả thành văn bản.';
+      'RoliBot dùng micrô cho đọc chính tả và gọi trực tiếp với bot. Chỉ sau khi bạn đồng ý, giọng nói mới được gửi tới các nhà cung cấp AI để phản hồi bạn: Google Gemini cho cuộc gọi, OpenAI để chuyển lời đọc chính tả thành văn bản.';
 
   @override
   String get macUsageAppleEvents =>
       'Hỏi nhanh chỉ đọc tiêu đề cửa sổ phía trước và tab hiện tại của trình duyệt khi bạn nhấn phím tắt.';
 
   @override
-  String get nativeNameFileProvider => 'Máy tính Casama';
+  String get nativeNameFileProvider => 'Máy tính RoliBot';
 
   @override
-  String get nativeNameNotifications => 'Thông báo Casama';
+  String get nativeNameNotifications => 'Thông báo RoliBot';
 
   @override
-  String get nativeNameSafari => 'Casama cho Safari';
+  String get nativeNameSafari => 'RoliBot cho Safari';
 
   @override
-  String get nativeNameAskCasama => 'Hỏi Casama';
+  String get nativeNameAskCasama => 'Hỏi RoliBot';
 
   @override
   String get nativeComputer => 'Máy tính';
 
   @override
   String get nativeSafariSignInIos =>
-      'Mở Casama trên thiết bị này -> Cài đặt -> Đăng nhập trên thiết bị khác, hoặc dán liên kết đăng nhập bên dưới.';
+      'Mở RoliBot trên thiết bị này -> Cài đặt -> Đăng nhập trên thiết bị khác, hoặc dán liên kết đăng nhập bên dưới.';
 
   @override
   String get nativeSafariSignInMac =>
-      'Mở Casama trên máy Mac này -> Cài đặt -> Đăng nhập trên thiết bị khác, hoặc dán liên kết đăng nhập bên dưới.';
+      'Mở RoliBot trên máy Mac này -> Cài đặt -> Đăng nhập trên thiết bị khác, hoặc dán liên kết đăng nhập bên dưới.';
 
   @override
   String get linuxDesktopComment =>
@@ -30468,7 +30468,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get macMenuPages => 'Trang';
 
   @override
-  String get macMenuCasamaHelp => 'Trợ giúp Casama';
+  String get macMenuCasamaHelp => 'Trợ giúp RoliBot';
 
   @override
   String get macMenuSendFeedback => 'Gửi phản hồi…';
@@ -30512,7 +30512,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Hiện các lượt chạy sắp tới hoặc tối đa bốn quy trình bạn chọn.';
 
   @override
-  String get siriOpenCasama => 'Mở Casama';
+  String get siriOpenCasama => 'Mở RoliBot';
 
   @override
   String get siriWhere => 'Nơi mở';
@@ -30528,7 +30528,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriRunRoutineControlDescription =>
-      'Chạy quy trình bạn chọn mà không cần mở Casama.';
+      'Chạy quy trình bạn chọn mà không cần mở RoliBot.';
 
   @override
   String get siriCallAction => 'Thao tác cuộc gọi';
@@ -30571,7 +30571,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Quy trình tiếp theo và thời điểm chạy';
 
   @override
-  String get siriAskCasama => 'Hỏi Casama';
+  String get siriAskCasama => 'Hỏi RoliBot';
 
   @override
   String get siriAskVoiceDescription => 'Hỏi bot điều gì đó bằng giọng nói';
@@ -30586,7 +30586,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get siriShortNeedsYou => 'Cần bạn';
 
   @override
-  String get siriOpeningToFinish => 'Đang mở Casama để hoàn tất.';
+  String get siriOpeningToFinish => 'Đang mở RoliBot để hoàn tất.';
 
   @override
   String get siriName => 'Tên';
@@ -30599,20 +30599,20 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriBotSubtitle =>
-      'Một bot trong Casama, trợ lý AI để bạn trò chuyện cùng';
+      'Một bot trong RoliBot, trợ lý AI để bạn trò chuyện cùng';
 
   @override
   String siriRoutineSubtitle(String bot) {
-    return 'Quy trình do $bot chạy trong Casama';
+    return 'Quy trình do $bot chạy trong RoliBot';
   }
 
   @override
   String siriChatSubtitle(String bot) {
-    return 'Cuộc trò chuyện với $bot trong Casama';
+    return 'Cuộc trò chuyện với $bot trong RoliBot';
   }
 
   @override
-  String get siriBotInCasama => 'Bot trong Casama';
+  String get siriBotInCasama => 'Bot trong RoliBot';
 
   @override
   String siriRoutineDot(String bot) {
@@ -30638,7 +30638,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriAskBotDescription =>
-      'Gửi câu hỏi tới một trong các bot Casama (trợ lý AI) trong cuộc trò chuyện mới và đọc lại câu trả lời. Nếu không nêu tên bot, bot bạn vừa trò chuyện gần nhất sẽ trả lời.';
+      'Gửi câu hỏi tới một trong các bot RoliBot (trợ lý AI) trong cuộc trò chuyện mới và đọc lại câu trả lời. Nếu không nêu tên bot, bot bạn vừa trò chuyện gần nhất sẽ trả lời.';
 
   @override
   String get siriCategoryBots => 'Bot';
@@ -30671,7 +30671,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriRunRoutineDescription =>
-      'Chạy ngay một quy trình của các bot Casama. Kết quả sẽ hiện trong ứng dụng và gửi qua thông báo giống như khi quy trình tự chạy.';
+      'Chạy ngay một quy trình của các bot RoliBot. Kết quả sẽ hiện trong ứng dụng và gửi qua thông báo giống như khi quy trình tự chạy.';
 
   @override
   String get siriRoutineParamDescription => 'Quy trình cần chạy ngay.';
@@ -30686,63 +30686,63 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriWhatNeedsMeDescription =>
-      'Cho biết có bao nhiêu việc trong Casama đang chờ bạn: yêu cầu phê duyệt, tiếp quản hay gợi ý từ bot. Hãy xử lý trong ứng dụng.';
+      'Cho biết có bao nhiêu việc trong RoliBot đang chờ bạn: yêu cầu phê duyệt, tiếp quản hay gợi ý từ bot. Hãy xử lý trong ứng dụng.';
 
   @override
   String get siriOpenBot => 'Mở một bot';
 
   @override
   String get siriOpenBotDescription =>
-      'Mở cuộc trò chuyện của bạn với một bot Casama.';
+      'Mở cuộc trò chuyện của bạn với một bot RoliBot.';
 
   @override
   String get siriOpenBotPersonDescription =>
-      'Mở cuộc trò chuyện của bot Casama.';
+      'Mở cuộc trò chuyện của bot RoliBot.';
 
   @override
   String get siriOpenChat => 'Mở một cuộc trò chuyện';
 
   @override
   String get siriOpenChatDescription =>
-      'Mở một trong các cuộc trò chuyện với bot Casama.';
+      'Mở một trong các cuộc trò chuyện với bot RoliBot.';
 
   @override
   String get siriOpenRoutine => 'Mở bot của quy trình';
 
   @override
   String get siriOpenRoutineDescription =>
-      'Mở bot đang chạy một trong các quy trình Casama của bạn.';
+      'Mở bot đang chạy một trong các quy trình RoliBot của bạn.';
 
   @override
   String get siriTalkDescription =>
-      'Mở chế độ giọng nói với một bot Casama. Có thể gắn vào nút Tác vụ.';
+      'Mở chế độ giọng nói với một bot RoliBot. Có thể gắn vào nút Tác vụ.';
 
   @override
   String get siriAskGetReply => 'Hỏi bot và lấy câu trả lời';
 
   @override
   String get siriAskGetReplyDescription =>
-      'Gửi câu hỏi tới bot Casama và trả về văn bản câu trả lời để nối tiếp trong Phím tắt.';
+      'Gửi câu hỏi tới bot RoliBot và trả về văn bản câu trả lời để nối tiếp trong Phím tắt.';
 
   @override
   String get siriGetLastReply => 'Lấy câu trả lời gần nhất';
 
   @override
   String get siriGetLastReplyDescription =>
-      'Trả về văn bản câu trả lời mới nhất từ cuộc trò chuyện với bot Casama.';
+      'Trả về văn bản câu trả lời mới nhất từ cuộc trò chuyện với bot RoliBot.';
 
   @override
   String get siriStartComputer => 'Khởi động máy tính';
 
   @override
   String get siriStartComputerDescription =>
-      'Đánh thức một máy tính Casama sau khi xác nhận.';
+      'Đánh thức một máy tính RoliBot sau khi xác nhận.';
 
   @override
   String get siriComputerName => 'Tên máy tính';
 
   @override
-  String get siriYourComputer => 'máy tính Casama của bạn';
+  String get siriYourComputer => 'máy tính RoliBot của bạn';
 
   @override
   String siriStartConfirm(String computer) {
@@ -30751,10 +30751,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriOpenToStartComputer =>
-      'Mở Casama để khởi động máy tính của bạn.';
+      'Mở RoliBot để khởi động máy tính của bạn.';
 
   @override
-  String get siriFocusTitle => 'Đặt Bộ lọc Tập trung Casama';
+  String get siriFocusTitle => 'Đặt Bộ lọc Tập trung RoliBot';
 
   @override
   String get siriFocusDescription =>
@@ -30787,27 +30787,27 @@ class AppLocalizationsVi extends AppLocalizations {
   String get siriFocusAllVisible => 'Hiện tất cả bot';
 
   @override
-  String get siriToolAsk => 'Hỏi một bot Casama';
+  String get siriToolAsk => 'Hỏi một bot RoliBot';
 
   @override
   String get siriToolAskDescription =>
-      'Hỏi một bot Casama của người dùng và trả về câu trả lời.';
+      'Hỏi một bot RoliBot của người dùng và trả về câu trả lời.';
 
   @override
   String get siriCategoryAssistants => 'Trợ lý';
 
   @override
-  String get siriToolBotDescription => 'Bot Casama cần hỏi.';
+  String get siriToolBotDescription => 'Bot RoliBot cần hỏi.';
 
   @override
   String get siriToolQuestionDescription => 'Điều cần hỏi bot.';
 
   @override
-  String get siriToolRun => 'Chạy một quy trình Casama';
+  String get siriToolRun => 'Chạy một quy trình RoliBot';
 
   @override
   String get siriToolRunDescription =>
-      'Chạy một quy trình Casama đã lưu sau khi xác nhận với người dùng.';
+      'Chạy một quy trình RoliBot đã lưu sau khi xác nhận với người dùng.';
 
   @override
   String get siriCategoryAutomation => 'Tự động hóa';
@@ -30821,21 +30821,21 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get siriToolNeeds => 'Việc gì cần tôi trong Casama';
+  String get siriToolNeeds => 'Việc gì cần tôi trong RoliBot';
 
   @override
   String get siriToolNeedsDescription =>
-      'Kiểm tra xem có bao nhiêu yêu cầu phê duyệt, tiếp quản hoặc gợi ý đang chờ trong Casama.';
+      'Kiểm tra xem có bao nhiêu yêu cầu phê duyệt, tiếp quản hoặc gợi ý đang chờ trong RoliBot.';
 
   @override
-  String get siriOpenToCheck => 'Mở Casama để kiểm tra việc nào đang cần bạn.';
+  String get siriOpenToCheck => 'Mở RoliBot để kiểm tra việc nào đang cần bạn.';
 
   @override
-  String get siriToolStop => 'Dừng một bot Casama';
+  String get siriToolStop => 'Dừng một bot RoliBot';
 
   @override
   String get siriToolStopDescription =>
-      'Dừng một bot hiện đang chạy tác vụ trong Casama.';
+      'Dừng một bot hiện đang chạy tác vụ trong RoliBot.';
 
   @override
   String get siriToolStopBotDescription => 'Bot cần dừng.';
@@ -30846,11 +30846,11 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get siriToolCall => 'Gọi một bot Casama';
+  String get siriToolCall => 'Gọi một bot RoliBot';
 
   @override
   String get siriToolCallDescription =>
-      'Mở Casama và bắt đầu cuộc gọi trực tiếp với bot đã chọn.';
+      'Mở RoliBot và bắt đầu cuộc gọi trực tiếp với bot đã chọn.';
 
   @override
   String get siriCategoryCommunication => 'Liên lạc';
@@ -30890,20 +30890,20 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriErrorOneBot =>
-      'Casama chỉ gửi cho từng bot một. Bạn muốn chọn bot nào?';
+      'RoliBot chỉ gửi cho từng bot một. Bạn muốn chọn bot nào?';
 
   @override
   String get siriErrorTextOnly =>
-      'Siri chỉ gửi được văn bản cho bot. Hãy thêm tệp, ảnh và địa điểm trong Casama.';
+      'Siri chỉ gửi được văn bản cho bot. Hãy thêm tệp, ảnh và địa điểm trong RoliBot.';
 
   @override
-  String get siriErrorNoBot => 'Tôi không tìm thấy bot đó trong Casama.';
+  String get siriErrorNoBot => 'Tôi không tìm thấy bot đó trong RoliBot.';
 
   @override
   String get siriWhatShouldISend => 'Tôi nên gửi gì?';
 
   @override
-  String get siriAskCasamaBot => 'Hỏi Bot Casama';
+  String get siriAskCasamaBot => 'Hỏi Bot RoliBot';
 
   @override
   String siriAskName(String bot) {
@@ -30911,7 +30911,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get siriAskAboutThis => 'Hỏi Casama về mục này';
+  String get siriAskAboutThis => 'Hỏi RoliBot về mục này';
 
   @override
   String siriPhraseAsk(String app) {
@@ -31004,7 +31004,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get siriGeminiOff =>
-      'Gemini đang tắt đối với Casama trên điện thoại này (Casama → Cài đặt → Quyền riêng tư).';
+      'Gemini đang tắt đối với RoliBot trên điện thoại này (RoliBot → Cài đặt → Quyền riêng tư).';
 
   @override
   String get suggestionActionTurnOn => 'Bật';
@@ -31219,7 +31219,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get notifBrowserPaused => 'Đã tạm dừng tác vụ trình duyệt';
 
   @override
-  String get notifBrowserCarryOn => 'Mở Casama để tiếp tục.';
+  String get notifBrowserCarryOn => 'Mở RoliBot để tiếp tục.';
 
   @override
   String adminProviderTitle(String name) {
@@ -31620,7 +31620,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get payFeedbackPrompt =>
-      'Điều gì sẽ khiến bạn thấy xứng đáng trả tiền cho Casama?';
+      'Điều gì sẽ khiến bạn thấy xứng đáng trả tiền cho RoliBot?';
 
   @override
   String get payFeedbackHint =>
@@ -32171,7 +32171,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get identityConfirmBody =>
-      'Đây là thao tác nhạy cảm nên Casama xác nhận với bạn trước. Chỉ tiếp tục nếu chính bạn đã bắt đầu thao tác này. Để được hỏi mã PIN tại đây, hãy đặt mã PIN trong Khóa ứng dụng.';
+      'Đây là thao tác nhạy cảm nên RoliBot xác nhận với bạn trước. Chỉ tiếp tục nếu chính bạn đã bắt đầu thao tác này. Để được hỏi mã PIN tại đây, hãy đặt mã PIN trong Khóa ứng dụng.';
 
   @override
   String get identityConfirmTakeControlBody =>
@@ -32189,7 +32189,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String updateCheckUpToDate(String version) {
-    return 'Casama đã là phiên bản mới nhất ($version).';
+    return 'RoliBot đã là phiên bản mới nhất ($version).';
   }
 
   @override
@@ -32218,7 +32218,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get snapMicNotAllowed =>
-      'Casama chưa thể dùng micro. Hãy cấp quyền trong App Center → Casama → Permissions, hoặc chạy: snap connect casama:audio-record';
+      'RoliBot chưa thể dùng micro. Hãy cấp quyền trong App Center → RoliBot → Permissions, hoặc chạy: snap connect casama:audio-record';
 
   @override
   String get pinBot => 'Ghim';
@@ -32480,7 +32480,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appBrowserPageAppearance => 'Giao diện trang';
 
   @override
-  String get appBrowserFollowCasama => 'Theo Casama';
+  String get appBrowserFollowCasama => 'Theo RoliBot';
 
   @override
   String get appBrowserMediaAutoplay => 'Tự động phát phương tiện';
@@ -32506,7 +32506,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get appBrowserBlockExternalHelp =>
-      'Ngăn các trang web chuyển bạn ra khỏi Casama sang ứng dụng khác';
+      'Ngăn các trang web chuyển bạn ra khỏi RoliBot sang ứng dụng khác';
 
   @override
   String get appBrowserBlockPopups => 'Chặn cửa sổ bật lên';
@@ -32663,7 +32663,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get sandboxByoHelp =>
-      'Chọn nơi chạy các máy tính mới của bot. Máy tính dùng khóa API của riêng bạn được nhà cung cấp đó tính phí trực tiếp và tốn 0 \$ giờ máy tính của Casama.';
+      'Chọn nơi chạy các máy tính mới của bot. Máy tính dùng khóa API của riêng bạn được nhà cung cấp đó tính phí trực tiếp và tốn 0 \$ giờ máy tính của RoliBot.';
 
   @override
   String get sandboxByoDisabled =>
@@ -32720,17 +32720,17 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String sandboxConnectedHelp(String provider) {
-    return 'Casama tự động làm mới quyền truy cập $provider của bạn. Không cần sao chép hay đổi khóa API.';
+    return 'RoliBot tự động làm mới quyền truy cập $provider của bạn. Không cần sao chép hay đổi khóa API.';
   }
 
   @override
   String sandboxConnectHelp(String provider) {
-    return 'Kết nối tài khoản $provider chỉ với một cú nhấp mà không cần sao chép khóa API. Bạn chọn quyền cấp cho Casama.';
+    return 'Kết nối tài khoản $provider chỉ với một cú nhấp mà không cần sao chép khóa API. Bạn chọn quyền cấp cho RoliBot.';
   }
 
   @override
   String sandboxMissingScopes(String scopes) {
-    return 'Thiếu quyền: $scopes. Hãy kết nối lại và giữ chúng được chọn để Casama có thể bật và tắt máy tính.';
+    return 'Thiếu quyền: $scopes. Hãy kết nối lại và giữ chúng được chọn để RoliBot có thể bật và tắt máy tính.';
   }
 
   @override
@@ -32744,7 +32744,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get openLinkInCasama => 'Mở trong Casama';
+  String get openLinkInCasama => 'Mở trong RoliBot';
 
   @override
   String limitOfferDaily(String plan, String to, String from) {
@@ -32846,11 +32846,11 @@ class AppLocalizationsVi extends AppLocalizations {
       'Bản cập nhật được quản lý bởi Microsoft Store.';
 
   @override
-  String get linuxCloseConfirmTitle => 'Đóng Casama?';
+  String get linuxCloseConfirmTitle => 'Đóng RoliBot?';
 
   @override
   String get linuxCloseConfirmBody =>
-      'Máy tính này không có khay hệ thống, nên đóng cửa sổ này sẽ thoát Casama. Các bot đang chạy trên máy chủ vẫn sẽ tiếp tục làm việc, nhưng bạn sẽ không thấy cập nhật trực tiếp hay yêu cầu xác nhận cho đến khi mở lại Casama.';
+      'Máy tính này không có khay hệ thống, nên đóng cửa sổ này sẽ thoát RoliBot. Các bot đang chạy trên máy chủ vẫn sẽ tiếp tục làm việc, nhưng bạn sẽ không thấy cập nhật trực tiếp hay yêu cầu xác nhận cho đến khi mở lại RoliBot.';
 
   @override
   String get linuxCloseConfirmCancel => 'Giữ mở';
@@ -32867,11 +32867,11 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get inviteCardHeadline => 'Bạn được mời tham gia Casama';
+  String get inviteCardHeadline => 'Bạn được mời tham gia RoliBot';
 
   @override
   String inviteCardHeadlineNamed(String name) {
-    return '$name, bạn được mời tham gia Casama';
+    return '$name, bạn được mời tham gia RoliBot';
   }
 
   @override
@@ -32904,7 +32904,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get inviteSendFailed => 'Không mở được ứng dụng đó. Hãy chọn từ Thêm.';
 
   @override
-  String get inviteEmailSubject => 'Mã mời tham gia Casama của bạn';
+  String get inviteEmailSubject => 'Mã mời tham gia RoliBot của bạn';
 
   @override
   String get inviteStory => 'Chia sẻ lên Story';
@@ -32930,14 +32930,14 @@ class AppLocalizationsVi extends AppLocalizations {
   String get inviteCopyLinkHelp => 'Dán ở bất cứ đâu';
 
   @override
-  String get inviteWatchFilm => 'Xem phim giới thiệu Casama';
+  String get inviteWatchFilm => 'Xem phim giới thiệu RoliBot';
 
   @override
-  String get inviteStoryHeadline => 'Mình để dành cho bạn một lời mời Casama';
+  String get inviteStoryHeadline => 'Mình để dành cho bạn một lời mời RoliBot';
 
   @override
   String inviteStoryHeadlineNamed(String name) {
-    return '$name, mình để dành cho bạn một lời mời Casama';
+    return '$name, mình để dành cho bạn một lời mời RoliBot';
   }
 
   @override
@@ -32953,7 +32953,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get inviteStoryFailed => 'Không tạo được ảnh. Hãy thử lại.';
 
   @override
-  String get inviteQrTitle => 'Quét để tham gia Casama';
+  String get inviteQrTitle => 'Quét để tham gia RoliBot';
 
   @override
   String get inviteQrBody =>
@@ -32988,7 +32988,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get inviteContactsDenied =>
-      'Casama không xem được danh bạ của bạn. Bạn có thể cho phép trong Cài đặt.';
+      'RoliBot không xem được danh bạ của bạn. Bạn có thể cho phép trong Cài đặt.';
 
   @override
   String get inviteContactsOpenSettings => 'Mở Cài đặt';
@@ -33006,14 +33006,14 @@ class AppLocalizationsVi extends AppLocalizations {
   String get inviteStatLeft => 'Lời mời còn lại';
 
   @override
-  String get settingsFilm => 'Xem phim giới thiệu Casama';
+  String get settingsFilm => 'Xem phim giới thiệu RoliBot';
 
   @override
   String get settingsWordsFilm =>
       'video giới thiệu phim tham quan demo trailer về casama là gì';
 
   @override
-  String get madeWithCasama => 'Tạo bằng Casama';
+  String get madeWithCasama => 'Tạo bằng RoliBot';
 
   @override
   String get runReelOffer => 'Chia sẻ bản phát lại';
@@ -33070,12 +33070,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String runReelShareText(String bot, String link) {
-    return 'Xem $bot làm việc này trong Casama. Tạo của riêng bạn: $link';
+    return 'Xem $bot làm việc này trong RoliBot. Tạo của riêng bạn: $link';
   }
 
   @override
   String runReelShareTextNoLink(String bot) {
-    return 'Xem $bot làm việc này trong Casama.';
+    return 'Xem $bot làm việc này trong RoliBot.';
   }
 
   @override
@@ -33128,21 +33128,21 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String shareMomentSiteText(String bot, String url) {
-    return '$bot đã làm cái này cho mình trong Casama: $url';
+    return '$bot đã làm cái này cho mình trong RoliBot: $url';
   }
 
   @override
   String shareMomentFileText(String bot) {
-    return '$bot đã làm cái này cho mình trong Casama.';
+    return '$bot đã làm cái này cho mình trong RoliBot.';
   }
 
   @override
   String shareMadeWithCasama(String link) {
-    return 'Tạo bằng Casama: $link';
+    return 'Tạo bằng RoliBot: $link';
   }
 
   @override
-  String get setappMembershipTitle => 'Casama trên Setapp';
+  String get setappMembershipTitle => 'RoliBot trên Setapp';
 
   @override
   String get setappMembershipRow =>
@@ -33150,7 +33150,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setappMembershipIntro =>
-      'Casama nằm trong tư cách thành viên Setapp của bạn, nên ở đây không có gì để mua và không cần chọn gói.';
+      'RoliBot nằm trong tư cách thành viên Setapp của bạn, nên ở đây không có gì để mua và không cần chọn gói.';
 
   @override
   String get setappIncludedTitle => 'Tư cách thành viên bao gồm gì';
@@ -33169,19 +33169,19 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get setappIncludedServer =>
-      'Máy chủ của riêng bạn: cài Casama lên máy Mac này hoặc bất kỳ máy tính nào bạn sở hữu chỉ với một cú nhấp.';
+      'Máy chủ của riêng bạn: cài RoliBot lên máy Mac này hoặc bất kỳ máy tính nào bạn sở hữu chỉ với một cú nhấp.';
 
   @override
   String get setappIncludedCloud =>
-      'Hạn mức miễn phí của Casama Cloud, để thử bot và máy tính mà không cần thiết lập gì.';
+      'Hạn mức miễn phí của RoliBot Cloud, để thử bot và máy tính mà không cần thiết lập gì.';
 
   @override
   String get setappLimitTitle =>
-      'Bạn đã dùng hết hạn mức miễn phí của Casama Cloud';
+      'Bạn đã dùng hết hạn mức miễn phí của RoliBot Cloud';
 
   @override
   String get setappLimitBody =>
-      'Tư cách thành viên Setapp đã bao gồm ứng dụng. Hạn mức miễn phí của Casama Cloud tạm hết và sẽ tự nạp lại. Để tiếp tục ngay, hãy dùng khóa mô hình, mô hình cục bộ hoặc máy chủ của riêng bạn.';
+      'Tư cách thành viên Setapp đã bao gồm ứng dụng. Hạn mức miễn phí của RoliBot Cloud tạm hết và sẽ tự nạp lại. Để tiếp tục ngay, hãy dùng khóa mô hình, mô hình cục bộ hoặc máy chủ của riêng bạn.';
 
   @override
   String setappLimitBodyReason(String reason) {
@@ -33199,7 +33199,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String upgradeBannerTryPlus(int days) {
-    return 'Dùng thử Casama Plus miễn phí trong $days ngày';
+    return 'Dùng thử RoliBot Plus miễn phí trong $days ngày';
   }
 
   @override
@@ -33207,7 +33207,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Dung lượng hằng ngày gấp 20 lần, 10 bot và 30 giờ dùng máy tính đám mây.';
 
   @override
-  String get upgradeBannerPlus => 'Nâng cấp lên Casama Plus';
+  String get upgradeBannerPlus => 'Nâng cấp lên RoliBot Plus';
 
   @override
   String get upgradeBannerPlusBody =>
@@ -33350,7 +33350,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get onboardingIntroSlide1Body =>
-      'Casama không chỉ trả lời. Bot của bạn mở trang web thật, chạy mã và dựng trang ngay trên máy tính đám mây riêng.';
+      'RoliBot không chỉ trả lời. Bot của bạn mở trang web thật, chạy mã và dựng trang ngay trên máy tính đám mây riêng.';
 
   @override
   String get onboardingIntroChipBrowser => 'Trình duyệt trực tiếp';
@@ -33500,7 +33500,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get notificationsPrimerContextualBody =>
-      'Casama sẽ báo cho bạn khi bot hoàn thành tác vụ, chạy quy trình hoặc cần bạn đồng ý.';
+      'RoliBot sẽ báo cho bạn khi bot hoàn thành tác vụ, chạy quy trình hoặc cần bạn đồng ý.';
 
   @override
   String get paywallContinueFree => 'Tiếp tục với gói Miễn phí';
@@ -33647,7 +33647,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get goalStarterPortfolioSiteSubtitle =>
-      'Create & publish a live Casama Page';
+      'Create & publish a live RoliBot Page';
 
   @override
   String get goalStarterLaunchDeckTitle => 'Draft a 5-slide launch deck';
@@ -33825,9 +33825,9 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get defaultAssistantHelp =>
-      'Đặt Casama làm trợ lý AI mặc định trên Android.';
+      'Đặt RoliBot làm trợ lý AI mặc định trên Android.';
 
   @override
   String get defaultAssistantActive =>
-      'Casama là trợ lý kỹ thuật số mặc định của bạn.';
+      'RoliBot là trợ lý kỹ thuật số mặc định của bạn.';
 }

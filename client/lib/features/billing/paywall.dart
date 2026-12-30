@@ -477,7 +477,7 @@ List<String> paywallFacts(
     if (computerHours > 0) l10n.paywallFactHours(computerHours),
     if (isZeroComputerPaid) ...[
       'AI image creation & editing',
-      'Casama Pages, slides & file tools',
+      'RoliBot Pages, slides & file tools',
     ],
     if (proactive != null && proactive > 1)
       '$botsLabel · ${l10n.paywallFactProactive(proactive)}'
@@ -1841,7 +1841,7 @@ class _PaywallScreenState extends ConsumerState<PaywallScreen>
   }
   if (!includesComputer) {
     const liteSubtitle =
-        'Create and edit AI images, build live Casama Pages and slides, and run 5 bots with more daily room.';
+        'Create and edit AI images, build live RoliBot Pages and slides, and run 5 bots with more daily room.';
     if (source.startsWith('feature_')) {
       return (l10n.paywallHeroFeatureTitle(planName), liteSubtitle);
     }

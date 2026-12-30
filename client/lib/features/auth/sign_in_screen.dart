@@ -113,7 +113,7 @@ class SignInScreen extends ConsumerWidget {
                             children: [
                               const Spacer(flex: 5),
                               Text(
-                                'Casama',
+                                'RoliBot',
                                 textAlign: TextAlign.center,
                                 style: fontStyle(
                                   defaultHeadingFont,
@@ -959,7 +959,7 @@ class _SignInOptionsState extends ConsumerState<SignInOptions> {
                           ? null
                           : () => showGuestPreviewSheet(context),
                       icon: const Icon(LucideIcons.sparkles, size: 16),
-                      label: const Text('Try Casama first — no sign-in needed'),
+                      label: const Text('Try RoliBot first — no sign-in needed'),
                     ),
                   ),
                 if (!ref.watch(backendProvider).signUpsOpen)

@@ -240,7 +240,7 @@ class AppBrowserChatBar extends ConsumerWidget {
           true;
       final botLabel = (s.run?.botName.isNotEmpty == true)
           ? s.run!.botName
-          : 'Casama';
+          : 'RoliBot';
       final text = keepGoingOn
           ? (notifOn
                 ? l10n.appBrowserKeepGoingHint(botLabel)

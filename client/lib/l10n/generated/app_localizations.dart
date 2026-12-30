@@ -130,7 +130,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama'**
+  /// **'RoliBot'**
   String get appTitle;
 
   /// No description provided for @tabTitle.
@@ -262,7 +262,7 @@ abstract class AppLocalizations {
   /// No description provided for @signInTitle.
   ///
   /// In en, this message translates to:
-  /// **'Sign in to Casama'**
+  /// **'Sign in to RoliBot'**
   String get signInTitle;
 
   /// No description provided for @signUpTitle.
@@ -412,7 +412,7 @@ abstract class AppLocalizations {
   /// Sign-in: the server refused to send a sign-in or reset email because the app's check didn't pass or the app is too old (D-692).
   ///
   /// In en, this message translates to:
-  /// **'We couldn\'t send that email right now. Update Casama if an update is waiting, then try again.'**
+  /// **'We couldn\'t send that email right now. Update RoliBot if an update is waiting, then try again.'**
   String get authEmailCheckFailed;
 
   /// No description provided for @tooManyRequestsWait.
@@ -799,7 +799,7 @@ abstract class AppLocalizations {
   /// **'Taking longer than usual…'**
   String get chatTakingLonger;
 
-  /// Working line in a chat when the bot still hasn't started after 3 minutes (an outage). Tapping it opens Casama's status page. The message is kept and answered later. One short line.
+  /// Working line in a chat when the bot still hasn't started after 3 minutes (an outage). Tapping it opens RoliBot's status page. The message is kept and answered later. One short line.
   ///
   /// In en, this message translates to:
   /// **'Chats are delayed. Tap for status'**
@@ -3268,7 +3268,7 @@ abstract class AppLocalizations {
   /// No description provided for @dictationDeviceFailed.
   ///
   /// In en, this message translates to:
-  /// **'Your device\'s dictation stopped working, so the mic is back on Casama\'s.'**
+  /// **'Your device\'s dictation stopped working, so the mic is back on RoliBot\'s.'**
   String get dictationDeviceFailed;
 
   /// No description provided for @dictationDevicePermission.
@@ -3616,7 +3616,7 @@ abstract class AppLocalizations {
   /// No description provided for @callVoiceConsentBody.
   ///
   /// In en, this message translates to:
-  /// **'In a live call, Casama sends your voice and what you say directly to Google Gemini Live, which listens and speaks your bot\'s replies. On Casama Cloud, the call\'s words also go through OpenRouter to DeepSeek (for replies) and to TypeSafe, Perplexity, and OpenAI (for safety and action checks), under equal data protection and never for AI training. Nothing is sent until you agree. You can stop this any time in Settings › Privacy.'**
+  /// **'In a live call, RoliBot sends your voice and what you say directly to Google Gemini Live, which listens and speaks your bot\'s replies. On RoliBot Cloud, the call\'s words also go through OpenRouter to DeepSeek (for replies) and to TypeSafe, Perplexity, and OpenAI (for safety and action checks), under equal data protection and never for AI training. Nothing is sent until you agree. You can stop this any time in Settings › Privacy.'**
   String get callVoiceConsentBody;
 
   /// No description provided for @callVoiceConsentAgree.
@@ -4204,7 +4204,7 @@ abstract class AppLocalizations {
   /// No description provided for @companionError.
   ///
   /// In en, this message translates to:
-  /// **'Cannot reach Casama; retrying'**
+  /// **'Cannot reach RoliBot; retrying'**
   String get companionError;
 
   /// No description provided for @companionOff.
@@ -4408,7 +4408,7 @@ abstract class AppLocalizations {
   /// No description provided for @botYourComputerHow.
   ///
   /// In en, this message translates to:
-  /// **'To let {bot} work on your computer too, open Casama on that computer and turn it on under Settings → Use this computer for bots → Bots Allowed. It keeps its own computer either way.'**
+  /// **'To let {bot} work on your computer too, open RoliBot on that computer and turn it on under Settings → Use this computer for bots → Bots Allowed. It keeps its own computer either way.'**
   String botYourComputerHow(String bot);
 
   /// No description provided for @routineWhere.
@@ -4540,7 +4540,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminAboutCosts.
   ///
   /// In en, this message translates to:
-  /// **'What Casama spends, what it charges, and the margin.'**
+  /// **'What RoliBot spends, what it charges, and the margin.'**
   String get adminAboutCosts;
 
   /// No description provided for @adminAboutPricing.
@@ -4552,7 +4552,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminAboutVendors.
   ///
   /// In en, this message translates to:
-  /// **'Usage and balances at the services Casama pays for.'**
+  /// **'Usage and balances at the services RoliBot pays for.'**
   String get adminAboutVendors;
 
   /// No description provided for @adminAboutResets.
@@ -4582,7 +4582,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminAboutSupport.
   ///
   /// In en, this message translates to:
-  /// **'Help requests from people using Casama.'**
+  /// **'Help requests from people using RoliBot.'**
   String get adminAboutSupport;
 
   /// No description provided for @adminAboutReports.
@@ -6712,7 +6712,7 @@ abstract class AppLocalizations {
   /// No description provided for @connectionsServerComposio.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s Composio Account'**
+  /// **'RoliBot\'s Composio Account'**
   String get connectionsServerComposio;
 
   /// No description provided for @connectionsServerComposioHelp.
@@ -6736,7 +6736,7 @@ abstract class AppLocalizations {
   /// No description provided for @connectionsNoComposioKey.
   ///
   /// In en, this message translates to:
-  /// **'Add COMPOSIO_API_KEY to this server to use Casama\'s account.'**
+  /// **'Add COMPOSIO_API_KEY to this server to use RoliBot\'s account.'**
   String get connectionsNoComposioKey;
 
   /// No description provided for @connectionsGoogleTitle.
@@ -6826,13 +6826,13 @@ abstract class AppLocalizations {
   /// No description provided for @updateAvailable.
   ///
   /// In en, this message translates to:
-  /// **'Casama {latest} is available (you run {current})'**
+  /// **'RoliBot {latest} is available (you run {current})'**
   String updateAvailable(String latest, String current);
 
   /// No description provided for @casamaVersion.
   ///
   /// In en, this message translates to:
-  /// **'Casama {version}'**
+  /// **'RoliBot {version}'**
   String casamaVersion(String version);
 
   /// No description provided for @workspacesCount.
@@ -6874,25 +6874,25 @@ abstract class AppLocalizations {
   /// No description provided for @connectingToServer.
   ///
   /// In en, this message translates to:
-  /// **'Connecting to Casama…'**
+  /// **'Connecting to RoliBot…'**
   String get connectingToServer;
 
   /// No description provided for @cannotReachServer.
   ///
   /// In en, this message translates to:
-  /// **'Can\'t reach your Casama server'**
+  /// **'Can\'t reach your RoliBot server'**
   String get cannotReachServer;
 
   /// No description provided for @connectionFailed.
   ///
   /// In en, this message translates to:
-  /// **'Couldn\'t reach your Casama server. Check your connection and try again.'**
+  /// **'Couldn\'t reach your RoliBot server. Check your connection and try again.'**
   String get connectionFailed;
 
   /// No description provided for @serverNotResponding.
   ///
   /// In en, this message translates to:
-  /// **'Your Casama server isn\'t responding right now. Try again in a moment.'**
+  /// **'Your RoliBot server isn\'t responding right now. Try again in a moment.'**
   String get serverNotResponding;
 
   /// No description provided for @cannotReachServerHelp.
@@ -7138,7 +7138,7 @@ abstract class AppLocalizations {
   /// No description provided for @compViaCasama.
   ///
   /// In en, this message translates to:
-  /// **'Free from Casama'**
+  /// **'Free from RoliBot'**
   String get compViaCasama;
 
   /// No description provided for @compFreeUntil.
@@ -7228,19 +7228,19 @@ abstract class AppLocalizations {
   /// No description provided for @redeemCodeDoneBody.
   ///
   /// In en, this message translates to:
-  /// **'Your workspace has {plan} free until {date}. Open Casama on any device to use it.'**
+  /// **'Your workspace has {plan} free until {date}. Open RoliBot on any device to use it.'**
   String redeemCodeDoneBody(String plan, String date);
 
   /// No description provided for @redeemCodeAppsTitle.
   ///
   /// In en, this message translates to:
-  /// **'Get the Casama apps'**
+  /// **'Get the RoliBot apps'**
   String get redeemCodeAppsTitle;
 
   /// No description provided for @redeemCodeAppsBody.
   ///
   /// In en, this message translates to:
-  /// **'Casama works best in the native apps for iPhone, Android, Mac, Windows and Linux. Sign in with this account and your {plan} plan is already there.'**
+  /// **'RoliBot works best in the native apps for iPhone, Android, Mac, Windows and Linux. Sign in with this account and your {plan} plan is already there.'**
   String redeemCodeAppsBody(String plan);
 
   /// No description provided for @redeemCodeDownloadApps.
@@ -7264,7 +7264,7 @@ abstract class AppLocalizations {
   /// No description provided for @redeemCodeOtherDevices.
   ///
   /// In en, this message translates to:
-  /// **'Get Casama on other devices'**
+  /// **'Get RoliBot on other devices'**
   String get redeemCodeOtherDevices;
 
   /// No description provided for @redeemCodeOpenBilling.
@@ -7312,19 +7312,19 @@ abstract class AppLocalizations {
   /// No description provided for @linkCloud.
   ///
   /// In en, this message translates to:
-  /// **'Casama Link'**
+  /// **'RoliBot Link'**
   String get linkCloud;
 
   /// No description provided for @linkCloudHelp.
   ///
   /// In en, this message translates to:
-  /// **'Connect a self-hosted Casama to this workspace. A public address and notifications are free; cloud computers and model credits are billed here.'**
+  /// **'Connect a self-hosted RoliBot to this workspace. A public address and notifications are free; cloud computers and model credits are billed here.'**
   String get linkCloudHelp;
 
   /// No description provided for @linkCloudNewKey.
   ///
   /// In en, this message translates to:
-  /// **'New Casama Link Key'**
+  /// **'New RoliBot Link Key'**
   String get linkCloudNewKey;
 
   /// No description provided for @linkCloudKeyCreated.
@@ -7375,10 +7375,10 @@ abstract class AppLocalizations {
   /// **'Enter a server address like https://casama.example.com or http://192.168.1.20:8080.'**
   String get serverAddressInvalid;
 
-  /// Button in the server address dialog that fills in Casama Cloud's default server address (https://api.casama.ai).
+  /// Button in the server address dialog that fills in RoliBot Cloud's default server address (https://api.casama.ai).
   ///
   /// In en, this message translates to:
-  /// **'Reset to Casama Cloud'**
+  /// **'Reset to RoliBot Cloud'**
   String get serverResetToDefault;
 
   /// No description provided for @connect.
@@ -7576,13 +7576,13 @@ abstract class AppLocalizations {
   /// No description provided for @serverNotChecked.
   ///
   /// In en, this message translates to:
-  /// **'Casama hasn\'t checked this server. Connect it only if you trust {host}.'**
+  /// **'RoliBot hasn\'t checked this server. Connect it only if you trust {host}.'**
   String serverNotChecked(String host);
 
   /// No description provided for @serverNotCheckedShort.
   ///
   /// In en, this message translates to:
-  /// **'Casama hasn\'t checked this server. Connect it only if you trust who runs it.'**
+  /// **'RoliBot hasn\'t checked this server. Connect it only if you trust who runs it.'**
   String get serverNotCheckedShort;
 
   /// No description provided for @serverAddressLabel.
@@ -7624,7 +7624,7 @@ abstract class AppLocalizations {
   /// No description provided for @serverSignInUnavailable.
   ///
   /// In en, this message translates to:
-  /// **'{name} can\'t take a browser sign-in from this Casama server. Use a key.'**
+  /// **'{name} can\'t take a browser sign-in from this RoliBot server. Use a key.'**
   String serverSignInUnavailable(String name);
 
   /// No description provided for @serverNoSignIn.
@@ -7660,7 +7660,7 @@ abstract class AppLocalizations {
   /// No description provided for @serverNeedsThisComputer.
   ///
   /// In en, this message translates to:
-  /// **'{name} runs on your own computer. Open Casama on that computer and turn on Use this computer to add it.'**
+  /// **'{name} runs on your own computer. Open RoliBot on that computer and turn on Use this computer to add it.'**
   String serverNeedsThisComputer(String name);
 
   /// No description provided for @connectAppsTitle.
@@ -7786,7 +7786,7 @@ abstract class AppLocalizations {
   /// No description provided for @upToDate.
   ///
   /// In en, this message translates to:
-  /// **'Casama Is Up to Date'**
+  /// **'RoliBot Is Up to Date'**
   String get upToDate;
 
   /// No description provided for @noReleasesToCheck.
@@ -7798,7 +7798,7 @@ abstract class AppLocalizations {
   /// The update nudge banner at the top of the app (docs/UPDATE-PROMPTS-PLAN.md).
   ///
   /// In en, this message translates to:
-  /// **'A new version of Casama is ready'**
+  /// **'A new version of RoliBot is ready'**
   String get updateBannerTitle;
 
   /// Settings row title while a newer version of the app waits to be installed.
@@ -7810,7 +7810,7 @@ abstract class AppLocalizations {
   /// The update was downloaded in the background; a restart puts it in.
   ///
   /// In en, this message translates to:
-  /// **'A new version of Casama is downloaded'**
+  /// **'A new version of RoliBot is downloaded'**
   String get updateDownloaded;
 
   /// Button: restart the app into the downloaded update.
@@ -7822,7 +7822,7 @@ abstract class AppLocalizations {
   /// Web app: a newer version was deployed while this tab was open.
   ///
   /// In en, this message translates to:
-  /// **'Casama was updated'**
+  /// **'RoliBot was updated'**
   String get updateWebUpdated;
 
   /// Button: reload the web page to get the newer version.
@@ -7834,7 +7834,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateReady.
   ///
   /// In en, this message translates to:
-  /// **'Casama {version} is available'**
+  /// **'RoliBot {version} is available'**
   String updateReady(String version);
 
   /// No description provided for @appVersion.
@@ -7846,7 +7846,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNewTitle.
   ///
   /// In en, this message translates to:
-  /// **'What\'s New in Casama {version}'**
+  /// **'What\'s New in RoliBot {version}'**
   String whatsNewTitle(String version);
 
   /// No description provided for @whatsNewGotIt.
@@ -7864,7 +7864,7 @@ abstract class AppLocalizations {
   /// What's new line for the build that added update prompts.
   ///
   /// In en, this message translates to:
-  /// **'Casama tells you when a new version is ready, and the web app updates itself while you\'re away.'**
+  /// **'RoliBot tells you when a new version is ready, and the web app updates itself while you\'re away.'**
   String get whatsNew162Updates;
 
   /// No description provided for @whatsNew010Calls.
@@ -7876,7 +7876,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNew010Looks.
   ///
   /// In en, this message translates to:
-  /// **'Make Casama yours: themes, color schemes, fonts and wallpapers in Settings → Appearance, with more from the gallery.'**
+  /// **'Make RoliBot yours: themes, color schemes, fonts and wallpapers in Settings → Appearance, with more from the gallery.'**
   String get whatsNew010Looks;
 
   /// No description provided for @whatsNew010AboutYou.
@@ -8788,7 +8788,7 @@ abstract class AppLocalizations {
   /// No description provided for @casamaCloudModelLocked.
   ///
   /// In en, this message translates to:
-  /// **'Casama chooses this model.'**
+  /// **'RoliBot chooses this model.'**
   String get casamaCloudModelLocked;
 
   /// No description provided for @serverVoiceSetUp.
@@ -9004,10 +9004,10 @@ abstract class AppLocalizations {
   /// No description provided for @personalComputerOfflineNamed.
   ///
   /// In en, this message translates to:
-  /// **'{name} is offline. Open Casama on it and turn on \"Use this computer for bots\". Your own computer never uses your plan\'s computer hours.'**
+  /// **'{name} is offline. Open RoliBot on it and turn on \"Use this computer for bots\". Your own computer never uses your plan\'s computer hours.'**
   String personalComputerOfflineNamed(String name);
 
-  /// Chat notice: the bot reached for the person's own computer, whose Casama app isn't running (D-447).
+  /// Chat notice: the bot reached for the person's own computer, whose RoliBot app isn't running (D-447).
   ///
   /// In en, this message translates to:
   /// **'Your computer is offline'**
@@ -9076,7 +9076,7 @@ abstract class AppLocalizations {
   /// No description provided for @measureAdsHelp.
   ///
   /// In en, this message translates to:
-  /// **'Lets Casama tell Meta when someone who saw our ad joins or subscribes. Casama never shows ads.'**
+  /// **'Lets RoliBot tell Meta when someone who saw our ad joins or subscribes. RoliBot never shows ads.'**
   String get measureAdsHelp;
 
   /// No description provided for @measureAdsNeedsUsageData.
@@ -9085,7 +9085,7 @@ abstract class AppLocalizations {
   /// **'Turn on Share Usage Data to use this.'**
   String get measureAdsNeedsUsageData;
 
-  /// Privacy settings on iPhone and iPad: the App Tracking Transparency answer for Casama (D-589). Apple's own name for the setting.
+  /// Privacy settings on iPhone and iPad: the App Tracking Transparency answer for RoliBot (D-589). Apple's own name for the setting.
   ///
   /// In en, this message translates to:
   /// **'Allow Tracking'**
@@ -9094,7 +9094,7 @@ abstract class AppLocalizations {
   /// No description provided for @trackingAllowed.
   ///
   /// In en, this message translates to:
-  /// **'Allowed. Meta\'s SDK runs on this device and Casama can tell Meta when you join or subscribe after seeing our ad. Change it in the Settings app.'**
+  /// **'Allowed. Meta\'s SDK runs on this device and RoliBot can tell Meta when you join or subscribe after seeing our ad. Change it in the Settings app.'**
   String get trackingAllowed;
 
   /// No description provided for @trackingNotAllowed.
@@ -9106,7 +9106,7 @@ abstract class AppLocalizations {
   /// No description provided for @trackingNotAsked.
   ///
   /// In en, this message translates to:
-  /// **'Casama hasn\'t asked yet. Until you allow it, nothing from this device goes to Meta.'**
+  /// **'RoliBot hasn\'t asked yet. Until you allow it, nothing from this device goes to Meta.'**
   String get trackingNotAsked;
 
   /// No description provided for @trackingOpenSettings.
@@ -9454,7 +9454,7 @@ abstract class AppLocalizations {
   /// No description provided for @serverHelp.
   ///
   /// In en, this message translates to:
-  /// **'Use your own Casama server. Enter the address you or your admin set up.'**
+  /// **'Use your own RoliBot server. Enter the address you or your admin set up.'**
   String get serverHelp;
 
   /// No description provided for @ssoHelp.
@@ -9970,7 +9970,7 @@ abstract class AppLocalizations {
   /// No description provided for @invalidThemeCode.
   ///
   /// In en, this message translates to:
-  /// **'That isn\'t a Casama theme code.'**
+  /// **'That isn\'t a RoliBot theme code.'**
   String get invalidThemeCode;
 
   /// No description provided for @themeImported.
@@ -10354,7 +10354,7 @@ abstract class AppLocalizations {
   /// No description provided for @usageAskPrompt.
   ///
   /// In en, this message translates to:
-  /// **'Here is my Casama usage for {period}. Help me understand where the money goes and how I could spend less. You can also check live numbers with your usage tool.\n\n{summary}'**
+  /// **'Here is my RoliBot usage for {period}. Help me understand where the money goes and how I could spend less. You can also check live numbers with your usage tool.\n\n{summary}'**
   String usageAskPrompt(String period, String summary);
 
   /// No description provided for @kindTokensIn.
@@ -10432,7 +10432,7 @@ abstract class AppLocalizations {
   /// No description provided for @creditsDailyExplainer.
   ///
   /// In en, this message translates to:
-  /// **'What your plan can spend each day on Casama\'s models, voice and apps, whatever credits are left.'**
+  /// **'What your plan can spend each day on RoliBot\'s models, voice and apps, whatever credits are left.'**
   String get creditsDailyExplainer;
 
   /// No description provided for @creditsDailyReached.
@@ -10594,7 +10594,7 @@ abstract class AppLocalizations {
   /// No description provided for @serviceKeysIntro.
   ///
   /// In en, this message translates to:
-  /// **'Casama runs the models, voice and images for you. Add a key here only to use your own search, maps or data service. Keys are stored encrypted and never shown again.'**
+  /// **'RoliBot runs the models, voice and images for you. Add a key here only to use your own search, maps or data service. Keys are stored encrypted and never shown again.'**
   String get serviceKeysIntro;
 
   /// No description provided for @choosePersona.
@@ -10906,7 +10906,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminSetupNeeded.
   ///
   /// In en, this message translates to:
-  /// **'One-click sign-in for {app} needs a one-time setup by whoever runs this Casama server.'**
+  /// **'One-click sign-in for {app} needs a one-time setup by whoever runs this RoliBot server.'**
   String adminSetupNeeded(String app);
 
   /// No description provided for @connectThroughHub.
@@ -11116,7 +11116,7 @@ abstract class AppLocalizations {
   /// No description provided for @providerReconnectHint.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with Casama directly for lower app-call costs'**
+  /// **'Sign in with RoliBot directly for lower app-call costs'**
   String get providerReconnectHint;
 
   /// No description provided for @noProviderAccounts.
@@ -11671,10 +11671,10 @@ abstract class AppLocalizations {
   /// **'Signing in as'**
   String get twoStepPromptAccount;
 
-  /// The name of Casama's own hosted server, shown where a self-hosted server would show its address.
+  /// The name of RoliBot's own hosted server, shown where a self-hosted server would show its address.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud'**
+  /// **'RoliBot Cloud'**
   String get casamaCloudName;
 
   /// No description provided for @newPasswordFor.
@@ -12025,10 +12025,10 @@ abstract class AppLocalizations {
   /// **'This workspace is suspended, so bots can\'t run and computers can\'t start. Contact whoever runs this server.'**
   String get workspaceSuspendedBanner;
 
-  /// Banner above every screen of a suspended workspace on Casama Cloud. Followed by a Contact support button.
+  /// Banner above every screen of a suspended workspace on RoliBot Cloud. Followed by a Contact support button.
   ///
   /// In en, this message translates to:
-  /// **'This workspace is suspended because it broke Casama\'s terms of use. Bots can\'t run and computers can\'t start, but nothing is deleted.'**
+  /// **'This workspace is suspended because it broke RoliBot\'s terms of use. Bots can\'t run and computers can\'t start, but nothing is deleted.'**
   String get workspaceSuspendedBannerCloud;
 
   /// Owner console: switch on the Suspend workspace sheet.
@@ -12262,7 +12262,7 @@ abstract class AppLocalizations {
   /// No description provided for @localMcpOAuthHelp.
   ///
   /// In en, this message translates to:
-  /// **'Casama opens your browser so you can sign in to this server. The sign-in stays on this computer.'**
+  /// **'RoliBot opens your browser so you can sign in to this server. The sign-in stays on this computer.'**
   String get localMcpOAuthHelp;
 
   /// No description provided for @localMcpNetworkWarning.
@@ -12382,13 +12382,13 @@ abstract class AppLocalizations {
   /// Card in chat asking the person to sign in to a local tool (an MCP server) that runs on another of their computers. {device} is that computer's name.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama on {device} and sign in there.'**
+  /// **'Open RoliBot on {device} and sign in there.'**
   String mcpSignInElsewhereHelp(String device);
 
   /// Card in chat asking the person to sign in to a local tool (an MCP server) that runs on another of their computers, when the app doesn't know that computer's name.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama on the computer where this tool runs and sign in there.'**
+  /// **'Open RoliBot on the computer where this tool runs and sign in there.'**
   String get mcpSignInElsewhereUnknownHelp;
 
   /// No description provided for @mcpQuestionTitle.
@@ -12508,7 +12508,7 @@ abstract class AppLocalizations {
   /// No description provided for @ownAgentCommandHelp.
   ///
   /// In en, this message translates to:
-  /// **'Put {task} where the task goes; Casama quotes it. Every command in it starts with the command name. You can also use {folder}, and {result_file} when the agent writes its answer to a file.'**
+  /// **'Put {task} where the task goes; RoliBot quotes it. Every command in it starts with the command name. You can also use {folder}, and {result_file} when the agent writes its answer to a file.'**
   String ownAgentCommandHelp(String task, String folder, String result_file);
 
   /// No description provided for @ownAgentResult.
@@ -13138,7 +13138,7 @@ abstract class AppLocalizations {
   /// No description provided for @changedBySystem.
   ///
   /// In en, this message translates to:
-  /// **'Changed by Casama'**
+  /// **'Changed by RoliBot'**
   String get changedBySystem;
 
   /// No description provided for @fieldName.
@@ -13828,7 +13828,7 @@ abstract class AppLocalizations {
   /// No description provided for @notABotTemplate.
   ///
   /// In en, this message translates to:
-  /// **'That file isn\'t a Casama bot template.'**
+  /// **'That file isn\'t a RoliBot bot template.'**
   String get notABotTemplate;
 
   /// No description provided for @importBot.
@@ -14626,7 +14626,7 @@ abstract class AppLocalizations {
   /// No description provided for @connectAiAppAsk.
   ///
   /// In en, this message translates to:
-  /// **'{app} wants to use Casama'**
+  /// **'{app} wants to use RoliBot'**
   String connectAiAppAsk(String app);
 
   /// No description provided for @connectAiAppHelpShort.
@@ -14644,7 +14644,7 @@ abstract class AppLocalizations {
   /// No description provided for @connectAiAppUnknown.
   ///
   /// In en, this message translates to:
-  /// **'Casama doesn\'t recognize this address. Anyone can give an app any name, so only allow it if you started this connection yourself and trust this site.'**
+  /// **'RoliBot doesn\'t recognize this address. Anyone can give an app any name, so only allow it if you started this connection yourself and trust this site.'**
   String get connectAiAppUnknown;
 
   /// No description provided for @connectAiAppDone.
@@ -15220,7 +15220,7 @@ abstract class AppLocalizations {
   /// No description provided for @pluginsHelp.
   ///
   /// In en, this message translates to:
-  /// **'Plugins are Agent Plugins 1.0 packages on GitHub. They can bring skills and MCP tools; their servers run on this bot\'s computer, never on Casama\'s servers.'**
+  /// **'Plugins are Agent Plugins 1.0 packages on GitHub. They can bring skills and MCP tools; their servers run on this bot\'s computer, never on RoliBot\'s servers.'**
   String get pluginsHelp;
 
   /// No description provided for @addPlugin.
@@ -15322,7 +15322,7 @@ abstract class AppLocalizations {
   /// No description provided for @pluginRunsOnDeviceOffline.
   ///
   /// In en, this message translates to:
-  /// **'Offline: its tools work again when the Casama app is open there'**
+  /// **'Offline: its tools work again when the RoliBot app is open there'**
   String get pluginRunsOnDeviceOffline;
 
   /// No description provided for @pluginUpToDate.
@@ -15652,7 +15652,7 @@ abstract class AppLocalizations {
   /// No description provided for @gitSyncHelp.
   ///
   /// In en, this message translates to:
-  /// **'Changes in Casama are committed to the repository, and pushes to it update Casama after they\'re checked. If a file changed in both places, Casama keeps its version and opens a pull request. Needs a GITHUB_TOKEN secret allowed for api.github.com.'**
+  /// **'Changes in RoliBot are committed to the repository, and pushes to it update RoliBot after they\'re checked. If a file changed in both places, RoliBot keeps its version and opens a pull request. Needs a GITHUB_TOKEN secret allowed for api.github.com.'**
   String get gitSyncHelp;
 
   /// No description provided for @gitSyncNeedsToken.
@@ -16132,19 +16132,19 @@ abstract class AppLocalizations {
   /// No description provided for @inviteFriendsRowPlain.
   ///
   /// In en, this message translates to:
-  /// **'Share Casama with your friends'**
+  /// **'Share RoliBot with your friends'**
   String get inviteFriendsRowPlain;
 
   /// No description provided for @inviteFriendsHeadline.
   ///
   /// In en, this message translates to:
-  /// **'Give Casama, Get {amount}'**
+  /// **'Give RoliBot, Get {amount}'**
   String inviteFriendsHeadline(String amount);
 
   /// No description provided for @inviteFriendsHeadlinePlain.
   ///
   /// In en, this message translates to:
-  /// **'Share Casama with Friends'**
+  /// **'Share RoliBot with Friends'**
   String get inviteFriendsHeadlinePlain;
 
   /// No description provided for @inviteFriendsHelp.
@@ -16186,7 +16186,7 @@ abstract class AppLocalizations {
   /// No description provided for @inviteFriendsShareText.
   ///
   /// In en, this message translates to:
-  /// **'Join me on Casama, where AI teammates get things done for you: {link} (invite code {code})'**
+  /// **'Join me on RoliBot, where AI teammates get things done for you: {link} (invite code {code})'**
   String inviteFriendsShareText(String link, String code);
 
   /// No description provided for @inviteFriendsProgress.
@@ -16282,13 +16282,13 @@ abstract class AppLocalizations {
   /// No description provided for @referralRedeemed.
   ///
   /// In en, this message translates to:
-  /// **'Invite code added. Welcome to Casama!'**
+  /// **'Invite code added. Welcome to RoliBot!'**
   String get referralRedeemed;
 
   /// No description provided for @referralRedeemedFrom.
   ///
   /// In en, this message translates to:
-  /// **'You joined through {name}\'s invite. Welcome to Casama!'**
+  /// **'You joined through {name}\'s invite. Welcome to RoliBot!'**
   String referralRedeemedFrom(String name);
 
   /// No description provided for @referralJoinedThrough.
@@ -16318,7 +16318,7 @@ abstract class AppLocalizations {
   /// No description provided for @referralWelcomeTitle.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Casama'**
+  /// **'Welcome to RoliBot'**
   String get referralWelcomeTitle;
 
   /// No description provided for @referralWelcomeHelp.
@@ -16348,7 +16348,7 @@ abstract class AppLocalizations {
   /// No description provided for @referralInvalidHelp.
   ///
   /// In en, this message translates to:
-  /// **'The code may be mistyped. You can still sign up and use Casama.'**
+  /// **'The code may be mistyped. You can still sign up and use RoliBot.'**
   String get referralInvalidHelp;
 
   /// No description provided for @inviteFriendsHeadlineBoth.
@@ -16384,7 +16384,7 @@ abstract class AppLocalizations {
   /// No description provided for @inviteFriendsShareTextBonus.
   ///
   /// In en, this message translates to:
-  /// **'Join me on Casama, where AI teammates get things done for you. Sign up with my invite code {code} and you get {amount} of free usage: {link}'**
+  /// **'Join me on RoliBot, where AI teammates get things done for you. Sign up with my invite code {code} and you get {amount} of free usage: {link}'**
   String inviteFriendsShareTextBonus(String link, String code, String amount);
 
   /// No description provided for @referralHaveCodeHelp.
@@ -16426,7 +16426,7 @@ abstract class AppLocalizations {
   /// No description provided for @connectManagedHelp.
   ///
   /// In en, this message translates to:
-  /// **'Casama connects {app} through Composio, which handles the sign-in. You can disconnect any time.'**
+  /// **'RoliBot connects {app} through Composio, which handles the sign-in. You can disconnect any time.'**
   String connectManagedHelp(String app);
 
   /// No description provided for @sharing.
@@ -17728,7 +17728,7 @@ abstract class AppLocalizations {
   /// No description provided for @encryptionKeyManaged.
   ///
   /// In en, this message translates to:
-  /// **'Casama creates and keeps this workspace\'s key for you, wrapped with the server\'s own key. There\'s nothing to save or copy.'**
+  /// **'RoliBot creates and keeps this workspace\'s key for you, wrapped with the server\'s own key. There\'s nothing to save or copy.'**
   String get encryptionKeyManaged;
 
   /// No description provided for @encryptionRotateTitle.
@@ -17788,7 +17788,7 @@ abstract class AppLocalizations {
   /// No description provided for @memoryHonchoWorkspaceHelp.
   ///
   /// In en, this message translates to:
-  /// **'Leave empty to use one made for this Casama workspace'**
+  /// **'Leave empty to use one made for this RoliBot workspace'**
   String get memoryHonchoWorkspaceHelp;
 
   /// No description provided for @memoryBaseUrl.
@@ -17854,7 +17854,7 @@ abstract class AppLocalizations {
   /// No description provided for @chromeExtensionSwitch.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Chrome'**
+  /// **'RoliBot for Chrome'**
   String get chromeExtensionSwitch;
 
   /// No description provided for @chromeExtensionSwitchHelp.
@@ -18154,7 +18154,7 @@ abstract class AppLocalizations {
   /// No description provided for @linksInviteHelp.
   ///
   /// In en, this message translates to:
-  /// **'Send it to your contact. They accept it in Casama with one of their bots. It works once, for 7 days.'**
+  /// **'Send it to your contact. They accept it in RoliBot with one of their bots. It works once, for 7 days.'**
   String get linksInviteHelp;
 
   /// No description provided for @linksAccept.
@@ -18244,7 +18244,7 @@ abstract class AppLocalizations {
   /// No description provided for @wakeWordHelp.
   ///
   /// In en, this message translates to:
-  /// **'While Casama is open, this device listens for your phrase and starts a live call with the bot you choose.'**
+  /// **'While RoliBot is open, this device listens for your phrase and starts a live call with the bot you choose.'**
   String get wakeWordHelp;
 
   /// No description provided for @wakeWordListen.
@@ -18322,7 +18322,7 @@ abstract class AppLocalizations {
   /// No description provided for @secretStoreHelp.
   ///
   /// In en, this message translates to:
-  /// **'Keep bots\' named secrets in your own Infisical project. Casama keeps only each secret\'s name and where it may be used.'**
+  /// **'Keep bots\' named secrets in your own Infisical project. RoliBot keeps only each secret\'s name and where it may be used.'**
   String get secretStoreHelp;
 
   /// No description provided for @secretStoreSite.
@@ -18370,19 +18370,19 @@ abstract class AppLocalizations {
   /// No description provided for @localServer.
   ///
   /// In en, this message translates to:
-  /// **'Run Casama on This Computer'**
+  /// **'Run RoliBot on This Computer'**
   String get localServer;
 
   /// No description provided for @setupTitleMac.
   ///
   /// In en, this message translates to:
-  /// **'Set Up Casama on This Mac'**
+  /// **'Set Up RoliBot on This Mac'**
   String get setupTitleMac;
 
   /// No description provided for @setupTitle.
   ///
   /// In en, this message translates to:
-  /// **'Set Up Casama on This Computer'**
+  /// **'Set Up RoliBot on This Computer'**
   String get setupTitle;
 
   /// No description provided for @setupEntryMac.
@@ -18448,13 +18448,13 @@ abstract class AppLocalizations {
   /// No description provided for @setupDockerMissingBodyMac.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s server runs inside Docker Desktop, a free app that keeps it separate from the rest of your Mac.'**
+  /// **'RoliBot\'s server runs inside Docker Desktop, a free app that keeps it separate from the rest of your Mac.'**
   String get setupDockerMissingBodyMac;
 
   /// No description provided for @setupDockerMissingBodyLinux.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s server runs inside Docker, which keeps it separate from the rest of your computer.'**
+  /// **'RoliBot\'s server runs inside Docker, which keeps it separate from the rest of your computer.'**
   String get setupDockerMissingBodyLinux;
 
   /// No description provided for @setupDockerGetMac.
@@ -18616,7 +18616,7 @@ abstract class AppLocalizations {
   /// No description provided for @setupDockerSlowOther.
   ///
   /// In en, this message translates to:
-  /// **'Using OrbStack or Colima instead? Start it. Casama works with any Docker that answers docker info.'**
+  /// **'Using OrbStack or Colima instead? Start it. RoliBot works with any Docker that answers docker info.'**
   String get setupDockerSlowOther;
 
   /// No description provided for @setupDockerSlowTerminal.
@@ -18673,7 +18673,7 @@ abstract class AppLocalizations {
   /// **'Everything it needs is already on this computer, so it starts in a minute or two.'**
   String get setupServerBodyNothing;
 
-  /// Button in desktop setup that starts downloading and running a Casama server on this computer. A verb.
+  /// Button in desktop setup that starts downloading and running a RoliBot server on this computer. A verb.
   ///
   /// In en, this message translates to:
   /// **'Start'**
@@ -18730,7 +18730,7 @@ abstract class AppLocalizations {
   /// No description provided for @setupServerKeepOpen.
   ///
   /// In en, this message translates to:
-  /// **'Keep Casama open until this finishes.'**
+  /// **'Keep RoliBot open until this finishes.'**
   String get setupServerKeepOpen;
 
   /// No description provided for @setupServerFailed.
@@ -18850,7 +18850,7 @@ abstract class AppLocalizations {
   /// No description provided for @setupPhoneBody.
   ///
   /// In en, this message translates to:
-  /// **'Casama Link gives this computer a private address, so your phone reaches it from anywhere. You approve it once with a free Casama Cloud account. Your chats stay on this computer.'**
+  /// **'RoliBot Link gives this computer a private address, so your phone reaches it from anywhere. You approve it once with a free RoliBot Cloud account. Your chats stay on this computer.'**
   String get setupPhoneBody;
 
   /// No description provided for @setupPhoneTurnOn.
@@ -18868,7 +18868,7 @@ abstract class AppLocalizations {
   /// No description provided for @setupPhoneScanBody.
   ///
   /// In en, this message translates to:
-  /// **'It opens Casama on the phone and signs you in. If Casama isn\'t on the phone yet, the page that opens says where to get it.'**
+  /// **'It opens RoliBot on the phone and signs you in. If RoliBot isn\'t on the phone yet, the page that opens says where to get it.'**
   String get setupPhoneScanBody;
 
   /// No description provided for @setupPhoneWaiting.
@@ -19048,7 +19048,7 @@ abstract class AppLocalizations {
   /// No description provided for @deviceBrowserAsksHelp.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Chrome answers these live and nothing is kept. Turn them on or off in the extension\'s settings.'**
+  /// **'RoliBot for Chrome answers these live and nothing is kept. Turn them on or off in the extension\'s settings.'**
   String get deviceBrowserAsksHelp;
 
   /// No description provided for @deviceBrowserAskRevoke.
@@ -19072,7 +19072,7 @@ abstract class AppLocalizations {
   /// No description provided for @deviceConnectionsNone.
   ///
   /// In en, this message translates to:
-  /// **'This device can\'t share data yet. On your phone, open Casama and turn on what you\'d like to share.'**
+  /// **'This device can\'t share data yet. On your phone, open RoliBot and turn on what you\'d like to share.'**
   String get deviceConnectionsNone;
 
   /// No description provided for @deviceKeepFor.
@@ -19126,7 +19126,7 @@ abstract class AppLocalizations {
   /// No description provided for @devicePermissionDenied.
   ///
   /// In en, this message translates to:
-  /// **'Casama doesn\'t have permission. Allow it in the system settings, then try again.'**
+  /// **'RoliBot doesn\'t have permission. Allow it in the system settings, then try again.'**
   String get devicePermissionDenied;
 
   /// No description provided for @deviceOtherDevices.
@@ -19150,7 +19150,7 @@ abstract class AppLocalizations {
   /// No description provided for @deviceBrowsersHelp.
   ///
   /// In en, this message translates to:
-  /// **'Paired in Casama for Chrome. Bots you allowed work there in their own tab group, signed in as you.'**
+  /// **'Paired in RoliBot for Chrome. Bots you allowed work there in their own tab group, signed in as you.'**
   String get deviceBrowsersHelp;
 
   /// No description provided for @deviceBrowserBots.
@@ -19186,13 +19186,13 @@ abstract class AppLocalizations {
   /// No description provided for @deviceChromeNotPaired.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Chrome: not paired'**
+  /// **'RoliBot for Chrome: not paired'**
   String get deviceChromeNotPaired;
 
   /// No description provided for @deviceChromeHowToPair.
   ///
   /// In en, this message translates to:
-  /// **'Install Casama for Chrome, sign in, then open More → “Let bots use this browser”.'**
+  /// **'Install RoliBot for Chrome, sign in, then open More → “Let bots use this browser”.'**
   String get deviceChromeHowToPair;
 
   /// No description provided for @deviceConnectionsRowHelp.
@@ -19228,7 +19228,7 @@ abstract class AppLocalizations {
   /// No description provided for @appleHealthAbout.
   ///
   /// In en, this message translates to:
-  /// **'Reads daily summaries of your sleep, activity, workouts and heart from Apple Health (HealthKit), only when this is on. Casama never writes to Apple Health.'**
+  /// **'Reads daily summaries of your sleep, activity, workouts and heart from Apple Health (HealthKit), only when this is on. RoliBot never writes to Apple Health.'**
   String get appleHealthAbout;
 
   /// No description provided for @healthNotMedical.
@@ -19258,7 +19258,7 @@ abstract class AppLocalizations {
   /// No description provided for @placeNoLocation.
   ///
   /// In en, this message translates to:
-  /// **'Your location isn\'t available. Allow location for Casama, then try again.'**
+  /// **'Your location isn\'t available. Allow location for RoliBot, then try again.'**
   String get placeNoLocation;
 
   /// No description provided for @placesHelp.
@@ -19312,7 +19312,7 @@ abstract class AppLocalizations {
   /// No description provided for @ctxScreenshotFailed.
   ///
   /// In en, this message translates to:
-  /// **'Couldn\'t take a screenshot. Allow screen recording for Casama in your system settings.'**
+  /// **'Couldn\'t take a screenshot. Allow screen recording for RoliBot in your system settings.'**
   String get ctxScreenshotFailed;
 
   /// No description provided for @watchedFolders.
@@ -19498,7 +19498,7 @@ abstract class AppLocalizations {
   /// No description provided for @openLinksInAppHelp.
   ///
   /// In en, this message translates to:
-  /// **'Web links open in a browser inside Casama. Off: they open in your default browser.'**
+  /// **'Web links open in a browser inside RoliBot. Off: they open in your default browser.'**
   String get openLinksInAppHelp;
 
   /// No description provided for @replyUsageTokens.
@@ -19600,7 +19600,7 @@ abstract class AppLocalizations {
   /// Note at the bottom of the sheet that shows what one reply cost. {price} is one US dollar, already formatted for the language. 'Keys and plans' are the person's own AI provider keys and subscriptions.
   ///
   /// In en, this message translates to:
-  /// **'1 credit = {price}. Your own keys and plans are billed by their provider, not by Casama.'**
+  /// **'1 credit = {price}. Your own keys and plans are billed by their provider, not by RoliBot.'**
   String replyUsageCreditsValue(String price);
 
   /// No description provided for @replyUsageOpenRun.
@@ -19972,7 +19972,7 @@ abstract class AppLocalizations {
   /// No description provided for @inviteShareText.
   ///
   /// In en, this message translates to:
-  /// **'Join {workspace} on Casama: {url}'**
+  /// **'Join {workspace} on RoliBot: {url}'**
   String inviteShareText(String workspace, String url);
 
   /// No description provided for @invitedBy.
@@ -20170,7 +20170,7 @@ abstract class AppLocalizations {
   /// No description provided for @billingAdvancedSummary.
   ///
   /// In en, this message translates to:
-  /// **'Charges by server, Casama Link servers and keys'**
+  /// **'Charges by server, RoliBot Link servers and keys'**
   String get billingAdvancedSummary;
 
   /// No description provided for @billingChargesSummary.
@@ -20332,7 +20332,7 @@ abstract class AppLocalizations {
   /// No description provided for @oauthNeedsHttps.
   ///
   /// In en, this message translates to:
-  /// **'{app} only signs in on a secure (https) address, and this Casama server is at {address}. Serve Casama over https to use sign-in.'**
+  /// **'{app} only signs in on a secure (https) address, and this RoliBot server is at {address}. Serve RoliBot over https to use sign-in.'**
   String oauthNeedsHttps(String app, String address);
 
   /// No description provided for @aboutYou.
@@ -20386,7 +20386,7 @@ abstract class AppLocalizations {
   /// No description provided for @photoUnreadable.
   ///
   /// In en, this message translates to:
-  /// **'That file isn\'t a photo Casama can use. Try a JPEG or PNG.'**
+  /// **'That file isn\'t a photo RoliBot can use. Try a JPEG or PNG.'**
   String get photoUnreadable;
 
   /// No description provided for @whatToCallYou.
@@ -20488,7 +20488,7 @@ abstract class AppLocalizations {
   /// No description provided for @adultSitesConfirmBody.
   ///
   /// In en, this message translates to:
-  /// **'You confirm you\'re 18 or older. When you ask, bots may open adult websites for you and list what\'s there as text. It works when you ask from Casama on the web or the desktop app, never in shared chats.'**
+  /// **'You confirm you\'re 18 or older. When you ask, bots may open adult websites for you and list what\'s there as text. It works when you ask from RoliBot on the web or the desktop app, never in shared chats.'**
   String get adultSitesConfirmBody;
 
   /// No description provided for @adultSitesConfirm.
@@ -20974,7 +20974,7 @@ abstract class AppLocalizations {
   /// No description provided for @galleryContribute.
   ///
   /// In en, this message translates to:
-  /// **'Made a look you like? Share it, and everyone on Casama can find it here.'**
+  /// **'Made a look you like? Share it, and everyone on RoliBot can find it here.'**
   String get galleryContribute;
 
   /// Kind label on a gallery item or one of the person's own items: a theme, meaning the app's colors, fonts and wallpaper together. A noun.
@@ -21436,7 +21436,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiConsentBody.
   ///
   /// In en, this message translates to:
-  /// **'To answer you and run tasks, Casama sends the data below to third-party AI providers. Nothing is sent until you tap Allow and Continue.'**
+  /// **'To answer you and run tasks, RoliBot sends the data below to third-party AI providers. Nothing is sent until you tap Allow and Continue.'**
   String get aiConsentBody;
 
   /// No description provided for @aiConsentUpdatedNotice.
@@ -21466,7 +21466,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiConsentWho.
   ///
   /// In en, this message translates to:
-  /// **'On Casama Cloud: OpenRouter routes requests to DeepSeek (chat and summaries), Google (images, read-aloud, and video), OpenAI (dictation, voice messages, and memory search), and TypeSafe, Perplexity, and OpenAI (safety and action checks). Live voice calls go directly to Google Gemini Live. Web search queries go to Parallel, Serper, or DeepSeek. If you add your own API key, data goes directly to that provider.'**
+  /// **'On RoliBot Cloud: OpenRouter routes requests to DeepSeek (chat and summaries), Google (images, read-aloud, and video), OpenAI (dictation, voice messages, and memory search), and TypeSafe, Perplexity, and OpenAI (safety and action checks). Live voice calls go directly to Google Gemini Live. Web search queries go to Parallel, Serper, or DeepSeek. If you add your own API key, data goes directly to that provider.'**
   String get aiConsentWho;
 
   /// No description provided for @aiConsentWhyTitle.
@@ -21502,7 +21502,7 @@ abstract class AppLocalizations {
   /// No description provided for @dictationConsentBody.
   ///
   /// In en, this message translates to:
-  /// **'To transcribe speech accurately, Casama sends your voice recording to OpenAI (through OpenRouter) solely to turn it into text—never for AI training, under the same data protection described in our Privacy Policy. Nothing is sent until you agree. You can withdraw this any time in Settings › Privacy.'**
+  /// **'To transcribe speech accurately, RoliBot sends your voice recording to OpenAI (through OpenRouter) solely to turn it into text—never for AI training, under the same data protection described in our Privacy Policy. Nothing is sent until you agree. You can withdraw this any time in Settings › Privacy.'**
   String get dictationConsentBody;
 
   /// No description provided for @dictationConsentAgree.
@@ -21526,7 +21526,7 @@ abstract class AppLocalizations {
   /// No description provided for @deviceAiConsentBody.
   ///
   /// In en, this message translates to:
-  /// **'When you allow a bot to read {kind} ({summary}), that data may be sent to Casama Cloud\'s third-party AI providers—OpenRouter and DeepSeek (plus TypeSafe, Perplexity, and OpenAI for safety checks)—solely to answer your request, never for AI training or ads, under equal data protection. You can limit this to Private models only or turn it off any time.'**
+  /// **'When you allow a bot to read {kind} ({summary}), that data may be sent to RoliBot Cloud\'s third-party AI providers—OpenRouter and DeepSeek (plus TypeSafe, Perplexity, and OpenAI for safety checks)—solely to answer your request, never for AI training or ads, under equal data protection. You can limit this to Private models only or turn it off any time.'**
   String deviceAiConsentBody(String kind, String summary);
 
   /// No description provided for @deviceAiConsentAgree.
@@ -21556,7 +21556,7 @@ abstract class AppLocalizations {
   /// No description provided for @deviceSummaryHealth.
   ///
   /// In en, this message translates to:
-  /// **'daily summaries of sleep, activity, workouts, and heart from Apple Health—raw samples stay on-device and Casama never writes to Apple Health'**
+  /// **'daily summaries of sleep, activity, workouts, and heart from Apple Health—raw samples stay on-device and RoliBot never writes to Apple Health'**
   String get deviceSummaryHealth;
 
   /// No description provided for @deviceSummaryPlaces.
@@ -21592,7 +21592,7 @@ abstract class AppLocalizations {
   /// No description provided for @watchAiConsentBody.
   ///
   /// In en, this message translates to:
-  /// **'To reply, Casama sends your voice and messages to OpenRouter (OpenAI for voice-to-text, DeepSeek for replies, and TypeSafe, Perplexity, and OpenAI for safety checks) under equal data protection, never for AI training. Manage in Settings on iPhone.'**
+  /// **'To reply, RoliBot sends your voice and messages to OpenRouter (OpenAI for voice-to-text, DeepSeek for replies, and TypeSafe, Perplexity, and OpenAI for safety checks) under equal data protection, never for AI training. Manage in Settings on iPhone.'**
   String get watchAiConsentBody;
 
   /// No description provided for @watchAiConsentAgree.
@@ -21628,7 +21628,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiConsentWithdrawBody.
   ///
   /// In en, this message translates to:
-  /// **'Bots can\'t reply without them. Casama asks again before anything else is sent.'**
+  /// **'Bots can\'t reply without them. RoliBot asks again before anything else is sent.'**
   String get aiConsentWithdrawBody;
 
   /// No description provided for @aiConsentWithdraw.
@@ -21985,7 +21985,7 @@ abstract class AppLocalizations {
   /// **'Removed'**
   String get resetRemoved;
 
-  /// Item in the 'Kept' list on the computer reset sheet: the person's files in the computer's folder named 'workspace' (a folder name, not a Casama workspace).
+  /// Item in the 'Kept' list on the computer reset sheet: the person's files in the computer's folder named 'workspace' (a folder name, not a RoliBot workspace).
   ///
   /// In en, this message translates to:
   /// **'Your files in workspace'**
@@ -22534,25 +22534,25 @@ abstract class AppLocalizations {
   /// No description provided for @remoteUpdateTitle.
   ///
   /// In en, this message translates to:
-  /// **'Time to update Casama'**
+  /// **'Time to update RoliBot'**
   String get remoteUpdateTitle;
 
   /// No description provided for @remoteUpdateBody.
   ///
   /// In en, this message translates to:
-  /// **'This version of Casama is no longer supported. Update it to keep going.'**
+  /// **'This version of RoliBot is no longer supported. Update it to keep going.'**
   String get remoteUpdateBody;
 
   /// No description provided for @remoteUpdateNoLink.
   ///
   /// In en, this message translates to:
-  /// **'This version of Casama is no longer supported. Update it from where you installed it.'**
+  /// **'This version of RoliBot is no longer supported. Update it from where you installed it.'**
   String get remoteUpdateNoLink;
 
   /// No description provided for @remoteMaintenanceTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama is down for maintenance'**
+  /// **'RoliBot is down for maintenance'**
   String get remoteMaintenanceTitle;
 
   /// No description provided for @openLink.
@@ -22582,7 +22582,7 @@ abstract class AppLocalizations {
   /// No description provided for @pluginDirectoryHelp.
   ///
   /// In en, this message translates to:
-  /// **'Checked by Casama and pinned to the version that was checked.'**
+  /// **'Checked by RoliBot and pinned to the version that was checked.'**
   String get pluginDirectoryHelp;
 
   /// No description provided for @pluginOrPaste.
@@ -22624,7 +22624,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminEmailCopyHelp.
   ///
   /// In en, this message translates to:
-  /// **'The welcome emails and the monthly gallery picks, in your words. Leave a field out to use Casama\'s.'**
+  /// **'The welcome emails and the monthly gallery picks, in your words. Leave a field out to use RoliBot\'s.'**
   String get adminEmailCopyHelp;
 
   /// No description provided for @adminModelCatalog.
@@ -22660,7 +22660,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminGuardSitesHelp.
   ///
   /// In en, this message translates to:
-  /// **'Sites Casama for Chrome and bots\' browsers keep out, on top of the built-in list. You can only add to it.'**
+  /// **'Sites RoliBot for Chrome and bots\' browsers keep out, on top of the built-in list. You can only add to it.'**
   String get adminGuardSitesHelp;
 
   /// No description provided for @adminBuiltInValues.
@@ -22930,7 +22930,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminCreditGateHelp.
   ///
   /// In en, this message translates to:
-  /// **'Runs on Casama\'s keys stop when the workspace\'s credits run out.'**
+  /// **'Runs on RoliBot\'s keys stop when the workspace\'s credits run out.'**
   String get adminCreditGateHelp;
 
   /// No description provided for @adminPaywallDefault.
@@ -23134,13 +23134,13 @@ abstract class AppLocalizations {
   /// No description provided for @adminMarkupHelp.
   ///
   /// In en, this message translates to:
-  /// **'1.3 = charge 30% over what Casama pays'**
+  /// **'1.3 = charge 30% over what RoliBot pays'**
   String get adminMarkupHelp;
 
   /// No description provided for @adminMarkupTooLow.
   ///
   /// In en, this message translates to:
-  /// **'Use 1 or more. 1 charges exactly what Casama pays.'**
+  /// **'Use 1 or more. 1 charges exactly what RoliBot pays.'**
   String get adminMarkupTooLow;
 
   /// No description provided for @adminNumberInvalid.
@@ -23368,7 +23368,7 @@ abstract class AppLocalizations {
   /// No description provided for @casamaLink.
   ///
   /// In en, this message translates to:
-  /// **'Casama Link'**
+  /// **'RoliBot Link'**
   String get casamaLink;
 
   /// No description provided for @linkRow.
@@ -23386,7 +23386,7 @@ abstract class AppLocalizations {
   /// No description provided for @linkIntroDetails.
   ///
   /// In en, this message translates to:
-  /// **'It links this server to a free Casama Cloud account. Your phone\'s traffic goes through Cloudflare straight to this computer, never through Casama\'s servers.'**
+  /// **'It links this server to a free RoliBot Cloud account. Your phone\'s traffic goes through Cloudflare straight to this computer, never through RoliBot\'s servers.'**
   String get linkIntroDetails;
 
   /// No description provided for @linkTurnOn.
@@ -23524,43 +23524,43 @@ abstract class AppLocalizations {
   /// No description provided for @linkProblemNotLinked.
   ///
   /// In en, this message translates to:
-  /// **'This server isn\'t linked to Casama Cloud. Turn it on again to link it.'**
+  /// **'This server isn\'t linked to RoliBot Cloud. Turn it on again to link it.'**
   String get linkProblemNotLinked;
 
   /// No description provided for @linkProblemCloudUnreachable.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud can\'t be reached right now. If the address was working, it still is.'**
+  /// **'RoliBot Cloud can\'t be reached right now. If the address was working, it still is.'**
   String get linkProblemCloudUnreachable;
 
   /// No description provided for @linkProblemKeyRejected.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud no longer accepts this server\'s key. Turn it on again to link it.'**
+  /// **'RoliBot Cloud no longer accepts this server\'s key. Turn it on again to link it.'**
   String get linkProblemKeyRejected;
 
   /// No description provided for @linkProblemSuspended.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud turned remote access off for this server.'**
+  /// **'RoliBot Cloud turned remote access off for this server.'**
   String get linkProblemSuspended;
 
   /// No description provided for @linkProblemRemoved.
   ///
   /// In en, this message translates to:
-  /// **'This server was removed from its workspace in Casama Cloud. Turn it on again to link it.'**
+  /// **'This server was removed from its workspace in RoliBot Cloud. Turn it on again to link it.'**
   String get linkProblemRemoved;
 
   /// No description provided for @linkProblemPlanLimit.
   ///
   /// In en, this message translates to:
-  /// **'Your Casama Cloud plan connects fewer servers. Remove one there, or upgrade.'**
+  /// **'Your RoliBot Cloud plan connects fewer servers. Remove one there, or upgrade.'**
   String get linkProblemPlanLimit;
 
   /// No description provided for @linkProblemUnknownServer.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud has no address for this server any more. Turn it on again.'**
+  /// **'RoliBot Cloud has no address for this server any more. Turn it on again.'**
   String get linkProblemUnknownServer;
 
   /// No description provided for @linkProblemAddressChanged.
@@ -23602,7 +23602,7 @@ abstract class AppLocalizations {
   /// No description provided for @linkServersNone.
   ///
   /// In en, this message translates to:
-  /// **'No servers linked yet. On your own server, open Settings, then Casama Link.'**
+  /// **'No servers linked yet. On your own server, open Settings, then RoliBot Link.'**
   String get linkServersNone;
 
   /// No description provided for @linkServerRemoveConfirm.
@@ -23644,7 +23644,7 @@ abstract class AppLocalizations {
   /// No description provided for @otherDevicesTitle.
   ///
   /// In en, this message translates to:
-  /// **'Get Casama on other devices'**
+  /// **'Get RoliBot on other devices'**
   String get otherDevicesTitle;
 
   /// No description provided for @otherDevicesRowApple.
@@ -23800,7 +23800,7 @@ abstract class AppLocalizations {
   /// No description provided for @otherDevicesItemWindowsSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Get Casama from the Microsoft Store'**
+  /// **'Get RoliBot from the Microsoft Store'**
   String get otherDevicesItemWindowsSubtitle;
 
   /// No description provided for @otherDevicesItemLinuxTitle.
@@ -23890,7 +23890,7 @@ abstract class AppLocalizations {
   /// No description provided for @webGetAppSheetTitle.
   ///
   /// In en, this message translates to:
-  /// **'Get Casama for {os}'**
+  /// **'Get RoliBot for {os}'**
   String webGetAppSheetTitle(String os);
 
   /// No description provided for @webGetAppSheetSubtitle.
@@ -23998,7 +23998,7 @@ abstract class AppLocalizations {
   /// No description provided for @webNativeCardTitle.
   ///
   /// In en, this message translates to:
-  /// **'Get Casama for {os}'**
+  /// **'Get RoliBot for {os}'**
   String webNativeCardTitle(String os);
 
   /// No description provided for @webNativeCardDesktopBody.
@@ -24028,19 +24028,19 @@ abstract class AppLocalizations {
   /// No description provided for @webOpenInAppLabel.
   ///
   /// In en, this message translates to:
-  /// **'Open in the Casama app'**
+  /// **'Open in the RoliBot app'**
   String get webOpenInAppLabel;
 
   /// No description provided for @webNotificationsNativeFallback.
   ///
   /// In en, this message translates to:
-  /// **'Or get Casama for {os} for reliable alerts'**
+  /// **'Or get RoliBot for {os} for reliable alerts'**
   String webNotificationsNativeFallback(String os);
 
   /// No description provided for @pairDeviceHelp.
   ///
   /// In en, this message translates to:
-  /// **'Scan this with your phone\'s camera. Or in Casama on the phone: Sign in, then Scan a code.'**
+  /// **'Scan this with your phone\'s camera. Or in RoliBot on the phone: Sign in, then Scan a code.'**
   String get pairDeviceHelp;
 
   /// No description provided for @pairDeviceWarning.
@@ -24088,7 +24088,7 @@ abstract class AppLocalizations {
   /// No description provided for @pairDeviceLinkCopied.
   ///
   /// In en, this message translates to:
-  /// **'Link copied. Paste it into Casama for Chrome or on another device.'**
+  /// **'Link copied. Paste it into RoliBot for Chrome or on another device.'**
   String get pairDeviceLinkCopied;
 
   /// No description provided for @pairDeviceConnectChrome.
@@ -24100,25 +24100,25 @@ abstract class AppLocalizations {
   /// No description provided for @pairDeviceChromeDone.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Chrome is signed in.'**
+  /// **'RoliBot for Chrome is signed in.'**
   String get pairDeviceChromeDone;
 
   /// No description provided for @pairDeviceChromeFinish.
   ///
   /// In en, this message translates to:
-  /// **'Finish in the Casama for Chrome tab that opened.'**
+  /// **'Finish in the RoliBot for Chrome tab that opened.'**
   String get pairDeviceChromeFinish;
 
   /// No description provided for @pairDeviceChromeMissing.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Chrome isn\'t installed in this browser.'**
+  /// **'RoliBot for Chrome isn\'t installed in this browser.'**
   String get pairDeviceChromeMissing;
 
   /// No description provided for @pairDeviceChromeFailed.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Chrome couldn\'t sign in. {error}'**
+  /// **'RoliBot for Chrome couldn\'t sign in. {error}'**
   String pairDeviceChromeFailed(String error);
 
   /// No description provided for @scanToSignIn.
@@ -24172,7 +24172,7 @@ abstract class AppLocalizations {
   /// No description provided for @pairLinkInvalid.
   ///
   /// In en, this message translates to:
-  /// **'This isn\'t a Casama sign-in code.'**
+  /// **'This isn\'t a RoliBot sign-in code.'**
   String get pairLinkInvalid;
 
   /// No description provided for @linkServerTitle.
@@ -24184,7 +24184,7 @@ abstract class AppLocalizations {
   /// No description provided for @linkServerBody.
   ///
   /// In en, this message translates to:
-  /// **'{name} wants to connect to your Casama Cloud account.'**
+  /// **'{name} wants to connect to your RoliBot Cloud account.'**
   String linkServerBody(String name);
 
   /// No description provided for @linkServerCode.
@@ -24256,7 +24256,7 @@ abstract class AppLocalizations {
   /// No description provided for @localDockerStoppedBody.
   ///
   /// In en, this message translates to:
-  /// **'Your Casama server runs in Docker on this computer. Open Docker and Casama reconnects by itself once the server is back, which can take a minute.'**
+  /// **'Your RoliBot server runs in Docker on this computer. Open Docker and RoliBot reconnects by itself once the server is back, which can take a minute.'**
   String get localDockerStoppedBody;
 
   /// No description provided for @serverOfflineTitle.
@@ -24292,7 +24292,7 @@ abstract class AppLocalizations {
   /// No description provided for @linkPrivateNotificationsHelp.
   ///
   /// In en, this message translates to:
-  /// **'Notifications reach your phone through Casama Cloud. With this on they carry no text and say only \"New activity\"; the app loads the rest from this server.'**
+  /// **'Notifications reach your phone through RoliBot Cloud. With this on they carry no text and say only \"New activity\"; the app loads the rest from this server.'**
   String get linkPrivateNotificationsHelp;
 
   /// No description provided for @linkInvites.
@@ -24340,7 +24340,7 @@ abstract class AppLocalizations {
   /// No description provided for @stayAwakeNotNeeded.
   ///
   /// In en, this message translates to:
-  /// **'Starts when Use this computer for bots or your Casama server is on.'**
+  /// **'Starts when Use this computer for bots or your RoliBot server is on.'**
   String get stayAwakeNotNeeded;
 
   /// No description provided for @stayAwakeHoldingPlugged.
@@ -24364,7 +24364,7 @@ abstract class AppLocalizations {
   /// No description provided for @stayAwakeNeedsApproval.
   ///
   /// In en, this message translates to:
-  /// **'To keep working with the lid closed, allow Casama in System Settings → General → Login Items. Until then it stays awake only with the lid open.'**
+  /// **'To keep working with the lid closed, allow RoliBot in System Settings → General → Login Items. Until then it stays awake only with the lid open.'**
   String get stayAwakeNeedsApproval;
 
   /// No description provided for @stayAwakeOpenLoginItems.
@@ -24376,7 +24376,7 @@ abstract class AppLocalizations {
   /// No description provided for @stayAwakeHelperMissing.
   ///
   /// In en, this message translates to:
-  /// **'This copy of Casama can\'t keep working with the lid closed. Use the download from casama.ai for that. It stays awake with the lid open.'**
+  /// **'This copy of RoliBot can\'t keep working with the lid closed. Use the download from casama.ai for that. It stays awake with the lid open.'**
   String get stayAwakeHelperMissing;
 
   /// No description provided for @stayAwakeFailed.
@@ -24394,19 +24394,19 @@ abstract class AppLocalizations {
   /// No description provided for @linkLiveViewIncluded.
   ///
   /// In en, this message translates to:
-  /// **'Included in your plan. Away from this computer, a bot\'s screen plays live through Casama Cloud\'s relay.'**
+  /// **'Included in your plan. Away from this computer, a bot\'s screen plays live through RoliBot Cloud\'s relay.'**
   String get linkLiveViewIncluded;
 
   /// No description provided for @linkLiveViewPlan.
   ///
   /// In en, this message translates to:
-  /// **'Comes with Plus and up on Casama Cloud. Away from this computer you see a bot\'s screen about once a second. On this computer it is always live.'**
+  /// **'Comes with Plus and up on RoliBot Cloud. Away from this computer you see a bot\'s screen about once a second. On this computer it is always live.'**
   String get linkLiveViewPlan;
 
   /// No description provided for @liveAwayNeedsPlan.
   ///
   /// In en, this message translates to:
-  /// **'Away from the server\'s computer, live video comes with Plus and up on Casama Cloud. Until then the screen updates about once a second.'**
+  /// **'Away from the server\'s computer, live video comes with Plus and up on RoliBot Cloud. Until then the screen updates about once a second.'**
   String get liveAwayNeedsPlan;
 
   /// No description provided for @chatShareExport.
@@ -24544,13 +24544,13 @@ abstract class AppLocalizations {
   /// No description provided for @helpAndSupportRow.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama Help, contact us, guides'**
+  /// **'Ask RoliBot Help, contact us, guides'**
   String get helpAndSupportRow;
 
-  /// The name of Casama's AI support assistant, shown as the title of its chat. Not the Mac menu item (macMenuCasamaHelp).
+  /// The name of RoliBot's AI support assistant, shown as the title of its chat. Not the Mac menu item (macMenuCasamaHelp).
   ///
   /// In en, this message translates to:
-  /// **'Casama Help'**
+  /// **'RoliBot Help'**
   String get casamaHelp;
 
   /// No description provided for @casamaHelpPitch.
@@ -24604,7 +24604,7 @@ abstract class AppLocalizations {
   /// No description provided for @feedbackHelp.
   ///
   /// In en, this message translates to:
-  /// **'Tell us what you\'d like Casama to do, what you love, or what got in your way.'**
+  /// **'Tell us what you\'d like RoliBot to do, what you love, or what got in your way.'**
   String get feedbackHelp;
 
   /// No description provided for @feedbackKindPrompt.
@@ -24910,7 +24910,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportIncludeChat.
   ///
   /// In en, this message translates to:
-  /// **'Include my conversation with Casama Help'**
+  /// **'Include my conversation with RoliBot Help'**
   String get supportIncludeChat;
 
   /// No description provided for @supportIncludeChatHelp.
@@ -24952,13 +24952,13 @@ abstract class AppLocalizations {
   /// No description provided for @supportGuidesHelp.
   ///
   /// In en, this message translates to:
-  /// **'Step-by-step help for everything in Casama'**
+  /// **'Step-by-step help for everything in RoliBot'**
   String get supportGuidesHelp;
 
   /// No description provided for @introVideoTitle.
   ///
   /// In en, this message translates to:
-  /// **'See how Casama works'**
+  /// **'See how RoliBot works'**
   String get introVideoTitle;
 
   /// No description provided for @introVideoSubtitle.
@@ -24994,13 +24994,13 @@ abstract class AppLocalizations {
   /// No description provided for @supportIntroVideoHelp.
   ///
   /// In en, this message translates to:
-  /// **'See what Casama can do in 1½ minutes'**
+  /// **'See what RoliBot can do in 1½ minutes'**
   String get supportIntroVideoHelp;
 
   /// No description provided for @supportRate.
   ///
   /// In en, this message translates to:
-  /// **'Rate Casama'**
+  /// **'Rate RoliBot'**
   String get supportRate;
 
   /// No description provided for @supportRateHelp.
@@ -25060,19 +25060,19 @@ abstract class AppLocalizations {
   /// No description provided for @supportAskHint.
   ///
   /// In en, this message translates to:
-  /// **'Ask anything about Casama'**
+  /// **'Ask anything about RoliBot'**
   String get supportAskHint;
 
   /// No description provided for @supportAiNote.
   ///
   /// In en, this message translates to:
-  /// **'Casama Help is AI and can make mistakes. It sees your plan and bot errors, not your chats.'**
+  /// **'RoliBot Help is AI and can make mistakes. It sees your plan and bot errors, not your chats.'**
   String get supportAiNote;
 
   /// No description provided for @supportGreeting.
   ///
   /// In en, this message translates to:
-  /// **'Hi! I\'m Casama Help. Ask me about Casama, your plan, or a problem you\'re having. If I can\'t fix it, I\'ll pass it to our support team.'**
+  /// **'Hi! I\'m RoliBot Help. Ask me about RoliBot, your plan, or a problem you\'re having. If I can\'t fix it, I\'ll pass it to our support team.'**
   String get supportGreeting;
 
   /// No description provided for @supportStarterPurchase.
@@ -25126,13 +25126,13 @@ abstract class AppLocalizations {
   /// No description provided for @supportAssistantError.
   ///
   /// In en, this message translates to:
-  /// **'Casama Help couldn\'t answer. Try again, or ask a person.'**
+  /// **'RoliBot Help couldn\'t answer. Try again, or ask a person.'**
   String get supportAssistantError;
 
   /// No description provided for @supportAssistantLimit.
   ///
   /// In en, this message translates to:
-  /// **'Casama Help can\'t answer more right now. A person can help.'**
+  /// **'RoliBot Help can\'t answer more right now. A person can help.'**
   String get supportAssistantLimit;
 
   /// No description provided for @purchaseHelp.
@@ -25432,7 +25432,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportWebTitle.
   ///
   /// In en, this message translates to:
-  /// **'Website Casama Help'**
+  /// **'Website RoliBot Help'**
   String get supportWebTitle;
 
   /// No description provided for @supportWebOn.
@@ -25504,7 +25504,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportStatus.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud status'**
+  /// **'RoliBot Cloud status'**
   String get supportStatus;
 
   /// No description provided for @supportStatusHelp.
@@ -25924,7 +25924,7 @@ abstract class AppLocalizations {
   /// No description provided for @newsletterTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s monthly email'**
+  /// **'RoliBot\'s monthly email'**
   String get newsletterTitle;
 
   /// No description provided for @newsletterHelp.
@@ -25936,13 +25936,13 @@ abstract class AppLocalizations {
   /// No description provided for @newsletterSignUp.
   ///
   /// In en, this message translates to:
-  /// **'Send me Casama\'s monthly email: what\'s new and what\'s next, once a month at most.'**
+  /// **'Send me RoliBot\'s monthly email: what\'s new and what\'s next, once a month at most.'**
   String get newsletterSignUp;
 
   /// No description provided for @newsletterCardTitle.
   ///
   /// In en, this message translates to:
-  /// **'Get Casama\'s monthly email?'**
+  /// **'Get RoliBot\'s monthly email?'**
   String get newsletterCardTitle;
 
   /// No description provided for @newsletterCardBody.
@@ -26140,7 +26140,7 @@ abstract class AppLocalizations {
   /// No description provided for @galleryAskCasama.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama to make it'**
+  /// **'Ask RoliBot to make it'**
   String get galleryAskCasama;
 
   /// No description provided for @galleryAskPrompt.
@@ -26230,7 +26230,7 @@ abstract class AppLocalizations {
   /// No description provided for @galleryMadeByCasama.
   ///
   /// In en, this message translates to:
-  /// **'Made by Casama'**
+  /// **'Made by RoliBot'**
   String get galleryMadeByCasama;
 
   /// No description provided for @galleryMadeByCommunity.
@@ -26950,7 +26950,7 @@ abstract class AppLocalizations {
   /// No description provided for @islandStale.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama for the latest'**
+  /// **'Open RoliBot for the latest'**
   String get islandStale;
 
   /// No description provided for @islandOpen.
@@ -26998,7 +26998,7 @@ abstract class AppLocalizations {
   /// No description provided for @islandOpenCasama.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama'**
+  /// **'Open RoliBot'**
   String get islandOpenCasama;
 
   /// No description provided for @islandSettings.
@@ -27010,7 +27010,7 @@ abstract class AppLocalizations {
   /// No description provided for @islandQuit.
   ///
   /// In en, this message translates to:
-  /// **'Quit Casama'**
+  /// **'Quit RoliBot'**
   String get islandQuit;
 
   /// No description provided for @islandAskHint.
@@ -27031,52 +27031,52 @@ abstract class AppLocalizations {
   /// **'Drop to ask a bot'**
   String get islandDropHere;
 
-  /// Android: what Gemini says or shows about Casama (App Functions). Signed out.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). Signed out.
   ///
   /// In en, this message translates to:
-  /// **'Sign in to Casama first.'**
+  /// **'Sign in to RoliBot first.'**
   String get siriSignedOut;
 
-  /// Android: what Gemini says or shows about Casama (App Functions). The app must come forward to finish.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). The app must come forward to finish.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to finish.'**
+  /// **'Open RoliBot to finish.'**
   String get siriOpenToFinish;
 
   /// No description provided for @siriTooMany.
   ///
   /// In en, this message translates to:
-  /// **'That\'s a lot of asks in a minute. Open Casama to keep going.'**
+  /// **'That\'s a lot of asks in a minute. Open RoliBot to keep going.'**
   String get siriTooMany;
 
   /// No description provided for @siriNoCredits.
   ///
   /// In en, this message translates to:
-  /// **'You\'re out of credits. Open Casama to add more.'**
+  /// **'You\'re out of credits. Open RoliBot to add more.'**
   String get siriNoCredits;
 
   /// No description provided for @siriOffline.
   ///
   /// In en, this message translates to:
-  /// **'Casama can\'t reach the internet right now.'**
+  /// **'RoliBot can\'t reach the internet right now.'**
   String get siriOffline;
 
   /// No description provided for @siriNeedsYou.
   ///
   /// In en, this message translates to:
-  /// **'{bot} needs your OK first. Open Casama to review it.'**
+  /// **'{bot} needs your OK first. Open RoliBot to review it.'**
   String siriNeedsYou(String bot);
 
   /// No description provided for @siriBotFailed.
   ///
   /// In en, this message translates to:
-  /// **'{bot} ran into a problem. Open Casama to see what happened.'**
+  /// **'{bot} ran into a problem. Open RoliBot to see what happened.'**
   String siriBotFailed(String bot);
 
   /// No description provided for @siriRepliedHidden.
   ///
   /// In en, this message translates to:
-  /// **'{bot} replied. Open Casama to read it.'**
+  /// **'{bot} replied. Open RoliBot to read it.'**
   String siriRepliedHidden(String bot);
 
   /// No description provided for @siriStillWorking.
@@ -27097,7 +27097,7 @@ abstract class AppLocalizations {
   /// **'Started {routine}.'**
   String siriRoutineStarted(String routine);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). No request waits.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). No request waits.
   ///
   /// In en, this message translates to:
   /// **'Nothing needs you right now.'**
@@ -27109,7 +27109,7 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{One thing needs you.} other{{count} things need you.}}'**
   String siriThingsNeedYou(int count);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). Which bots wait; {bots} is a list of names.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). Which bots wait; {bots} is a list of names.
   ///
   /// In en, this message translates to:
   /// **'Waiting on you: {bots}.'**
@@ -27178,13 +27178,13 @@ abstract class AppLocalizations {
   /// No description provided for @under13Title.
   ///
   /// In en, this message translates to:
-  /// **'Casama is for people 13 and older'**
+  /// **'RoliBot is for people 13 and older'**
   String get under13Title;
 
   /// Covers the app when Apple's Declared Age Range says the account holder is under 13.
   ///
   /// In en, this message translates to:
-  /// **'This account can\'t use Casama based on its declared age range. You can sign out, or export your data from another account.'**
+  /// **'This account can\'t use RoliBot based on its declared age range. You can sign out, or export your data from another account.'**
   String get under13Body;
 
   /// No description provided for @siriSpotlightSetting.
@@ -27202,19 +27202,19 @@ abstract class AppLocalizations {
   /// No description provided for @geminiSetting.
   ///
   /// In en, this message translates to:
-  /// **'Let Gemini use Casama'**
+  /// **'Let Gemini use RoliBot'**
   String get geminiSetting;
 
   /// No description provided for @geminiSettingHelp.
   ///
   /// In en, this message translates to:
-  /// **'When you ask Gemini to use Casama, it can ask your bots, see what needs you and run your routines on this phone. It never approves anything: requests open here. Replies stay hidden in a private workspace, with Hide reply text or with the app lock on.'**
+  /// **'When you ask Gemini to use RoliBot, it can ask your bots, see what needs you and run your routines on this phone. It never approves anything: requests open here. Replies stay hidden in a private workspace, with Hide reply text or with the app lock on.'**
   String get geminiSettingHelp;
 
   /// No description provided for @geminiOff.
   ///
   /// In en, this message translates to:
-  /// **'Gemini is turned off for Casama on this phone. Turn it on in Casama: Settings, Privacy.'**
+  /// **'Gemini is turned off for RoliBot on this phone. Turn it on in RoliBot: Settings, Privacy.'**
   String get geminiOff;
 
   /// No description provided for @islandBotWorking.
@@ -28330,7 +28330,7 @@ abstract class AppLocalizations {
   /// No description provided for @dnsRecordManaged.
   ///
   /// In en, this message translates to:
-  /// **'Used by your Casama site'**
+  /// **'Used by your RoliBot site'**
   String get dnsRecordManaged;
 
   /// No description provided for @dnsRecordType.
@@ -28870,7 +28870,7 @@ abstract class AppLocalizations {
   /// No description provided for @packNotReviewed.
   ///
   /// In en, this message translates to:
-  /// **'Not reviewed by Casama'**
+  /// **'Not reviewed by RoliBot'**
   String get packNotReviewed;
 
   /// No description provided for @packCountBots.
@@ -29140,7 +29140,7 @@ abstract class AppLocalizations {
   /// No description provided for @packReachHelp.
   ///
   /// In en, this message translates to:
-  /// **'Worked out by Casama from the pack\'s files.'**
+  /// **'Worked out by RoliBot from the pack\'s files.'**
   String get packReachHelp;
 
   /// No description provided for @packReachRunsCode.
@@ -29182,7 +29182,7 @@ abstract class AppLocalizations {
   /// No description provided for @packUnreviewedWarning.
   ///
   /// In en, this message translates to:
-  /// **'Casama hasn\'t reviewed this pack. Add it only if you trust where it comes from. Its routines start switched off.'**
+  /// **'RoliBot hasn\'t reviewed this pack. Add it only if you trust where it comes from. Its routines start switched off.'**
   String get packUnreviewedWarning;
 
   /// No description provided for @packPickBotTitle.
@@ -29542,7 +29542,7 @@ abstract class AppLocalizations {
   /// No description provided for @sharePackLinkHelp.
   ///
   /// In en, this message translates to:
-  /// **'Anyone signed in to Casama can open it until {date}.'**
+  /// **'Anyone signed in to RoliBot can open it until {date}.'**
   String sharePackLinkHelp(String date);
 
   /// No description provided for @sharePackShare.
@@ -29638,25 +29638,25 @@ abstract class AppLocalizations {
   /// No description provided for @appLockRow.
   ///
   /// In en, this message translates to:
-  /// **'Ask to unlock Casama when it opens'**
+  /// **'Ask to unlock RoliBot when it opens'**
   String get appLockRow;
 
   /// No description provided for @appLockHelp.
   ///
   /// In en, this message translates to:
-  /// **'Casama asks you to unlock it when it opens and after time away. While it\'s on, your sign-in is kept in this device\'s keychain.'**
+  /// **'RoliBot asks you to unlock it when it opens and after time away. While it\'s on, your sign-in is kept in this device\'s keychain.'**
   String get appLockHelp;
 
   /// No description provided for @appLockSwitch.
   ///
   /// In en, this message translates to:
-  /// **'Lock Casama'**
+  /// **'Lock RoliBot'**
   String get appLockSwitch;
 
   /// No description provided for @appLockLocked.
   ///
   /// In en, this message translates to:
-  /// **'Casama Is Locked'**
+  /// **'RoliBot Is Locked'**
   String get appLockLocked;
 
   /// No description provided for @appLockUnlock.
@@ -29674,7 +29674,7 @@ abstract class AppLocalizations {
   /// No description provided for @appLockUnlockReason.
   ///
   /// In en, this message translates to:
-  /// **'Unlock Casama'**
+  /// **'Unlock RoliBot'**
   String get appLockUnlockReason;
 
   /// No description provided for @appLockTurnOnReason.
@@ -29782,7 +29782,7 @@ abstract class AppLocalizations {
   /// No description provided for @appLockPinStopped.
   ///
   /// In en, this message translates to:
-  /// **'Too many wrong PINs. Sign out, then sign in again to open Casama.'**
+  /// **'Too many wrong PINs. Sign out, then sign in again to open RoliBot.'**
   String get appLockPinStopped;
 
   /// No description provided for @appLockFailed.
@@ -29794,13 +29794,13 @@ abstract class AppLocalizations {
   /// No description provided for @appLockUnavailable.
   ///
   /// In en, this message translates to:
-  /// **'This device can\'t unlock Casama right now. Sign out, then sign in again to get back in.'**
+  /// **'This device can\'t unlock RoliBot right now. Sign out, then sign in again to get back in.'**
   String get appLockUnavailable;
 
   /// No description provided for @appLockSignOutConfirm.
   ///
   /// In en, this message translates to:
-  /// **'Signing out turns the app lock off on this device. Sign in again to open Casama.'**
+  /// **'Signing out turns the app lock off on this device. Sign in again to open RoliBot.'**
   String get appLockSignOutConfirm;
 
   /// No description provided for @appLockCallRinging.
@@ -29818,13 +29818,13 @@ abstract class AppLocalizations {
   /// No description provided for @appLockRequiredBody.
   ///
   /// In en, this message translates to:
-  /// **'{workspace} requires the app lock on every device that opens Casama.'**
+  /// **'{workspace} requires the app lock on every device that opens RoliBot.'**
   String appLockRequiredBody(String workspace);
 
   /// No description provided for @appLockRequiredNoWay.
   ///
   /// In en, this message translates to:
-  /// **'This browser can\'t use passkeys with this server, so it can\'t lock Casama. Open Casama in the app on your phone or computer.'**
+  /// **'This browser can\'t use passkeys with this server, so it can\'t lock RoliBot. Open RoliBot in the app on your phone or computer.'**
   String get appLockRequiredNoWay;
 
   /// No description provided for @appLockRequiredBy.
@@ -29848,7 +29848,7 @@ abstract class AppLocalizations {
   /// No description provided for @appLockNoWayHere.
   ///
   /// In en, this message translates to:
-  /// **'This browser can\'t use passkeys with this server, so Casama can\'t be locked here.'**
+  /// **'This browser can\'t use passkeys with this server, so RoliBot can\'t be locked here.'**
   String get appLockNoWayHere;
 
   /// No description provided for @appLockNotChecked.
@@ -29872,7 +29872,7 @@ abstract class AppLocalizations {
   /// No description provided for @appLockPinSetupBody.
   ///
   /// In en, this message translates to:
-  /// **'6 digits. You\'ll enter it to open Casama.'**
+  /// **'6 digits. You\'ll enter it to open RoliBot.'**
   String get appLockPinSetupBody;
 
   /// No description provided for @appLockPinNext.
@@ -29956,7 +29956,7 @@ abstract class AppLocalizations {
   /// No description provided for @appLockBlockScreenshotsHelp.
   ///
   /// In en, this message translates to:
-  /// **'Screenshots, screen recordings and screen sharing show nothing of Casama.'**
+  /// **'Screenshots, screen recordings and screen sharing show nothing of RoliBot.'**
   String get appLockBlockScreenshotsHelp;
 
   /// No description provided for @appLockLockNow.
@@ -29992,7 +29992,7 @@ abstract class AppLocalizations {
   /// No description provided for @requireAppLockHelp.
   ///
   /// In en, this message translates to:
-  /// **'Members must lock Casama on every device before it opens. On the web that takes a passkey.'**
+  /// **'Members must lock RoliBot on every device before it opens. On the web that takes a passkey.'**
   String get requireAppLockHelp;
 
   /// No description provided for @requireAppLockOwnFirst.
@@ -30154,7 +30154,7 @@ abstract class AppLocalizations {
   /// No description provided for @permStateUpdate.
   ///
   /// In en, this message translates to:
-  /// **'Update Casama to turn this on here'**
+  /// **'Update RoliBot to turn this on here'**
   String get permStateUpdate;
 
   /// No description provided for @permTurnOn.
@@ -30178,7 +30178,7 @@ abstract class AppLocalizations {
   /// Note under the Health permission row on iPhone after opening the Health app.
   ///
   /// In en, this message translates to:
-  /// **'In Health, tap your picture, then Apps, then Casama, and turn on what your bots may read.'**
+  /// **'In Health, tap your picture, then Apps, then RoliBot, and turn on what your bots may read.'**
   String get permHealthIosHow;
 
   /// No description provided for @permChoose.
@@ -30190,13 +30190,13 @@ abstract class AppLocalizations {
   /// No description provided for @permRestart.
   ///
   /// In en, this message translates to:
-  /// **'Restart Casama'**
+  /// **'Restart RoliBot'**
   String get permRestart;
 
   /// No description provided for @permRestartToFinish.
   ///
   /// In en, this message translates to:
-  /// **'Restart Casama to finish'**
+  /// **'Restart RoliBot to finish'**
   String get permRestartToFinish;
 
   /// No description provided for @permOpenedOn.
@@ -30220,7 +30220,7 @@ abstract class AppLocalizations {
   /// No description provided for @permRestarting.
   ///
   /// In en, this message translates to:
-  /// **'Restarting Casama on {device}'**
+  /// **'Restarting RoliBot on {device}'**
   String permRestarting(String device);
 
   /// No description provided for @permOnlyOwner.
@@ -30274,7 +30274,7 @@ abstract class AppLocalizations {
   /// No description provided for @permOtherDevice.
   ///
   /// In en, this message translates to:
-  /// **'This was for {device}. Open Casama there to turn it on.'**
+  /// **'This was for {device}. Open RoliBot there to turn it on.'**
   String permOtherDevice(String device);
 
   /// No description provided for @permAnotherDevice.
@@ -30514,7 +30514,7 @@ abstract class AppLocalizations {
   /// Shown in a home screen or Lock Screen widget (D-405). Signed out.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to sign in'**
+  /// **'Open RoliBot to sign in'**
   String get widgetSignIn;
 
   /// Shown in a home screen or Lock Screen widget (D-405). No bots yet.
@@ -30532,7 +30532,7 @@ abstract class AppLocalizations {
   /// Shown in a home screen or Lock Screen widget (D-405). The server is too old for this widget.
   ///
   /// In en, this message translates to:
-  /// **'Update your Casama server to use this widget'**
+  /// **'Update your RoliBot server to use this widget'**
   String get widgetUpdateServer;
 
   /// Shown in a home screen or Lock Screen widget (D-405). An approval request from a bot.
@@ -30580,7 +30580,7 @@ abstract class AppLocalizations {
   /// Settings -> Widgets: the line at the top.
   ///
   /// In en, this message translates to:
-  /// **'Widgets show what your bots are doing and what waits on you, without opening Casama.'**
+  /// **'Widgets show what your bots are doing and what waits on you, without opening RoliBot.'**
   String get widgetsIntro;
 
   /// Name of the widget that follows one bot.
@@ -30658,7 +30658,7 @@ abstract class AppLocalizations {
   /// Android: the launcher refused to place the widget.
   ///
   /// In en, this message translates to:
-  /// **'Your launcher can\'t add widgets from here. Touch and hold an empty spot on your Home screen, tap Widgets, and pick Casama.'**
+  /// **'Your launcher can\'t add widgets from here. Touch and hold an empty spot on your Home screen, tap Widgets, and pick RoliBot.'**
   String get widgetsPinUnsupported;
 
   /// Heading over the steps for adding a widget.
@@ -30670,13 +30670,13 @@ abstract class AppLocalizations {
   /// iPhone steps to add a widget.
   ///
   /// In en, this message translates to:
-  /// **'Touch and hold an empty spot on your Home Screen, tap Edit, then Add Widget, and pick Casama.'**
+  /// **'Touch and hold an empty spot on your Home Screen, tap Edit, then Add Widget, and pick RoliBot.'**
   String get widgetsHowToIos;
 
   /// Mac steps to add a widget.
   ///
   /// In en, this message translates to:
-  /// **'Click the date and time in the menu bar, then Edit Widgets, and pick Casama. Or right-click the desktop and choose Edit Widgets.'**
+  /// **'Click the date and time in the menu bar, then Edit Widgets, and pick RoliBot. Or right-click the desktop and choose Edit Widgets.'**
   String get widgetsHowToMac;
 
   /// Settings -> Widgets section about Lock Screen widgets and controls (iPhone).
@@ -30694,7 +30694,7 @@ abstract class AppLocalizations {
   /// iPhone steps to add controls.
   ///
   /// In en, this message translates to:
-  /// **'Open Control Center, touch and hold, tap Add a Control, and pick Ask Casama, Talk to a bot or Run a routine. They also fit the Lock Screen corners and the Action button.'**
+  /// **'Open Control Center, touch and hold, tap Add a Control, and pick Ask RoliBot, Talk to a bot or Run a routine. They also fit the Lock Screen corners and the Action button.'**
   String get widgetsControlsHelp;
 
   /// Switch that lets widgets show requests, messages and routine names while the app lock is on.
@@ -30706,7 +30706,7 @@ abstract class AppLocalizations {
   /// Help under Show details in widgets.
   ///
   /// In en, this message translates to:
-  /// **'With the app lock on, widgets show only numbers and bot names, and their buttons open Casama. Turn this on to show requests, messages and routine names too.'**
+  /// **'With the app lock on, widgets show only numbers and bot names, and their buttons open RoliBot. Turn this on to show requests, messages and routine names too.'**
   String get widgetsShowDetailsHelp;
 
   /// Help under Show details in widgets while the app lock is off.
@@ -30874,19 +30874,19 @@ abstract class AppLocalizations {
   /// iPhone steps to add the Canvas widget.
   ///
   /// In en, this message translates to:
-  /// **'Touch and hold the Home Screen or Lock Screen, tap Edit, then Add Widget, and pick Casama, then Canvas.'**
+  /// **'Touch and hold the Home Screen or Lock Screen, tap Edit, then Add Widget, and pick RoliBot, then Canvas.'**
   String get canvasHowToIos;
 
   /// Mac steps to add the Canvas widget.
   ///
   /// In en, this message translates to:
-  /// **'Right-click the desktop, choose Edit Widgets, and pick Casama, then Canvas.'**
+  /// **'Right-click the desktop, choose Edit Widgets, and pick RoliBot, then Canvas.'**
   String get canvasHowToMac;
 
   /// Where there are no widgets (web, Windows, Linux): how to see a canvas.
   ///
   /// In en, this message translates to:
-  /// **'Add Casama\'s Canvas widget on your phone or Mac to see it there.'**
+  /// **'Add RoliBot\'s Canvas widget on your phone or Mac to see it there.'**
   String get canvasHowToElsewhere;
 
   /// Outcome line after Add to Home screen on Android.
@@ -31588,13 +31588,13 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). Waiting for the phone app.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama on your iPhone to finish'**
+  /// **'Open RoliBot on your iPhone to finish'**
   String get watchOpenPhoneToFinishIphone;
 
   /// Shown on the watch app (D-410). Waiting for the phone app (Wear OS).
   ///
   /// In en, this message translates to:
-  /// **'Open Casama on your phone to finish'**
+  /// **'Open RoliBot on your phone to finish'**
   String get watchOpenPhoneToFinish;
 
   /// Shown on the watch app (D-410). Show a code instead.
@@ -31606,7 +31606,7 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). Under the sign-in code.
   ///
   /// In en, this message translates to:
-  /// **'Type it in Casama on your phone or computer: Settings → Watch'**
+  /// **'Type it in RoliBot on your phone or computer: Settings → Watch'**
   String get watchCodeHelp;
 
   /// Shown on the watch app (D-410). Get another code.
@@ -31624,7 +31624,7 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). Complications and tiles when signed out.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to sign in'**
+  /// **'Open RoliBot to sign in'**
   String get watchOpenToSignIn;
 
   /// Shown on the watch app (D-410). How old what is shown is.
@@ -31642,7 +31642,7 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). A request failed.
   ///
   /// In en, this message translates to:
-  /// **'Couldn\'t reach Casama'**
+  /// **'Couldn\'t reach RoliBot'**
   String get watchCouldntReach;
 
   /// Shown on the watch app (D-410). Retry.
@@ -31654,7 +31654,7 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). The server is too old.
   ///
   /// In en, this message translates to:
-  /// **'Update your Casama server to use the watch'**
+  /// **'Update your RoliBot server to use the watch'**
   String get watchServerTooOld;
 
   /// Shown on the watch app (D-410). Asking is off; answers still work.
@@ -31744,7 +31744,7 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). Inline complication's name.
   ///
   /// In en, this message translates to:
-  /// **'Casama'**
+  /// **'RoliBot'**
   String get watchCompCasama;
 
   /// Shown on the watch app (D-410). Complication description.
@@ -31786,7 +31786,7 @@ abstract class AppLocalizations {
   /// Shown on the watch app (D-410). Control name.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama'**
+  /// **'Ask RoliBot'**
   String get watchControlAsk;
 
   /// Shown on the watch app (D-410). Control name.
@@ -31828,7 +31828,7 @@ abstract class AppLocalizations {
   /// Shown in Settings → Watch on the phone (D-410). Empty list.
   ///
   /// In en, this message translates to:
-  /// **'No watch signed in yet. Open Casama on your watch and it signs in by itself.'**
+  /// **'No watch signed in yet. Open RoliBot on your watch and it signs in by itself.'**
   String get watchPhoneNone;
 
   /// Shown in Settings → Watch on the phone (D-410). When a watch was last used.
@@ -31990,19 +31990,19 @@ abstract class AppLocalizations {
   /// Shown in Settings → Watch on the phone (D-410). Section title.
   ///
   /// In en, this message translates to:
-  /// **'Add Casama to your watch face'**
+  /// **'Add RoliBot to your watch face'**
   String get watchPhoneHowTo;
 
   /// Shown in Settings → Watch on the phone (D-410). How-to (Apple Watch).
   ///
   /// In en, this message translates to:
-  /// **'Touch and hold your watch face, tap Edit, then choose Casama for a complication. Turn the Digital Crown on the face to find Casama in the Smart Stack.'**
+  /// **'Touch and hold your watch face, tap Edit, then choose RoliBot for a complication. Turn the Digital Crown on the face to find RoliBot in the Smart Stack.'**
   String get watchPhoneHowToApple;
 
   /// Shown in Settings → Watch on the phone (D-410). How-to (Wear OS).
   ///
   /// In en, this message translates to:
-  /// **'Touch and hold your watch face to add a Casama complication. Swipe left from the face and tap + to add a Casama tile.'**
+  /// **'Touch and hold your watch face to add a RoliBot complication. Swipe left from the face and tap + to add a RoliBot tile.'**
   String get watchPhoneHowToWear;
 
   /// Shown in Settings → Watch on the phone (D-410). Shown while the phone signs a watch in.
@@ -32020,7 +32020,7 @@ abstract class AppLocalizations {
   /// Shown in Settings → Watch on the phone (D-410). One-time nudge after the first approval.
   ///
   /// In en, this message translates to:
-  /// **'Casama is on your watch too. Answer bots from your wrist.'**
+  /// **'RoliBot is on your watch too. Answer bots from your wrist.'**
   String get watchPhoneNudge;
 
   /// Shown in Settings → Watch on the phone (D-410). Notification title for Open on phone.
@@ -32086,7 +32086,7 @@ abstract class AppLocalizations {
   /// Shown in Settings → Watch on the phone (D-410). Code entry sheet subtitle.
   ///
   /// In en, this message translates to:
-  /// **'On your watch, open Casama and choose Sign in with a code.'**
+  /// **'On your watch, open RoliBot and choose Sign in with a code.'**
   String get watchPhoneCodeBody;
 
   /// Shown in Settings → Watch on the phone (D-410). Heading in the how-to.
@@ -32260,13 +32260,13 @@ abstract class AppLocalizations {
   /// No description provided for @foldRowHelp.
   ///
   /// In en, this message translates to:
-  /// **'What Casama sees of this device\'s screens'**
+  /// **'What RoliBot sees of this device\'s screens'**
   String get foldRowHelp;
 
   /// No description provided for @foldScreenHelp.
   ///
   /// In en, this message translates to:
-  /// **'How this device is held and where its fold is, as Casama sees it now. Open, close or fold the device and the numbers follow. Copy them if a screen looks wrong.'**
+  /// **'How this device is held and where its fold is, as RoliBot sees it now. Open, close or fold the device and the numbers follow. Copy them if a screen looks wrong.'**
   String get foldScreenHelp;
 
   /// Row label on a technical screen for foldable devices: the device's posture (how far it is folded, for example flat or half open). The value after it is an untranslated technical word.
@@ -32311,16 +32311,16 @@ abstract class AppLocalizations {
   /// **'What the system reports'**
   String get foldSystemSays;
 
-  /// D-427. On the sign-in screen while Casama Cloud takes new accounts only by invitation. Never the word beta (App Store 2.2).
+  /// D-427. On the sign-in screen while RoliBot Cloud takes new accounts only by invitation. Never the word beta (App Store 2.2).
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud is invite-only for now.'**
+  /// **'RoliBot Cloud is invite-only for now.'**
   String get inviteGateLine;
 
   /// No description provided for @inviteGateSelfHost.
   ///
   /// In en, this message translates to:
-  /// **'Running Casama on your own server is open to everyone.'**
+  /// **'Running RoliBot on your own server is open to everyone.'**
   String get inviteGateSelfHost;
 
   /// D-427. Button on the sign-in screen and the refusal sheet; also the waitlist form's title and button.
@@ -32356,13 +32356,13 @@ abstract class AppLocalizations {
   /// No description provided for @waitlistSelfHosting.
   ///
   /// In en, this message translates to:
-  /// **'I run Casama on my own server'**
+  /// **'I run RoliBot on my own server'**
   String get waitlistSelfHosting;
 
   /// No description provided for @waitlistNewsletter.
   ///
   /// In en, this message translates to:
-  /// **'Also send me Casama\'s monthly email (once a month at most)'**
+  /// **'Also send me RoliBot\'s monthly email (once a month at most)'**
   String get waitlistNewsletter;
 
   /// No description provided for @waitlistAppleRelay.
@@ -32380,7 +32380,7 @@ abstract class AppLocalizations {
   /// No description provided for @waitlistJoinedBody.
   ///
   /// In en, this message translates to:
-  /// **'We let people in a few at a time. You\'ll get one email when it\'s your turn, and nothing else unless you asked for the monthly email. Know someone who uses Casama? An invite from them gets you in right away.'**
+  /// **'We let people in a few at a time. You\'ll get one email when it\'s your turn, and nothing else unless you asked for the monthly email. Know someone who uses RoliBot? An invite from them gets you in right away.'**
   String get waitlistJoinedBody;
 
   /// No description provided for @waitlistJoinedCode.
@@ -32392,7 +32392,7 @@ abstract class AppLocalizations {
   /// No description provided for @waitlistJoinedSelfHost.
   ///
   /// In en, this message translates to:
-  /// **'Don\'t want to wait? Casama is open source. Run it on your own computer today.'**
+  /// **'Don\'t want to wait? RoliBot is open source. Run it on your own computer today.'**
   String get waitlistJoinedSelfHost;
 
   /// No description provided for @waitlistRunItYourself.
@@ -32422,13 +32422,13 @@ abstract class AppLocalizations {
   /// No description provided for @inviteFromName.
   ///
   /// In en, this message translates to:
-  /// **'{name} invited you to Casama'**
+  /// **'{name} invited you to RoliBot'**
   String inviteFromName(String name);
 
   /// No description provided for @inviteFromFriend.
   ///
   /// In en, this message translates to:
-  /// **'A friend invited you to Casama'**
+  /// **'A friend invited you to RoliBot'**
   String get inviteFromFriend;
 
   /// No description provided for @inviteFromCampaign.
@@ -32440,7 +32440,7 @@ abstract class AppLocalizations {
   /// No description provided for @inviteFromCasama.
   ///
   /// In en, this message translates to:
-  /// **'Your invite to Casama'**
+  /// **'Your invite to RoliBot'**
   String get inviteFromCasama;
 
   /// No description provided for @inviteChooseSignIn.
@@ -32500,10 +32500,10 @@ abstract class AppLocalizations {
   /// No description provided for @inviteRefusedWaitlisted.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud is invite-only for now. We\'ll email you when it\'s your turn. Have an invite code? Use it now.'**
+  /// **'RoliBot Cloud is invite-only for now. We\'ll email you when it\'s your turn. Have an invite code? Use it now.'**
   String get inviteRefusedWaitlisted;
 
-  /// D-427. Invite Friends while Casama Cloud is invite-only: how many of the member's invites are left. Never 'invite friends to get in' (App Store 3.2.2).
+  /// D-427. Invite Friends while RoliBot Cloud is invite-only: how many of the member's invites are left. Never 'invite friends to get in' (App Store 3.2.2).
   ///
   /// In en, this message translates to:
   /// **'{count, plural, =0{No invites left} =1{1 invite left} other{{count} invites left}}'**
@@ -32557,16 +32557,16 @@ abstract class AppLocalizations {
   /// **'They\'ll get an email to sign up in a few minutes.'**
   String get inviteWaitingDone;
 
-  /// D-588. The text a member shares while Casama Cloud is invite-only. count: the member's invites in all. Only about letting the friend in (App Store 3.2.2).
+  /// D-588. The text a member shares while RoliBot Cloud is invite-only. count: the member's invites in all. Only about letting the friend in (App Store 3.2.2).
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =1{I saved you my Casama invite.} other{I saved you one of my {count} Casama invites.}} Casama is invite-only for now, and this gets you in right away: {link}'**
+  /// **'{count, plural, =1{I saved you my RoliBot invite.} other{I saved you one of my {count} RoliBot invites.}} RoliBot is invite-only for now, and this gets you in right away: {link}'**
   String inviteShareSaved(int count, String link);
 
   /// D-588. As inviteShareSaved, with the friend's welcome bonus.
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =1{I saved you my Casama invite.} other{I saved you one of my {count} Casama invites.}} Casama is invite-only for now. This gets you in right away, and you get {amount} of free usage after your first chat: {link}'**
+  /// **'{count, plural, =1{I saved you my RoliBot invite.} other{I saved you one of my {count} RoliBot invites.}} RoliBot is invite-only for now. This gets you in right away, and you get {amount} of free usage after your first chat: {link}'**
   String inviteShareSavedBonus(int count, String link, String amount);
 
   /// D-588. The shared text with the friend's first name in front, when one was given.
@@ -32605,10 +32605,10 @@ abstract class AppLocalizations {
   /// **'Who Else Would Use This?'**
   String get inviteAskTitle;
 
-  /// D-588. The one-time ask after a finished reply while Casama Cloud is invite-only. Never 'invite friends to get in' (App Store 3.2.2).
+  /// D-588. The one-time ask after a finished reply while RoliBot Cloud is invite-only. Never 'invite friends to get in' (App Store 3.2.2).
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =1{You have 1 invite to Casama. It lets a friend in right away.} other{You have {count} invites to Casama. Each one lets a friend in right away.}}'**
+  /// **'{count, plural, =1{You have 1 invite to RoliBot. It lets a friend in right away.} other{You have {count} invites to RoliBot. Each one lets a friend in right away.}}'**
   String inviteAskBody(int count);
 
   /// No description provided for @inviteAskRewardBoth.
@@ -33933,7 +33933,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminGateCloseTitle.
   ///
   /// In en, this message translates to:
-  /// **'Make Casama Cloud invite-only?'**
+  /// **'Make RoliBot Cloud invite-only?'**
   String get adminGateCloseTitle;
 
   /// No description provided for @adminGateCloseBody.
@@ -35175,7 +35175,7 @@ abstract class AppLocalizations {
   /// No description provided for @vendorSourceOwnCount.
   ///
   /// In en, this message translates to:
-  /// **'Counted by Casama'**
+  /// **'Counted by RoliBot'**
   String get vendorSourceOwnCount;
 
   /// No description provided for @vendorSourceManual.
@@ -36975,7 +36975,7 @@ abstract class AppLocalizations {
   /// No description provided for @cardFaresAffiliate.
   ///
   /// In en, this message translates to:
-  /// **'Casama may earn a commission when you book through these links. It doesn\'t change the price.'**
+  /// **'RoliBot may earn a commission when you book through these links. It doesn\'t change the price.'**
   String get cardFaresAffiliate;
 
   /// No description provided for @cardFaresCompare.
@@ -37017,7 +37017,7 @@ abstract class AppLocalizations {
   /// No description provided for @cardFaresWatchBody.
   ///
   /// In en, this message translates to:
-  /// **'Casama checks this price a few times a day and sends you a notification when it drops. It stops on its own when the date passes, or in 60 days.'**
+  /// **'RoliBot checks this price a few times a day and sends you a notification when it drops. It stops on its own when the date passes, or in 60 days.'**
   String get cardFaresWatchBody;
 
   /// No description provided for @cardFaresWatchTarget.
@@ -38757,7 +38757,7 @@ abstract class AppLocalizations {
   /// No description provided for @botPictureDrawHelp.
   ///
   /// In en, this message translates to:
-  /// **'Casama draws two to choose from'**
+  /// **'RoliBot draws two to choose from'**
   String get botPictureDrawHelp;
 
   /// No description provided for @botPictureRecrop.
@@ -38835,7 +38835,7 @@ abstract class AppLocalizations {
   /// No description provided for @botDrawIntro.
   ///
   /// In en, this message translates to:
-  /// **'Pick a look, add a few words if you like, and Casama draws two pictures to choose from.'**
+  /// **'Pick a look, add a few words if you like, and RoliBot draws two pictures to choose from.'**
   String get botDrawIntro;
 
   /// No description provided for @botDrawDescribe.
@@ -38871,7 +38871,7 @@ abstract class AppLocalizations {
   /// No description provided for @botDrawCost.
   ///
   /// In en, this message translates to:
-  /// **'Each picture uses image credits, like any picture Casama makes.'**
+  /// **'Each picture uses image credits, like any picture RoliBot makes.'**
   String get botDrawCost;
 
   /// No description provided for @botDrawWorking.
@@ -38883,7 +38883,7 @@ abstract class AppLocalizations {
   /// No description provided for @botDrawStyleCloud.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud'**
+  /// **'RoliBot Cloud'**
   String get botDrawStyleCloud;
 
   /// No description provided for @botDrawStyleSoft3d.
@@ -38961,13 +38961,13 @@ abstract class AppLocalizations {
   /// No description provided for @modelsRowHelp.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s models or your own keys'**
+  /// **'RoliBot\'s models or your own keys'**
   String get modelsRowHelp;
 
   /// No description provided for @modelsIntro.
   ///
   /// In en, this message translates to:
-  /// **'Choose whether Casama runs your bots or connect your own model keys. Keys are stored encrypted and never shown again.'**
+  /// **'Choose whether RoliBot runs your bots or connect your own model keys. Keys are stored encrypted and never shown again.'**
   String get modelsIntro;
 
   /// No description provided for @whoRunsYourBots.
@@ -38991,7 +38991,7 @@ abstract class AppLocalizations {
   /// No description provided for @whoRunsCasama.
   ///
   /// In en, this message translates to:
-  /// **'Casama'**
+  /// **'RoliBot'**
   String get whoRunsCasama;
 
   /// No description provided for @whoRunsCasamaHelp.
@@ -39015,13 +39015,13 @@ abstract class AppLocalizations {
   /// No description provided for @whoRunsOwnHelp.
   ///
   /// In en, this message translates to:
-  /// **'Billed directly by your provider; uses no Casama credits'**
+  /// **'Billed directly by your provider; uses no RoliBot credits'**
   String get whoRunsOwnHelp;
 
   /// No description provided for @whoRunsCasamaShort.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s models, included with your plan'**
+  /// **'RoliBot\'s models, included with your plan'**
   String get whoRunsCasamaShort;
 
   /// No description provided for @whoRunsCasamaCost.
@@ -39039,7 +39039,7 @@ abstract class AppLocalizations {
   /// No description provided for @whoRunsOwnCost.
   ///
   /// In en, this message translates to:
-  /// **'No Casama credits'**
+  /// **'No RoliBot credits'**
   String get whoRunsOwnCost;
 
   /// No description provided for @whoRunsOwnNeedsKey.
@@ -39075,7 +39075,7 @@ abstract class AppLocalizations {
   /// No description provided for @botModelSourceCasama.
   ///
   /// In en, this message translates to:
-  /// **'Casama'**
+  /// **'RoliBot'**
   String get botModelSourceCasama;
 
   /// No description provided for @botModelSourceOwn.
@@ -39087,13 +39087,13 @@ abstract class AppLocalizations {
   /// No description provided for @useCasamaFallback.
   ///
   /// In en, this message translates to:
-  /// **'If my provider fails, use Casama\'s models'**
+  /// **'If my provider fails, use RoliBot\'s models'**
   String get useCasamaFallback;
 
   /// No description provided for @useCasamaFallbackHelp.
   ///
   /// In en, this message translates to:
-  /// **'When your key hits a rate limit or quota, fall back to Casama\'s models using your workspace credits.'**
+  /// **'When your key hits a rate limit or quota, fall back to RoliBot\'s models using your workspace credits.'**
   String get useCasamaFallbackHelp;
 
   /// No description provided for @keyCoversOpenRouter.
@@ -39123,7 +39123,7 @@ abstract class AppLocalizations {
   /// No description provided for @ownProviderPrivacyNote.
   ///
   /// In en, this message translates to:
-  /// **'On your own provider, that provider\'s terms apply to what your bots send it. Casama\'s no-training setting only applies on Casama\'s key.'**
+  /// **'On your own provider, that provider\'s terms apply to what your bots send it. RoliBot\'s no-training setting only applies on RoliBot\'s key.'**
   String get ownProviderPrivacyNote;
 
   /// No description provided for @creditsOwnProviderNote.
@@ -39147,7 +39147,7 @@ abstract class AppLocalizations {
   /// No description provided for @ownProviderRequiredBody.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s models aren\'t available on this plan right now. Add your own model key or upgrade your plan.'**
+  /// **'RoliBot\'s models aren\'t available on this plan right now. Add your own model key or upgrade your plan.'**
   String get ownProviderRequiredBody;
 
   /// No description provided for @modelNoToolsWarning.
@@ -39165,7 +39165,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminModelAccessHelp.
   ///
   /// In en, this message translates to:
-  /// **'Allow workspaces to bring their own model keys, and turn Casama\'s models on or off per plan'**
+  /// **'Allow workspaces to bring their own model keys, and turn RoliBot\'s models on or off per plan'**
   String get adminModelAccessHelp;
 
   /// No description provided for @adminOwnProviders.
@@ -39177,13 +39177,13 @@ abstract class AppLocalizations {
   /// No description provided for @adminCasamaModelsDefault.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s models (default)'**
+  /// **'RoliBot\'s models (default)'**
   String get adminCasamaModelsDefault;
 
   /// No description provided for @adminCasamaModelsNote.
   ///
   /// In en, this message translates to:
-  /// **'Note shown when Casama\'s models are off'**
+  /// **'Note shown when RoliBot\'s models are off'**
   String get adminCasamaModelsNote;
 
   /// No description provided for @appBrowserTitle.
@@ -39213,25 +39213,25 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserHelp.
   ///
   /// In en, this message translates to:
-  /// **'A small browser inside Casama that bots you allow can use while you watch, only while you have their chat open on this phone. Your sign-ins stay on this phone.'**
+  /// **'A small browser inside RoliBot that bots you allow can use while you watch, only while you have their chat open on this phone. Your sign-ins stay on this phone.'**
   String get appBrowserHelp;
 
   /// No description provided for @appBrowserHelpMac.
   ///
   /// In en, this message translates to:
-  /// **'A small browser inside Casama that bots you allow can use while you watch, while Casama is open on this Mac. Your sign-ins stay on this Mac.'**
+  /// **'A small browser inside RoliBot that bots you allow can use while you watch, while RoliBot is open on this Mac. Your sign-ins stay on this Mac.'**
   String get appBrowserHelpMac;
 
   /// No description provided for @appBrowserHelpLinux.
   ///
   /// In en, this message translates to:
-  /// **'A small browser inside Casama that bots you allow can use while you watch, while Casama is open on this computer. Your sign-ins stay on this computer.'**
+  /// **'A small browser inside RoliBot that bots you allow can use while you watch, while RoliBot is open on this computer. Your sign-ins stay on this computer.'**
   String get appBrowserHelpLinux;
 
   /// No description provided for @appBrowserHelpWindows.
   ///
   /// In en, this message translates to:
-  /// **'A small browser inside Casama that bots you allow can use while you watch, while Casama is open on this PC. Your sign-ins stay on this PC.'**
+  /// **'A small browser inside RoliBot that bots you allow can use while you watch, while RoliBot is open on this PC. Your sign-ins stay on this PC.'**
   String get appBrowserHelpWindows;
 
   /// No description provided for @appBrowserSwitchHelp.
@@ -39243,19 +39243,19 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserSwitchHelpMac.
   ///
   /// In en, this message translates to:
-  /// **'Bots you allow can open pages here while Casama is open on this Mac.'**
+  /// **'Bots you allow can open pages here while RoliBot is open on this Mac.'**
   String get appBrowserSwitchHelpMac;
 
   /// No description provided for @appBrowserSwitchHelpLinux.
   ///
   /// In en, this message translates to:
-  /// **'Bots you allow can open pages here while Casama is open on this computer.'**
+  /// **'Bots you allow can open pages here while RoliBot is open on this computer.'**
   String get appBrowserSwitchHelpLinux;
 
   /// No description provided for @appBrowserSwitchHelpWindows.
   ///
   /// In en, this message translates to:
-  /// **'Bots you allow can open pages here while Casama is open on this PC.'**
+  /// **'Bots you allow can open pages here while RoliBot is open on this PC.'**
   String get appBrowserSwitchHelpWindows;
 
   /// No description provided for @appBrowserOn.
@@ -39633,13 +39633,13 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserConsentTitle.
   ///
   /// In en, this message translates to:
-  /// **'Let Bots Use the Browser in Casama?'**
+  /// **'Let Bots Use the Browser in RoliBot?'**
   String get appBrowserConsentTitle;
 
   /// No description provided for @appBrowserConsentPages.
   ///
   /// In en, this message translates to:
-  /// **'Pages a bot reads here are sent to Casama and to the bot\'s AI model, as pages it reads on its own computer are.'**
+  /// **'Pages a bot reads here are sent to RoliBot and to the bot\'s AI model, as pages it reads on its own computer are.'**
   String get appBrowserConsentPages;
 
   /// No description provided for @appBrowserConsentSignIns.
@@ -39921,7 +39921,7 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserSiteAskHelp.
   ///
   /// In en, this message translates to:
-  /// **'In Casama on this device, with your sign-ins. Always lets it open this site from now on.'**
+  /// **'In RoliBot on this device, with your sign-ins. Always lets it open this site from now on.'**
   String get appBrowserSiteAskHelp;
 
   /// No description provided for @appBrowserSiteAskHelpMac.
@@ -39975,7 +39975,7 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserStepAskHelp.
   ///
   /// In en, this message translates to:
-  /// **'In Casama on this device, with your sign-ins.'**
+  /// **'In RoliBot on this device, with your sign-ins.'**
   String get appBrowserStepAskHelp;
 
   /// No description provided for @appBrowserStepAskHelpMac.
@@ -40059,7 +40059,7 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserWorkspaceSwitchHelp.
   ///
   /// In en, this message translates to:
-  /// **'Members can let bots use a browser inside Casama on their phone or computer, while they watch.'**
+  /// **'Members can let bots use a browser inside RoliBot on their phone or computer, while they watch.'**
   String get appBrowserWorkspaceSwitchHelp;
 
   /// Chat line after a bot used the phone's in-app browser while the person was in another app
@@ -40071,19 +40071,19 @@ abstract class AppLocalizations {
   /// Top status bar in chat while a bot uses the phone browser and the app must stay in front
   ///
   /// In en, this message translates to:
-  /// **'Keep Casama open while {bot} browses'**
+  /// **'Keep RoliBot open while {bot} browses'**
   String appBrowserKeepOpen(String bot);
 
   /// Top status bar in chat while Android background browsing is enabled
   ///
   /// In en, this message translates to:
-  /// **'You can leave Casama — {bot} keeps going'**
+  /// **'You can leave RoliBot — {bot} keeps going'**
   String appBrowserKeepGoingHint(String bot);
 
   /// Top status bar in chat while Android background browsing is enabled but notifications are off
   ///
   /// In en, this message translates to:
-  /// **'You can leave Casama — {bot} keeps going (notifications off)'**
+  /// **'You can leave RoliBot — {bot} keeps going (notifications off)'**
   String appBrowserKeepGoingHintNoNotif(String bot);
 
   /// Top status bar in chat after a bot finishes using the in-app browser, with a quick button to reopen the page
@@ -40107,7 +40107,7 @@ abstract class AppLocalizations {
   /// No description provided for @appBrowserNeedsYouBody.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to continue.'**
+  /// **'Open RoliBot to continue.'**
   String get appBrowserNeedsYouBody;
 
   /// Reminder notification title after the person left the app while a bot was using the in-app browser
@@ -40161,7 +40161,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminAppBrowserHelp.
   ///
   /// In en, this message translates to:
-  /// **'Who can use the browser inside the Casama app, for which reasons and on which systems'**
+  /// **'Who can use the browser inside the RoliBot app, for which reasons and on which systems'**
   String get adminAppBrowserHelp;
 
   /// No description provided for @adminAppBrowserStage.
@@ -41114,7 +41114,7 @@ abstract class AppLocalizations {
   /// No description provided for @telegramUseCasama.
   ///
   /// In en, this message translates to:
-  /// **'Use Casama\'s Telegram bot'**
+  /// **'Use RoliBot\'s Telegram bot'**
   String get telegramUseCasama;
 
   /// No description provided for @telegramUseCasamaHelp.
@@ -41276,7 +41276,7 @@ abstract class AppLocalizations {
   /// No description provided for @discordUseCasama.
   ///
   /// In en, this message translates to:
-  /// **'Use Casama\'s Discord bot'**
+  /// **'Use RoliBot\'s Discord bot'**
   String get discordUseCasama;
 
   /// No description provided for @discordUseCasamaHelp.
@@ -41312,7 +41312,7 @@ abstract class AppLocalizations {
   /// No description provided for @discordFinishHelp.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with Discord in your browser and allow Casama. Only do this with your own Discord account. This updates once you\'re connected.'**
+  /// **'Sign in with Discord in your browser and allow RoliBot. Only do this with your own Discord account. This updates once you\'re connected.'**
   String get discordFinishHelp;
 
   /// No description provided for @discordOpenAgain.
@@ -41330,13 +41330,13 @@ abstract class AppLocalizations {
   /// No description provided for @discordConnectedHelp.
   ///
   /// In en, this message translates to:
-  /// **'Connected as {name}. Message the Casama bot in Discord or use /ask anywhere; the chat also shows here in General.'**
+  /// **'Connected as {name}. Message the RoliBot bot in Discord or use /ask anywhere; the chat also shows here in General.'**
   String discordConnectedHelp(String name);
 
   /// No description provided for @discordConnectedHelpPlain.
   ///
   /// In en, this message translates to:
-  /// **'Message the Casama bot in Discord or use /ask anywhere; the chat also shows here in General.'**
+  /// **'Message the RoliBot bot in Discord or use /ask anywhere; the chat also shows here in General.'**
   String get discordConnectedHelpPlain;
 
   /// No description provided for @discordConnect.
@@ -41384,7 +41384,7 @@ abstract class AppLocalizations {
   /// No description provided for @inactiveAccountsNote.
   ///
   /// In en, this message translates to:
-  /// **'If you stop using Casama: after 30 days your routines and watchers pause until you\'re back. After 6 months your computers\' saved files are removed, and after 12 months (24 if you ever paid) your account is. We email you before anything is removed. Accounts on a paid plan are never affected.'**
+  /// **'If you stop using RoliBot: after 30 days your routines and watchers pause until you\'re back. After 6 months your computers\' saved files are removed, and after 12 months (24 if you ever paid) your account is. We email you before anything is removed. Accounts on a paid plan are never affected.'**
   String get inactiveAccountsNote;
 
   /// No description provided for @adminInactivityTitle.
@@ -42018,7 +42018,7 @@ abstract class AppLocalizations {
   /// **'Several accounts on one device'**
   String get liveKindMultiAccountCluster;
 
-  /// Owner Live Activity: the kind of event when Casama automatically held the free credits of the extra accounts in such a cluster, sparing the first account.
+  /// Owner Live Activity: the kind of event when RoliBot automatically held the free credits of the extra accounts in such a cluster, sparing the first account.
   ///
   /// In en, this message translates to:
   /// **'Extra accounts held'**
@@ -42741,7 +42741,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminGrowthLanguagesHelp.
   ///
   /// In en, this message translates to:
-  /// **'The language Casama speaks to each person: the one they picked in Settings, else their device\'s, else English. New and back on day 2 count people who signed up in this range.'**
+  /// **'The language RoliBot speaks to each person: the one they picked in Settings, else their device\'s, else English. New and back on day 2 count people who signed up in this range.'**
   String get adminGrowthLanguagesHelp;
 
   /// No description provided for @adminGrowthLangPeople.
@@ -43431,7 +43431,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminFreeGiveHelp.
   ///
   /// In en, this message translates to:
-  /// **'It goes on the oldest workspace they own, so they need a Casama account first.'**
+  /// **'It goes on the oldest workspace they own, so they need a RoliBot account first.'**
   String get adminFreeGiveHelp;
 
   /// No description provided for @adminFreeGiveButton.
@@ -43587,7 +43587,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminFreeMessage.
   ///
   /// In en, this message translates to:
-  /// **'Here\'s {what} of Casama {plan}, free: {link}\n\nOpen it in Safari or Chrome, tap Redeem on the web and sign in with your Casama account. Nothing to pay, no card.'**
+  /// **'Here\'s {what} of RoliBot {plan}, free: {link}\n\nOpen it in Safari or Chrome, tap Redeem on the web and sign in with your RoliBot account. Nothing to pay, no card.'**
   String adminFreeMessage(String what, String plan, String link);
 
   /// No description provided for @adminFreeMonthCount.
@@ -43617,7 +43617,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminPartnersOff.
   ///
   /// In en, this message translates to:
-  /// **'Casama Partners is off on this server.'**
+  /// **'RoliBot Partners is off on this server.'**
   String get adminPartnersOff;
 
   /// No description provided for @adminPartnersOpenTolt.
@@ -43965,13 +43965,13 @@ abstract class AppLocalizations {
   /// No description provided for @adminPartnersLinkAccount.
   ///
   /// In en, this message translates to:
-  /// **'Casama Account'**
+  /// **'RoliBot Account'**
   String get adminPartnersLinkAccount;
 
   /// No description provided for @adminPartnersLinkAccountHelp.
   ///
   /// In en, this message translates to:
-  /// **'The partner\'s own Casama account: it gets Pro while they\'re active, and their own payments never count.'**
+  /// **'The partner\'s own RoliBot account: it gets Pro while they\'re active, and their own payments never count.'**
   String get adminPartnersLinkAccountHelp;
 
   /// No description provided for @adminPartnersAccountEmail.
@@ -44133,7 +44133,7 @@ abstract class AppLocalizations {
   /// No description provided for @partnerSection.
   ///
   /// In en, this message translates to:
-  /// **'Casama Partners'**
+  /// **'RoliBot Partners'**
   String get partnerSection;
 
   /// No description provided for @partnerProgramTitle.
@@ -44169,25 +44169,25 @@ abstract class AppLocalizations {
   /// No description provided for @partnerShareText.
   ///
   /// In en, this message translates to:
-  /// **'Try Casama, AI teammates that work for you. Use my code {code} when you sign up: {link}'**
+  /// **'Try RoliBot, AI teammates that work for you. Use my code {code} when you sign up: {link}'**
   String partnerShareText(String link, String code);
 
   /// No description provided for @partnerSentBy.
   ///
   /// In en, this message translates to:
-  /// **'{name} sent you to Casama.'**
+  /// **'{name} sent you to RoliBot.'**
   String partnerSentBy(String name);
 
   /// No description provided for @partnerClaimed.
   ///
   /// In en, this message translates to:
-  /// **'Creator code added. Welcome to Casama!'**
+  /// **'Creator code added. Welcome to RoliBot!'**
   String get partnerClaimed;
 
   /// No description provided for @partnerClaimedFrom.
   ///
   /// In en, this message translates to:
-  /// **'Thanks for supporting {name}. Welcome to Casama!'**
+  /// **'Thanks for supporting {name}. Welcome to RoliBot!'**
   String partnerClaimedFrom(String name);
 
   /// No description provided for @partnerErrNotFound.
@@ -44367,7 +44367,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminTestimonialAccount.
   ///
   /// In en, this message translates to:
-  /// **'Their Casama account email (optional)'**
+  /// **'Their RoliBot account email (optional)'**
   String get adminTestimonialAccount;
 
   /// No description provided for @adminTestimonialAccountHelp.
@@ -44511,13 +44511,13 @@ abstract class AppLocalizations {
   /// No description provided for @testimonialsLabel.
   ///
   /// In en, this message translates to:
-  /// **'What people say about Casama'**
+  /// **'What people say about RoliBot'**
   String get testimonialsLabel;
 
   /// No description provided for @testimonialAskTitle.
   ///
   /// In en, this message translates to:
-  /// **'Enjoying Casama?'**
+  /// **'Enjoying RoliBot?'**
   String get testimonialAskTitle;
 
   /// No description provided for @testimonialAskSubtitle.
@@ -44541,7 +44541,7 @@ abstract class AppLocalizations {
   /// Checkbox on the sheet asking for a short testimonial, when the person has no display name: they agree to be quoted without a name.
   ///
   /// In en, this message translates to:
-  /// **'You can quote this on casama.ai and in the app as a Casama user'**
+  /// **'You can quote this on casama.ai and in the app as a RoliBot user'**
   String get testimonialAskConsentAnonymous;
 
   /// No description provided for @testimonialAskSend.
@@ -44571,7 +44571,7 @@ abstract class AppLocalizations {
   /// No description provided for @communitySentence.
   ///
   /// In en, this message translates to:
-  /// **'Casama is open source. If it\'s useful to you, a star on GitHub helps other people find it.'**
+  /// **'RoliBot is open source. If it\'s useful to you, a star on GitHub helps other people find it.'**
   String get communitySentence;
 
   /// No description provided for @communityStarOnGitHub.
@@ -44589,13 +44589,13 @@ abstract class AppLocalizations {
   /// No description provided for @communityDiscordHelp.
   ///
   /// In en, this message translates to:
-  /// **'Chat with the team and other people who use Casama'**
+  /// **'Chat with the team and other people who use RoliBot'**
   String get communityDiscordHelp;
 
   /// No description provided for @starAskTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama on GitHub'**
+  /// **'RoliBot on GitHub'**
   String get starAskTitle;
 
   /// No description provided for @starAskNotNow.
@@ -44604,16 +44604,16 @@ abstract class AppLocalizations {
   /// **'Not now'**
   String get starAskNotNow;
 
-  /// Headline of the one-time sheet asking for a star on GitHub. Under a small label that says "Casama on GitHub".
+  /// Headline of the one-time sheet asking for a star on GitHub. Under a small label that says "RoliBot on GitHub".
   ///
   /// In en, this message translates to:
-  /// **'Casama is open source'**
+  /// **'RoliBot is open source'**
   String get starAskHeadline;
 
   /// The sentence under the headline on the GitHub star ask.
   ///
   /// In en, this message translates to:
-  /// **'Every line of the apps is on GitHub for anyone to read. If Casama is useful to you, a star there helps other people find it.'**
+  /// **'Every line of the apps is on GitHub for anyone to read. If RoliBot is useful to you, a star there helps other people find it.'**
   String get starAskBody;
 
   /// Second line of the repository card on the GitHub star ask, under the repository's name: what the public repository holds.
@@ -44631,13 +44631,13 @@ abstract class AppLocalizations {
   /// No description provided for @cloudSignInTitle.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with your Casama account'**
+  /// **'Sign in with your RoliBot account'**
   String get cloudSignInTitle;
 
   /// No description provided for @cloudSignInBody.
   ///
   /// In en, this message translates to:
-  /// **'The free personal license comes from your Casama account. Only the license goes to this server; your chats stay on it.'**
+  /// **'The free personal license comes from your RoliBot account. Only the license goes to this server; your chats stay on it.'**
   String get cloudSignInBody;
 
   /// No description provided for @cloudSignInEmail.
@@ -44679,7 +44679,7 @@ abstract class AppLocalizations {
   /// No description provided for @licenseSetupBody.
   ///
   /// In en, this message translates to:
-  /// **'This server needs a license before bots can run. Personal use is free for one person: sign in with your Casama account and the license renews itself online every 30 days.'**
+  /// **'This server needs a license before bots can run. Personal use is free for one person: sign in with your RoliBot account and the license renews itself online every 30 days.'**
   String get licenseSetupBody;
 
   /// No description provided for @licensePersonalButton.
@@ -44712,10 +44712,10 @@ abstract class AppLocalizations {
   /// **'Use This Key'**
   String get licenseBusinessSave;
 
-  /// Link under the license key field on a self-hosted server: how to buy the Business edition. {monthlyPrice} is the price per active user paying monthly, {yearlyMonthlyPrice} the lower per-month price when paying yearly, both in US dollars and already formatted. {email} is Casama's sales address.
+  /// Link under the license key field on a self-hosted server: how to buy the Business edition. {monthlyPrice} is the price per active user paying monthly, {yearlyMonthlyPrice} the lower per-month price when paying yearly, both in US dollars and already formatted. {email} is RoliBot's sales address.
   ///
   /// In en, this message translates to:
-  /// **'Using Casama at work or with a team? Business is {monthlyPrice} per active user a month ({yearlyMonthlyPrice} billed yearly). Write to {email}.'**
+  /// **'Using RoliBot at work or with a team? Business is {monthlyPrice} per active user a month ({yearlyMonthlyPrice} billed yearly). Write to {email}.'**
   String licenseBusinessPrices(
     String monthlyPrice,
     String yearlyMonthlyPrice,
@@ -44782,7 +44782,7 @@ abstract class AppLocalizations {
   /// **'This server\'s license has expired, so new bot runs are paused. Your data is safe. Renew the license to start bots again.'**
   String get licenseErrorExpired;
 
-  /// Name of the free edition of a self-hosted Casama server, shown as the server's license type.
+  /// Name of the free edition of a self-hosted RoliBot server, shown as the server's license type.
   ///
   /// In en, this message translates to:
   /// **'Personal'**
@@ -44794,7 +44794,7 @@ abstract class AppLocalizations {
   /// **'Trial'**
   String get licenseEditionTrial;
 
-  /// Name of the paid edition of a self-hosted Casama server, shown as the server's license type.
+  /// Name of the paid edition of a self-hosted RoliBot server, shown as the server's license type.
   ///
   /// In en, this message translates to:
   /// **'Business'**
@@ -44833,13 +44833,13 @@ abstract class AppLocalizations {
   /// No description provided for @setupLicenseBody.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with your Casama account to get the free personal license for this server: one person, personal use. You can also do it later.'**
+  /// **'Sign in with your RoliBot account to get the free personal license for this server: one person, personal use. You can also do it later.'**
   String get setupLicenseBody;
 
   /// No description provided for @setupLicenseSignIn.
   ///
   /// In en, this message translates to:
-  /// **'Sign In with Casama'**
+  /// **'Sign In with RoliBot'**
   String get setupLicenseSignIn;
 
   /// No description provided for @setupLicenseReady.
@@ -44869,7 +44869,7 @@ abstract class AppLocalizations {
   /// No description provided for @setupDockerMissingBodyWindows.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s server runs inside Docker Desktop, a free app that uses WSL 2 to keep it separate from the rest of your PC.'**
+  /// **'RoliBot\'s server runs inside Docker Desktop, a free app that uses WSL 2 to keep it separate from the rest of your PC.'**
   String get setupDockerMissingBodyWindows;
 
   /// No description provided for @setupDockerStep1Windows.
@@ -45247,19 +45247,19 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud'**
+  /// **'RoliBot Cloud'**
   String get shCloudTitle;
 
   /// No description provided for @shCloudScreenTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud models'**
+  /// **'RoliBot Cloud models'**
   String get shCloudScreenTitle;
 
   /// No description provided for @shCloudPitch.
   ///
   /// In en, this message translates to:
-  /// **'Casama\'s models, no keys to manage. Paid by a Casama Cloud plan.'**
+  /// **'RoliBot\'s models, no keys to manage. Paid by a RoliBot Cloud plan.'**
   String get shCloudPitch;
 
   /// No description provided for @shCloudTurnOn.
@@ -45277,7 +45277,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudMemberState.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud, paid by {workspace}'**
+  /// **'RoliBot Cloud, paid by {workspace}'**
   String shCloudMemberState(String workspace);
 
   /// No description provided for @shCloudMemberOff.
@@ -45295,13 +45295,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudSignInBody.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with your Casama account to choose who pays for Casama Cloud models. Your bots, chats and memory stay on this server.'**
+  /// **'Sign in with your RoliBot account to choose who pays for RoliBot Cloud models. Your bots, chats and memory stay on this server.'**
   String get shCloudSignInBody;
 
   /// No description provided for @shCloudSignedInAs.
   ///
   /// In en, this message translates to:
-  /// **'Signed in to Casama Cloud as {email}'**
+  /// **'Signed in to RoliBot Cloud as {email}'**
   String shCloudSignedInAs(String email);
 
   /// No description provided for @shCloudOtherAccount.
@@ -45325,13 +45325,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudPayerBody.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud models are paid by a Casama Cloud workspace you own or run. Its plan, included usage and daily limit are shared with everything else it uses.'**
+  /// **'RoliBot Cloud models are paid by a RoliBot Cloud workspace you own or run. Its plan, included usage and daily limit are shared with everything else it uses.'**
   String get shCloudPayerBody;
 
   /// No description provided for @shCloudPayerNone.
   ///
   /// In en, this message translates to:
-  /// **'You don\'t run a Casama Cloud workspace yet. Make one to pay from; it starts empty.'**
+  /// **'You don\'t run a RoliBot Cloud workspace yet. Make one to pay from; it starts empty.'**
   String get shCloudPayerNone;
 
   /// No description provided for @shCloudCreateWorkspace.
@@ -45367,7 +45367,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudPlanBody.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud models come with any Casama Cloud plan: the same included usage, daily limit and top-ups as on Cloud. No separate price for self-hosting.'**
+  /// **'RoliBot Cloud models come with any RoliBot Cloud plan: the same included usage, daily limit and top-ups as on Cloud. No separate price for self-hosting.'**
   String get shCloudPlanBody;
 
   /// No description provided for @shCloudTryFirst.
@@ -45379,13 +45379,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudTryFirstBody.
   ///
   /// In en, this message translates to:
-  /// **'Free usage to try: about {amount} of messages, once per Casama account. Nothing to buy.'**
+  /// **'Free usage to try: about {amount} of messages, once per RoliBot account. Nothing to buy.'**
   String shCloudTryFirstBody(String amount);
 
   /// No description provided for @shCloudTrialUsed.
   ///
   /// In en, this message translates to:
-  /// **'The free usage to try is used up on this Casama account. Choose a plan to carry on.'**
+  /// **'The free usage to try is used up on this RoliBot account. Choose a plan to carry on.'**
   String get shCloudTrialUsed;
 
   /// No description provided for @shCloudIntervalWeek.
@@ -45463,7 +45463,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudConnecting.
   ///
   /// In en, this message translates to:
-  /// **'Connecting this server to Casama Cloud…'**
+  /// **'Connecting this server to RoliBot Cloud…'**
   String get shCloudConnecting;
 
   /// No description provided for @shCloudLoading.
@@ -45523,13 +45523,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudReviewNoBots.
   ///
   /// In en, this message translates to:
-  /// **'This server has no bots yet. New bots can use Casama Cloud.'**
+  /// **'This server has no bots yet. New bots can use RoliBot Cloud.'**
   String get shCloudReviewNoBots;
 
   /// No description provided for @shCloudReviewDefault.
   ///
   /// In en, this message translates to:
-  /// **'New bots use Casama Cloud too'**
+  /// **'New bots use RoliBot Cloud too'**
   String get shCloudReviewDefault;
 
   /// No description provided for @shCloudFromTo.
@@ -45541,13 +45541,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudToCloud.
   ///
   /// In en, this message translates to:
-  /// **'{model} (Casama Cloud)'**
+  /// **'{model} (RoliBot Cloud)'**
   String shCloudToCloud(String model);
 
   /// No description provided for @shCloudCloudModel.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud\'s model'**
+  /// **'RoliBot Cloud\'s model'**
   String get shCloudCloudModel;
 
   /// No description provided for @shCloudNoKeyYet.
@@ -45601,7 +45601,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudJobMemoryOptIn.
   ///
   /// In en, this message translates to:
-  /// **'Use Casama Cloud for memory too'**
+  /// **'Use RoliBot Cloud for memory too'**
   String get shCloudJobMemoryOptIn;
 
   /// No description provided for @shCloudJobMemoryOptInHelp.
@@ -45619,13 +45619,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudWhatGoes.
   ///
   /// In en, this message translates to:
-  /// **'What goes to Casama Cloud'**
+  /// **'What goes to RoliBot Cloud'**
   String get shCloudWhatGoes;
 
   /// No description provided for @shCloudReviewPrivacy.
   ///
   /// In en, this message translates to:
-  /// **'Messages to the model pass through Casama Cloud and aren\'t stored. Usage (model, tokens, cost) shows on your Cloud bill. Bots, chats, memory, files and computers stay on this server.'**
+  /// **'Messages to the model pass through RoliBot Cloud and aren\'t stored. Usage (model, tokens, cost) shows on your Cloud bill. Bots, chats, memory, files and computers stay on this server.'**
   String get shCloudReviewPrivacy;
 
   /// No description provided for @shCloudWhatGoesLink.
@@ -45637,7 +45637,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudFallback.
   ///
   /// In en, this message translates to:
-  /// **'If Casama Cloud runs out or can\'t be reached, use my own key'**
+  /// **'If RoliBot Cloud runs out or can\'t be reached, use my own key'**
   String get shCloudFallback;
 
   /// No description provided for @shCloudFallbackHelp.
@@ -45649,13 +45649,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudSeatsNote.
   ///
   /// In en, this message translates to:
-  /// **'{used} people use this server and the {plan} plan covers {seats}. Each extra person is billed at Casama Cloud\'s extra-person price.'**
+  /// **'{used} people use this server and the {plan} plan covers {seats}. Each extra person is billed at RoliBot Cloud\'s extra-person price.'**
   String shCloudSeatsNote(int used, String plan, int seats);
 
   /// No description provided for @shCloudApply.
   ///
   /// In en, this message translates to:
-  /// **'Turn On Casama Cloud'**
+  /// **'Turn On RoliBot Cloud'**
   String get shCloudApply;
 
   /// No description provided for @shCloudPickOne.
@@ -45715,13 +45715,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudDoneTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud is on'**
+  /// **'RoliBot Cloud is on'**
   String get shCloudDoneTitle;
 
   /// No description provided for @shCloudDoneBody.
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =0{New bots use Casama Cloud.} =1{1 bot now uses Casama Cloud.} other{{count} bots now use Casama Cloud.}} Usage shows on this server\'s Usage screen and on your Cloud bill.'**
+  /// **'{count, plural, =0{New bots use RoliBot Cloud.} =1{1 bot now uses RoliBot Cloud.} other{{count} bots now use RoliBot Cloud.}} Usage shows on this server\'s Usage screen and on your Cloud bill.'**
   String shCloudDoneBody(int count);
 
   /// No description provided for @shCloudSayHi.
@@ -45775,7 +45775,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudPriceNote.
   ///
   /// In en, this message translates to:
-  /// **'At the price Casama Cloud charges. The same calls show on your Cloud bill under this server\'s name.'**
+  /// **'At the price RoliBot Cloud charges. The same calls show on your Cloud bill under this server\'s name.'**
   String get shCloudPriceNote;
 
   /// No description provided for @shCloudYourToday.
@@ -45787,13 +45787,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudWarnIncluded.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud has used 80% of this month\'s included usage.'**
+  /// **'RoliBot Cloud has used 80% of this month\'s included usage.'**
   String get shCloudWarnIncluded;
 
   /// No description provided for @shCloudWarnDaily.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud has used 80% of today\'s limit.'**
+  /// **'RoliBot Cloud has used 80% of today\'s limit.'**
   String get shCloudWarnDaily;
 
   /// No description provided for @shCloudTopUp.
@@ -45811,61 +45811,61 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudStopOutOfCredits.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud is out of usage for this month.'**
+  /// **'RoliBot Cloud is out of usage for this month.'**
   String get shCloudStopOutOfCredits;
 
   /// No description provided for @shCloudStopDailyCap.
   ///
   /// In en, this message translates to:
-  /// **'Today\'s Casama Cloud limit is used up. It resets at {time}.'**
+  /// **'Today\'s RoliBot Cloud limit is used up. It resets at {time}.'**
   String shCloudStopDailyCap(String time);
 
   /// No description provided for @shCloudStopDailyCapSoon.
   ///
   /// In en, this message translates to:
-  /// **'Today\'s Casama Cloud limit is used up. It resets tomorrow.'**
+  /// **'Today\'s RoliBot Cloud limit is used up. It resets tomorrow.'**
   String get shCloudStopDailyCapSoon;
 
   /// No description provided for @shCloudStopPlanRequired.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud needs a plan on {workspace}.'**
+  /// **'RoliBot Cloud needs a plan on {workspace}.'**
   String shCloudStopPlanRequired(String workspace);
 
   /// No description provided for @shCloudStopPlanEnded.
   ///
   /// In en, this message translates to:
-  /// **'The Casama Cloud plan on {workspace} ended.'**
+  /// **'The RoliBot Cloud plan on {workspace} ended.'**
   String shCloudStopPlanEnded(String workspace);
 
   /// No description provided for @shCloudStopSeats.
   ///
   /// In en, this message translates to:
-  /// **'The plan on {workspace} doesn\'t cover everyone using Casama Cloud here.'**
+  /// **'The plan on {workspace} doesn\'t cover everyone using RoliBot Cloud here.'**
   String shCloudStopSeats(String workspace);
 
   /// No description provided for @shCloudStopMemberLimit.
   ///
   /// In en, this message translates to:
-  /// **'You\'ve reached today\'s Casama Cloud limit on this server.'**
+  /// **'You\'ve reached today\'s RoliBot Cloud limit on this server.'**
   String get shCloudStopMemberLimit;
 
   /// No description provided for @shCloudStopMemberNotAllowed.
   ///
   /// In en, this message translates to:
-  /// **'Your admin hasn\'t turned on Casama Cloud for you.'**
+  /// **'Your admin hasn\'t turned on RoliBot Cloud for you.'**
   String get shCloudStopMemberNotAllowed;
 
   /// No description provided for @shCloudStopDisconnected.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud was disconnected from this server.'**
+  /// **'RoliBot Cloud was disconnected from this server.'**
   String get shCloudStopDisconnected;
 
   /// No description provided for @shCloudStopUnreachable.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud can\'t be reached right now. Trying again.'**
+  /// **'RoliBot Cloud can\'t be reached right now. Trying again.'**
   String get shCloudStopUnreachable;
 
   /// No description provided for @shCloudSeePlans.
@@ -45889,7 +45889,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudAskAdminBody.
   ///
   /// In en, this message translates to:
-  /// **'Only an admin of this server can change Casama Cloud. Ask one of them; bots and routines carry on by themselves once it\'s fixed.'**
+  /// **'Only an admin of this server can change RoliBot Cloud. Ask one of them; bots and routines carry on by themselves once it\'s fixed.'**
   String get shCloudAskAdminBody;
 
   /// No description provided for @shCloudReconnect.
@@ -45913,7 +45913,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudUseOwnKeyBody.
   ///
   /// In en, this message translates to:
-  /// **'While Casama Cloud can\'t answer, bots answer with your own key, and each such answer says so. Turn it off any time on this screen.'**
+  /// **'While RoliBot Cloud can\'t answer, bots answer with your own key, and each such answer says so. Turn it off any time on this screen.'**
   String get shCloudUseOwnKeyBody;
 
   /// No description provided for @shCloudAddKeyFirst.
@@ -45943,7 +45943,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudMemberNotice.
   ///
   /// In en, this message translates to:
-  /// **'Messages to the model now pass through Casama Cloud, paid by {workspace}.'**
+  /// **'Messages to the model now pass through RoliBot Cloud, paid by {workspace}.'**
   String shCloudMemberNotice(String workspace);
 
   /// No description provided for @shCloudGotIt.
@@ -45979,7 +45979,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudFallbackSection.
   ///
   /// In en, this message translates to:
-  /// **'When Casama Cloud can\'t answer'**
+  /// **'When RoliBot Cloud can\'t answer'**
   String get shCloudFallbackSection;
 
   /// No description provided for @shCloudTurnOff.
@@ -45991,7 +45991,7 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudOffTitle.
   ///
   /// In en, this message translates to:
-  /// **'Turn off Casama Cloud?'**
+  /// **'Turn off RoliBot Cloud?'**
   String get shCloudOffTitle;
 
   /// No description provided for @shCloudOffBody.
@@ -46003,13 +46003,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudOffBotsNone.
   ///
   /// In en, this message translates to:
-  /// **'No bots use Casama Cloud right now.'**
+  /// **'No bots use RoliBot Cloud right now.'**
   String get shCloudOffBotsNone;
 
   /// No description provided for @shCloudOffDoneTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud is off'**
+  /// **'RoliBot Cloud is off'**
   String get shCloudOffDoneTitle;
 
   /// No description provided for @shCloudOffBackTo.
@@ -46033,13 +46033,13 @@ abstract class AppLocalizations {
   /// No description provided for @shCloudSignInAgain.
   ///
   /// In en, this message translates to:
-  /// **'Your Casama Cloud sign-in ended. Sign in again to carry on.'**
+  /// **'Your RoliBot Cloud sign-in ended. Sign in again to carry on.'**
   String get shCloudSignInAgain;
 
   /// No description provided for @cloudAccountSection.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud account'**
+  /// **'RoliBot Cloud account'**
   String get cloudAccountSection;
 
   /// No description provided for @cloudAccountRow.
@@ -46051,49 +46051,49 @@ abstract class AppLocalizations {
   /// No description provided for @cloudAccountRowHelp.
   ///
   /// In en, this message translates to:
-  /// **'Used for this server\'s license and Casama Cloud models'**
+  /// **'Used for this server\'s license and RoliBot Cloud models'**
   String get cloudAccountRowHelp;
 
   /// No description provided for @cloudAccountSignOut.
   ///
   /// In en, this message translates to:
-  /// **'Sign Out of Casama Cloud'**
+  /// **'Sign Out of RoliBot Cloud'**
   String get cloudAccountSignOut;
 
   /// No description provided for @cloudAccountSignOutBody.
   ///
   /// In en, this message translates to:
-  /// **'This device forgets your Casama Cloud sign-in. This server, its license and Casama Cloud models keep working.'**
+  /// **'This device forgets your RoliBot Cloud sign-in. This server, its license and RoliBot Cloud models keep working.'**
   String get cloudAccountSignOutBody;
 
   /// No description provided for @cloudAccountDelete.
   ///
   /// In en, this message translates to:
-  /// **'Delete Casama Cloud Account'**
+  /// **'Delete RoliBot Cloud Account'**
   String get cloudAccountDelete;
 
   /// No description provided for @cloudAccountDeleteHelp.
   ///
   /// In en, this message translates to:
-  /// **'Deletes your account on Casama Cloud. This server and its data stay.'**
+  /// **'Deletes your account on RoliBot Cloud. This server and its data stay.'**
   String get cloudAccountDeleteHelp;
 
-  /// Text of the sheet that deletes the Casama Cloud account, above the field where the person types their email. Deleting the account cancels a subscription bought on the web by itself, but not one bought in the App Store or Google Play: the person cancels that in the store. {email} is their email address.
+  /// Text of the sheet that deletes the RoliBot Cloud account, above the field where the person types their email. Deleting the account cancels a subscription bought on the web by itself, but not one bought in the App Store or Google Play: the person cancels that in the store. {email} is their email address.
   ///
   /// In en, this message translates to:
-  /// **'Type {email} to delete your Casama Cloud account. Cloud workspaces only you own go with it, and Casama Cloud models stop on servers they pay for. A plan you bought on the web is cancelled automatically. A plan bought in the App Store or Google Play isn\'t: cancel it in that store.'**
+  /// **'Type {email} to delete your RoliBot Cloud account. Cloud workspaces only you own go with it, and RoliBot Cloud models stop on servers they pay for. A plan you bought on the web is cancelled automatically. A plan bought in the App Store or Google Play isn\'t: cancel it in that store.'**
   String cloudAccountDeleteConfirm(String email);
 
   /// No description provided for @cloudAccountDeleted.
   ///
   /// In en, this message translates to:
-  /// **'Your Casama Cloud account is deleted. Its data is removed for good on {date}.'**
+  /// **'Your RoliBot Cloud account is deleted. Its data is removed for good on {date}.'**
   String cloudAccountDeleted(String date);
 
   /// No description provided for @wsMoveSettingsToCloud.
   ///
   /// In en, this message translates to:
-  /// **'Move to Casama Cloud'**
+  /// **'Move to RoliBot Cloud'**
   String get wsMoveSettingsToCloud;
 
   /// No description provided for @wsMoveSettingsToServer.
@@ -46123,13 +46123,13 @@ abstract class AppLocalizations {
   /// No description provided for @wsMoveCloudOption.
   ///
   /// In en, this message translates to:
-  /// **'Move to Casama Cloud'**
+  /// **'Move to RoliBot Cloud'**
   String get wsMoveCloudOption;
 
   /// No description provided for @wsMoveCloudOptionHelp.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with your Casama account and pick where it goes.'**
+  /// **'Sign in with your RoliBot account and pick where it goes.'**
   String get wsMoveCloudOptionHelp;
 
   /// No description provided for @wsMoveServerOption.
@@ -46147,7 +46147,7 @@ abstract class AppLocalizations {
   /// No description provided for @wsMoveInstallServer.
   ///
   /// In en, this message translates to:
-  /// **'Install Casama Server'**
+  /// **'Install RoliBot Server'**
   String get wsMoveInstallServer;
 
   /// No description provided for @wsMoveInstallServerHelp.
@@ -46189,7 +46189,7 @@ abstract class AppLocalizations {
   /// No description provided for @wsMoveCloudNewHelp.
   ///
   /// In en, this message translates to:
-  /// **'Starts empty on Casama Cloud, named {name}.'**
+  /// **'Starts empty on RoliBot Cloud, named {name}.'**
   String wsMoveCloudNewHelp(String name);
 
   /// The server adds the suffix (moved) in English to clashing names, whatever the app language: keep “(moved)” exactly, in English.
@@ -46405,7 +46405,7 @@ abstract class AppLocalizations {
   /// No description provided for @wsMoveNeedsPlan.
   ///
   /// In en, this message translates to:
-  /// **'{plan} fits it. Choose it on Casama Cloud, then check again.'**
+  /// **'{plan} fits it. Choose it on RoliBot Cloud, then check again.'**
   String wsMoveNeedsPlan(String plan);
 
   /// No description provided for @wsMoveOverLine.
@@ -46597,7 +46597,7 @@ abstract class AppLocalizations {
   /// No description provided for @wsMoveAfterCloudModels.
   ///
   /// In en, this message translates to:
-  /// **'Connect Casama Cloud models in Settings, or pick another model, for {n, plural, =1{1 bot} other{{n} bots}}'**
+  /// **'Connect RoliBot Cloud models in Settings, or pick another model, for {n, plural, =1{1 bot} other{{n} bots}}'**
   String wsMoveAfterCloudModels(int n);
 
   /// No description provided for @wsMoveAfterKeys.
@@ -46633,13 +46633,13 @@ abstract class AppLocalizations {
   /// No description provided for @wsMoveSubToCloud.
   ///
   /// In en, this message translates to:
-  /// **'Bots on Casama Cloud run on your Cloud plan. If you paid for a business license for this server, cancel it once you don\'t need it.'**
+  /// **'Bots on RoliBot Cloud run on your Cloud plan. If you paid for a business license for this server, cancel it once you don\'t need it.'**
   String get wsMoveSubToCloud;
 
   /// No description provided for @wsMoveSubFromCloud.
   ///
   /// In en, this message translates to:
-  /// **'Your Casama Cloud plan keeps renewing. Cancel it once you\'re settled on your own server.'**
+  /// **'Your RoliBot Cloud plan keeps renewing. Cancel it once you\'re settled on your own server.'**
   String get wsMoveSubFromCloud;
 
   /// No description provided for @wsMoveSubManage.
@@ -46657,7 +46657,7 @@ abstract class AppLocalizations {
   /// No description provided for @wsMovedBodyCloud.
   ///
   /// In en, this message translates to:
-  /// **'It\'s on Casama Cloud now. Sign in there to keep going. This copy is read-only.'**
+  /// **'It\'s on RoliBot Cloud now. Sign in there to keep going. This copy is read-only.'**
   String get wsMovedBodyCloud;
 
   /// No description provided for @wsMovedBodyServer.
@@ -46669,7 +46669,7 @@ abstract class AppLocalizations {
   /// No description provided for @wsMovedSignInCloud.
   ///
   /// In en, this message translates to:
-  /// **'Sign In to Casama Cloud'**
+  /// **'Sign In to RoliBot Cloud'**
   String get wsMovedSignInCloud;
 
   /// No description provided for @wsMovedOpenServer.
@@ -47239,7 +47239,7 @@ abstract class AppLocalizations {
   /// Title of an alarm a bot set, when it has no name of its own (iPhone).
   ///
   /// In en, this message translates to:
-  /// **'Casama Alarm'**
+  /// **'RoliBot Alarm'**
   String get notifAlarmTitle;
 
   /// Button that stops a ringing alarm (iPhone).
@@ -47329,7 +47329,7 @@ abstract class AppLocalizations {
   /// Control Center control, Android Quick Settings tile and Ask widget: opens quick ask.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama'**
+  /// **'Ask RoliBot'**
   String get widgetAskCasama;
 
   /// iPhone control description. Quick ask is the app's small ask box.
@@ -47365,7 +47365,7 @@ abstract class AppLocalizations {
   /// iPhone control description.
   ///
   /// In en, this message translates to:
-  /// **'Run the routine you pick, without opening Casama.'**
+  /// **'Run the routine you pick, without opening RoliBot.'**
   String get widgetControlRunDescription;
 
   /// Home screen widget text, used until the app has sent its own words. The ask field; {bot} is the bot's name.
@@ -47716,7 +47716,7 @@ abstract class AppLocalizations {
   /// **'Pick up to four, for the ones you start by hand'**
   String get widgetConfigRoutinesHint;
 
-  /// Android dialog for choosing what a widget shows. Option: let Casama choose.
+  /// Android dialog for choosing what a widget shows. Option: let RoliBot choose.
   ///
   /// In en, this message translates to:
   /// **'Automatic'**
@@ -47743,7 +47743,7 @@ abstract class AppLocalizations {
   /// Android dialog for choosing what a widget shows. Shown while signed out.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama and sign in, then choose here.'**
+  /// **'Open RoliBot and sign in, then choose here.'**
   String get widgetConfigSignedOut;
 
   /// Android dialog for choosing what a widget shows. Title. A canvas is something a bot put on a widget.
@@ -47764,142 +47764,142 @@ abstract class AppLocalizations {
   /// **'No canvases yet. Ask a bot to put something here.'**
   String get widgetConfigCanvasNone;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Tracking (ad measurement with Meta).
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Tracking (ad measurement with Meta).
   ///
   /// In en, this message translates to:
-  /// **'If you allow it, Casama tells Meta when you install, join or subscribe after seeing a Casama ad on Facebook or Instagram, so we can measure which ads work. Casama never shows ads and never shares your chats or files.'**
+  /// **'If you allow it, RoliBot tells Meta when you install, join or subscribe after seeing a RoliBot ad on Facebook or Instagram, so we can measure which ads work. RoliBot never shows ads and never shares your chats or files.'**
   String get iosUsageTracking;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Contacts. Device connections is a settings screen.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Contacts. Device connections is a settings screen.
   ///
   /// In en, this message translates to:
   /// **'Your bots can look up people you know, only when you turn on Contacts in Device connections.'**
   String get iosUsageContacts;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Photo library.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Photo library.
   ///
   /// In en, this message translates to:
-  /// **'Casama opens your photo library when you choose a photo to send to a bot or for your profile.'**
+  /// **'RoliBot opens your photo library when you choose a photo to send to a bot or for your profile.'**
   String get iosUsagePhotoLibrary;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Location, also in the background.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Location, also in the background.
   ///
   /// In en, this message translates to:
-  /// **'Tell your bots when you arrive at or leave your named places, even when Casama is closed. Only the place name and time are shared, never your route.'**
+  /// **'Tell your bots when you arrive at or leave your named places, even when RoliBot is closed. Only the place name and time are shared, never your route.'**
   String get iosUsageLocationAlways;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks for location while the app is in use. Two uses: saving the current spot as a named place, and working out travel time so a bot can say it's time to leave for a calendar event. 'Places' is a switch on the Device connections settings screen. Write it the way Apple writes permission prompts.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks for location while the app is in use. Two uses: saving the current spot as a named place, and working out travel time so a bot can say it's time to leave for a calendar event. 'Places' is a switch on the Device connections settings screen. Write it the way Apple writes permission prompts.
   ///
   /// In en, this message translates to:
   /// **'Save places you name, such as Home or Work, and let your bots remind you when to leave for your next appointment. Used only if you turn on Places in Device connections.'**
   String get iosUsageLocationWhenInUse;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Camera.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Camera.
   ///
   /// In en, this message translates to:
-  /// **'Casama uses the camera when you take a photo to send to a bot or for your profile.'**
+  /// **'RoliBot uses the camera when you take a photo to send to a bot or for your profile.'**
   String get iosUsageCamera;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Calendar.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Calendar.
   ///
   /// In en, this message translates to:
   /// **'Your bots can answer questions about your schedule and add events, only when you turn on Calendar in Device connections.'**
   String get iosUsageCalendars;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Speech recognition.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Speech recognition.
   ///
   /// In en, this message translates to:
-  /// **'When Casama\'s dictation service can\'t be reached, your device\'s own speech recognition turns what you say into text.'**
+  /// **'When RoliBot\'s dictation service can\'t be reached, your device\'s own speech recognition turns what you say into text.'**
   String get iosUsageSpeech;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Alarms and timers.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Alarms and timers.
   ///
   /// In en, this message translates to:
   /// **'Your bots can set alarms and timers that ring through silent mode, only when you allow Alarms in Device connections.'**
   String get iosUsageAlarmKit;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Apple Home (HomeKit).
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Apple Home (HomeKit).
   ///
   /// In en, this message translates to:
   /// **'Your bots can check and control your HomeKit home when you allow Home in Device connections; changes always ask for approval first.'**
   String get iosUsageHomeKit;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Microphone. Gemini and OpenAI are company products.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Microphone. Gemini and OpenAI are company products.
   ///
   /// In en, this message translates to:
-  /// **'Casama uses the microphone for dictation and live calls with your bots. Only after you agree, your voice goes to AI providers to answer you: Google Gemini for calls, OpenAI to turn dictation into text.'**
+  /// **'RoliBot uses the microphone for dictation and live calls with your bots. Only after you agree, your voice goes to AI providers to answer you: Google Gemini for calls, OpenAI to turn dictation into text.'**
   String get iosUsageMicrophone;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Writing Apple Health data.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Writing Apple Health data.
   ///
   /// In en, this message translates to:
-  /// **'Casama only reads Apple Health data; it never writes to it.'**
+  /// **'RoliBot only reads Apple Health data; it never writes to it.'**
   String get iosUsageHealthUpdate;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Face ID.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Face ID.
   ///
   /// In en, this message translates to:
-  /// **'Casama uses Face ID to unlock the app when you turn on the app lock, and to confirm risky actions.'**
+  /// **'RoliBot uses Face ID to unlock the app when you turn on the app lock, and to confirm risky actions.'**
   String get iosUsageFaceId;
 
-  /// System permission prompt on iPhone and iPad: why Casama asks. Reading Apple Health data.
+  /// System permission prompt on iPhone and iPad: why RoliBot asks. Reading Apple Health data.
   ///
   /// In en, this message translates to:
-  /// **'Your bots can see daily summaries of your sleep, activity, workouts and heart from Apple Health, only when you turn on Apple Health in Device connections. Casama never writes to Apple Health and never uses it for ads.'**
+  /// **'Your bots can see daily summaries of your sleep, activity, workouts and heart from Apple Health, only when you turn on Apple Health in Device connections. RoliBot never writes to Apple Health and never uses it for ads.'**
   String get iosUsageHealthShare;
 
-  /// System permission prompt on Apple Watch: why Casama records the microphone.
+  /// System permission prompt on Apple Watch: why RoliBot records the microphone.
   ///
   /// In en, this message translates to:
-  /// **'Casama records your voice when you ask a bot something and sends it to your Casama server, where an AI provider (OpenAI, on Casama Cloud) turns it into text for your bot.'**
+  /// **'RoliBot records your voice when you ask a bot something and sends it to your RoliBot server, where an AI provider (OpenAI, on RoliBot Cloud) turns it into text for your bot.'**
   String get iosUsageWatchMicrophone;
 
-  /// System permission prompt on the Mac: why Casama asks. Contacts.
+  /// System permission prompt on the Mac: why RoliBot asks. Contacts.
   ///
   /// In en, this message translates to:
   /// **'Your bots can look up people you know, only when you turn on Contacts in Device connections.'**
   String get macUsageContacts;
 
-  /// System permission prompt on the Mac: why Casama asks. Speech recognition.
+  /// System permission prompt on the Mac: why RoliBot asks. Speech recognition.
   ///
   /// In en, this message translates to:
-  /// **'When Casama\'s dictation service can\'t be reached, your device\'s own speech recognition turns what you say into text.'**
+  /// **'When RoliBot\'s dictation service can\'t be reached, your device\'s own speech recognition turns what you say into text.'**
   String get macUsageSpeech;
 
-  /// System permission prompt on the Mac: why Casama asks. Microphone.
+  /// System permission prompt on the Mac: why RoliBot asks. Microphone.
   ///
   /// In en, this message translates to:
-  /// **'Casama uses the microphone for dictation and live calls with your bots. Only after you agree, your voice goes to AI providers to answer you: Google Gemini for calls, OpenAI to turn dictation into text.'**
+  /// **'RoliBot uses the microphone for dictation and live calls with your bots. Only after you agree, your voice goes to AI providers to answer you: Google Gemini for calls, OpenAI to turn dictation into text.'**
   String get macUsageMicrophone;
 
-  /// System permission prompt on the Mac: why Casama asks. Reading other apps' window titles. Quick ask is the app's small ask box.
+  /// System permission prompt on the Mac: why RoliBot asks. Reading other apps' window titles. Quick ask is the app's small ask box.
   ///
   /// In en, this message translates to:
   /// **'Quick ask reads the front window\'s title and your browser\'s current tab, only when you press the shortcut.'**
   String get macUsageAppleEvents;
 
-  /// Name of the bots' computers in the Files app and Finder. Casama is the brand.
+  /// Name of the bots' computers in the Files app and Finder. RoliBot is the brand.
   ///
   /// In en, this message translates to:
-  /// **'Casama Computers'**
+  /// **'RoliBot Computers'**
   String get nativeNameFileProvider;
 
-  /// Name of the notification extension on iPhone. Casama is the brand.
+  /// Name of the notification extension on iPhone. RoliBot is the brand.
   ///
   /// In en, this message translates to:
-  /// **'Casama Notifications'**
+  /// **'RoliBot Notifications'**
   String get nativeNameNotifications;
 
-  /// Name of the Safari extension. Casama and Safari are brands.
+  /// Name of the Safari extension. RoliBot and Safari are brands.
   ///
   /// In en, this message translates to:
-  /// **'Casama for Safari'**
+  /// **'RoliBot for Safari'**
   String get nativeNameSafari;
 
   /// Name in the Share menu, Finder Quick Actions and the Services menu on the Mac.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama'**
+  /// **'Ask RoliBot'**
   String get nativeNameAskCasama;
 
   /// Fallback name of a bot's computer in Files and Finder.
@@ -47911,16 +47911,16 @@ abstract class AppLocalizations {
   /// Safari extension on iPhone, shown when it can't sign in by itself. Keep the arrows; use the app's own names for Settings and Sign In on Another Device.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama on this device -> Settings -> Sign In on Another Device, or paste a sign-in link below.'**
+  /// **'Open RoliBot on this device -> Settings -> Sign In on Another Device, or paste a sign-in link below.'**
   String get nativeSafariSignInIos;
 
   /// Safari extension on the Mac, shown when it can't sign in by itself. Keep the arrows; use the app's own names for Settings and Sign In on Another Device.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama on this Mac -> Settings -> Sign In on Another Device, or paste a sign-in link below.'**
+  /// **'Open RoliBot on this Mac -> Settings -> Sign In on Another Device, or paste a sign-in link below.'**
   String get nativeSafariSignInMac;
 
-  /// Linux app launcher: one-line description of Casama.
+  /// Linux app launcher: one-line description of RoliBot.
   ///
   /// In en, this message translates to:
   /// **'Bots that do the work, on every screen you own'**
@@ -48331,7 +48331,7 @@ abstract class AppLocalizations {
   /// Item in the Mac app's Help menu that opens the online help pages, like 'Safari Help' in other apps. Not the name of the support assistant (casamaHelp). Use the wording macOS itself uses for an app's help item.
   ///
   /// In en, this message translates to:
-  /// **'Casama Help'**
+  /// **'RoliBot Help'**
   String get macMenuCasamaHelp;
 
   /// Mac menu bar item. Use the wording macOS itself uses.
@@ -48364,7 +48364,7 @@ abstract class AppLocalizations {
   /// **'Canvas'**
   String get siriCanvas;
 
-  /// Siri, Shortcuts and App Intents on Apple devices. Option: let Casama choose.
+  /// Siri, Shortcuts and App Intents on Apple devices. Option: let RoliBot choose.
   ///
   /// In en, this message translates to:
   /// **'Automatic'**
@@ -48415,7 +48415,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama'**
+  /// **'Open RoliBot'**
   String get siriOpenCasama;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Parameter name: which screen to open.
@@ -48445,7 +48445,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Runs the routine you pick, without opening Casama.'**
+  /// **'Runs the routine you pick, without opening RoliBot.'**
   String get siriRunRoutineControlDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title: a button pressed during a call.
@@ -48529,7 +48529,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Watch action title.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama'**
+  /// **'Ask RoliBot'**
   String get siriAskCasama;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Watch action description.
@@ -48559,7 +48559,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri says this as the app comes forward.
   ///
   /// In en, this message translates to:
-  /// **'Opening Casama to finish.'**
+  /// **'Opening RoliBot to finish.'**
   String get siriOpeningToFinish;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Property name.
@@ -48583,25 +48583,25 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Subtitle of a bot.
   ///
   /// In en, this message translates to:
-  /// **'A bot in Casama, an AI assistant you chat with'**
+  /// **'A bot in RoliBot, an AI assistant you chat with'**
   String get siriBotSubtitle;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Subtitle of a routine; {bot} is a name.
   ///
   /// In en, this message translates to:
-  /// **'A routine {bot} runs in Casama'**
+  /// **'A routine {bot} runs in RoliBot'**
   String siriRoutineSubtitle(String bot);
 
   /// Siri, Shortcuts and App Intents on Apple devices. Subtitle of a chat; {bot} is a name.
   ///
   /// In en, this message translates to:
-  /// **'A chat with {bot} in Casama'**
+  /// **'A chat with {bot} in RoliBot'**
   String siriChatSubtitle(String bot);
 
   /// Siri, Shortcuts and App Intents on Apple devices. Spotlight search result description.
   ///
   /// In en, this message translates to:
-  /// **'Bot in Casama'**
+  /// **'Bot in RoliBot'**
   String get siriBotInCasama;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Spotlight search result description.
@@ -48643,7 +48643,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Sends a question to one of your Casama bots (AI assistants) in a new chat and reads the reply back. With no bot named, the bot you talked to last answers.'**
+  /// **'Sends a question to one of your RoliBot bots (AI assistants) in a new chat and reads the reply back. With no bot named, the bot you talked to last answers.'**
   String get siriAskBotDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action category.
@@ -48697,7 +48697,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Runs one of your Casama bots\' routines now. The result arrives in the app and as a notification, as it does when the routine runs on its own.'**
+  /// **'Runs one of your RoliBot bots\' routines now. The result arrives in the app and as a notification, as it does when the routine runs on its own.'**
   String get siriRunRoutineDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Parameter description.
@@ -48721,7 +48721,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Says how many things in Casama are waiting for you: a bot\'s request for your OK, a takeover, a suggestion. Answer them in the app.'**
+  /// **'Says how many things in RoliBot are waiting for you: a bot\'s request for your OK, a takeover, a suggestion. Answer them in the app.'**
   String get siriWhatNeedsMeDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
@@ -48733,13 +48733,13 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Opens your chat with one of your Casama bots.'**
+  /// **'Opens your chat with one of your RoliBot bots.'**
   String get siriOpenBotDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Opens a Casama bot\'s chat.'**
+  /// **'Opens a RoliBot bot\'s chat.'**
   String get siriOpenBotPersonDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
@@ -48751,7 +48751,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Opens one of your chats with a Casama bot.'**
+  /// **'Opens one of your chats with a RoliBot bot.'**
   String get siriOpenChatDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
@@ -48763,13 +48763,13 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Opens the bot that runs one of your Casama routines.'**
+  /// **'Opens the bot that runs one of your RoliBot routines.'**
   String get siriOpenRoutineDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action description. Action button is the iPhone's hardware button.
   ///
   /// In en, this message translates to:
-  /// **'Opens voice mode with one of your Casama bots. Available on the Action button.'**
+  /// **'Opens voice mode with one of your RoliBot bots. Available on the Action button.'**
   String get siriTalkDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
@@ -48781,7 +48781,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description. Shortcuts is Apple's app.
   ///
   /// In en, this message translates to:
-  /// **'Sends a question to a Casama bot and returns its reply text for chaining in Shortcuts.'**
+  /// **'Sends a question to a RoliBot bot and returns its reply text for chaining in Shortcuts.'**
   String get siriAskGetReplyDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
@@ -48793,7 +48793,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Returns the latest reply text from a Casama bot chat.'**
+  /// **'Returns the latest reply text from a RoliBot bot chat.'**
   String get siriGetLastReplyDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action title.
@@ -48805,7 +48805,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Action description.
   ///
   /// In en, this message translates to:
-  /// **'Wakes up a Casama computer after confirmation.'**
+  /// **'Wakes up a RoliBot computer after confirmation.'**
   String get siriStartComputerDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Parameter name.
@@ -48817,7 +48817,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Used inside "Start {computer}?" when no name was given.
   ///
   /// In en, this message translates to:
-  /// **'your Casama computer'**
+  /// **'your RoliBot computer'**
   String get siriYourComputer;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri asks to confirm.
@@ -48829,13 +48829,13 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri says this.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to start your computer.'**
+  /// **'Open RoliBot to start your computer.'**
   String get siriOpenToStartComputer;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Focus filter setting title.
   ///
   /// In en, this message translates to:
-  /// **'Set Casama Focus Filter'**
+  /// **'Set RoliBot Focus Filter'**
   String get siriFocusTitle;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Focus filter description. Focus is Apple's feature name.
@@ -48895,13 +48895,13 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool title.
   ///
   /// In en, this message translates to:
-  /// **'Ask a Casama bot'**
+  /// **'Ask a RoliBot bot'**
   String get siriToolAsk;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool description.
   ///
   /// In en, this message translates to:
-  /// **'Ask one of the person\'s Casama bots a question and return its reply.'**
+  /// **'Ask one of the person\'s RoliBot bots a question and return its reply.'**
   String get siriToolAskDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action category.
@@ -48913,7 +48913,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Parameter description.
   ///
   /// In en, this message translates to:
-  /// **'Which Casama bot to ask.'**
+  /// **'Which RoliBot bot to ask.'**
   String get siriToolBotDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Parameter description.
@@ -48925,13 +48925,13 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool title.
   ///
   /// In en, this message translates to:
-  /// **'Run a Casama routine'**
+  /// **'Run a RoliBot routine'**
   String get siriToolRun;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool description.
   ///
   /// In en, this message translates to:
-  /// **'Run a saved Casama routine after confirming with the person.'**
+  /// **'Run a saved RoliBot routine after confirming with the person.'**
   String get siriToolRunDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action category.
@@ -48955,31 +48955,31 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool title.
   ///
   /// In en, this message translates to:
-  /// **'What needs me in Casama'**
+  /// **'What needs me in RoliBot'**
   String get siriToolNeeds;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool description.
   ///
   /// In en, this message translates to:
-  /// **'Check how many approvals, takeovers or suggestions are waiting in Casama.'**
+  /// **'Check how many approvals, takeovers or suggestions are waiting in RoliBot.'**
   String get siriToolNeedsDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri says this.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to check what needs you.'**
+  /// **'Open RoliBot to check what needs you.'**
   String get siriOpenToCheck;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool title.
   ///
   /// In en, this message translates to:
-  /// **'Stop a Casama bot'**
+  /// **'Stop a RoliBot bot'**
   String get siriToolStop;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool description.
   ///
   /// In en, this message translates to:
-  /// **'Stop a bot that is currently running a task in Casama.'**
+  /// **'Stop a bot that is currently running a task in RoliBot.'**
   String get siriToolStopDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Parameter description.
@@ -48997,13 +48997,13 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool title.
   ///
   /// In en, this message translates to:
-  /// **'Call a Casama bot'**
+  /// **'Call a RoliBot bot'**
   String get siriToolCall;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri AI tool description.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama and start a live voice call with the chosen bot.'**
+  /// **'Open RoliBot and start a live voice call with the chosen bot.'**
   String get siriToolCallDescription;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Action category.
@@ -49069,19 +49069,19 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Siri says this.
   ///
   /// In en, this message translates to:
-  /// **'Casama sends to one bot at a time. Which bot?'**
+  /// **'RoliBot sends to one bot at a time. Which bot?'**
   String get siriErrorOneBot;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri says this.
   ///
   /// In en, this message translates to:
-  /// **'Siri can send words to a bot. Add files, pictures and places in Casama.'**
+  /// **'Siri can send words to a bot. Add files, pictures and places in RoliBot.'**
   String get siriErrorTextOnly;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri says this.
   ///
   /// In en, this message translates to:
-  /// **'I couldn\'t find that bot in Casama.'**
+  /// **'I couldn\'t find that bot in RoliBot.'**
   String get siriErrorNoBot;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Siri asks for the message.
@@ -49093,7 +49093,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Visual Intelligence result type.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama Bot'**
+  /// **'Ask RoliBot Bot'**
   String get siriAskCasamaBot;
 
   /// Siri, Shortcuts and App Intents on Apple devices. Visual Intelligence choice.
@@ -49105,7 +49105,7 @@ abstract class AppLocalizations {
   /// Siri, Shortcuts and App Intents on Apple devices. Visual Intelligence action title.
   ///
   /// In en, this message translates to:
-  /// **'Ask Casama about this'**
+  /// **'Ask RoliBot about this'**
   String get siriAskAboutThis;
 
   /// Siri phrase the person says; must be natural spoken language. {app} is the app's name.
@@ -49174,58 +49174,58 @@ abstract class AppLocalizations {
   /// **'Run my {routine} in {app}'**
   String siriPhraseRunMy(String routine, String app);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). Used at the start of a sentence when the bot's name is unknown.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). Used at the start of a sentence when the bot's name is unknown.
   ///
   /// In en, this message translates to:
   /// **'A bot'**
   String get siriABotSubject;
 
-  /// Android: what Gemini says or shows about Casama (App Functions). A request waits.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). A request waits.
   ///
   /// In en, this message translates to:
   /// **'{bot} needs your OK.'**
   String siriBotNeedsOk(String bot);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). A takeover waits.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). A takeover waits.
   ///
   /// In en, this message translates to:
   /// **'{bot} needs you to take over.'**
   String siriBotNeedsTakeOver(String bot);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). A suggestion waits.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). A suggestion waits.
   ///
   /// In en, this message translates to:
   /// **'{bot} has a suggestion.'**
   String siriBotHasSuggestion(String bot);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). Something else waits.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). Something else waits.
   ///
   /// In en, this message translates to:
   /// **'{bot} needs you.'**
   String siriBotNeedsYouLine(String bot);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). Exactly one request waits.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). Exactly one request waits.
   ///
   /// In en, this message translates to:
   /// **'One thing needs you.'**
   String get siriOneThingNeedsYou;
 
-  /// Android: what Gemini says or shows about Casama (App Functions). Two or more requests wait.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). Two or more requests wait.
   ///
   /// In en, this message translates to:
   /// **'{count} things need you.'**
   String siriCountThingsNeedYou(int count);
 
-  /// Android: what Gemini says or shows about Casama (App Functions). The phone is locked.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). The phone is locked.
   ///
   /// In en, this message translates to:
   /// **'Unlock your phone and try again.'**
   String get siriUnlockPhone;
 
-  /// Android: what Gemini says or shows about Casama (App Functions). The person turned Gemini access off. Gemini is Google's product.
+  /// Android: what Gemini says or shows about RoliBot (App Functions). The person turned Gemini access off. Gemini is Google's product.
   ///
   /// In en, this message translates to:
-  /// **'Gemini is turned off for Casama on this phone (Casama → Settings → Privacy).'**
+  /// **'Gemini is turned off for RoliBot on this phone (RoliBot → Settings → Privacy).'**
   String get siriGeminiOff;
 
   /// Primary button on a turn_on suggestion card. Enables a bot routine directly. Keep short (<= 16 chars) so it fits on one button.
@@ -49459,7 +49459,7 @@ abstract class AppLocalizations {
   /// Android notification body under a paused browser task: open the app to continue.
   ///
   /// In en, this message translates to:
-  /// **'Open Casama to carry on.'**
+  /// **'Open RoliBot to carry on.'**
   String get notifBrowserCarryOn;
 
   /// Admin → Server capacity: heading of a cloud computer provider's card. {name} is the provider, e.g. InstaBox.
@@ -50028,7 +50028,7 @@ abstract class AppLocalizations {
   /// No description provided for @payFeedbackPrompt.
   ///
   /// In en, this message translates to:
-  /// **'What would make Casama worth paying for to you?'**
+  /// **'What would make RoliBot worth paying for to you?'**
   String get payFeedbackPrompt;
 
   /// No description provided for @payFeedbackHint.
@@ -50946,7 +50946,7 @@ abstract class AppLocalizations {
   /// In-app check before a risky action (billing, keys, deleting the account) on Windows, where the system identity prompt is not used.
   ///
   /// In en, this message translates to:
-  /// **'This is a sensitive action, so Casama checks with you first. Continue only if you started it. To be asked for a PIN here instead, set one under App lock.'**
+  /// **'This is a sensitive action, so RoliBot checks with you first. Continue only if you started it. To be asked for a PIN here instead, set one under App lock.'**
   String get identityConfirmBody;
 
   /// In-app check before Take Control in Live View on Windows.
@@ -50976,7 +50976,7 @@ abstract class AppLocalizations {
   /// Settings: result of Check for updates when no newer version exists.
   ///
   /// In en, this message translates to:
-  /// **'Casama is up to date ({version}).'**
+  /// **'RoliBot is up to date ({version}).'**
   String updateCheckUpToDate(String version);
 
   /// Settings: Check for updates could not read the update feed.
@@ -51018,7 +51018,7 @@ abstract class AppLocalizations {
   /// No description provided for @snapMicNotAllowed.
   ///
   /// In en, this message translates to:
-  /// **'Casama can\'t use the microphone yet. Allow it in App Center → Casama → Permissions, or run: snap connect casama:audio-record'**
+  /// **'RoliBot can\'t use the microphone yet. Allow it in App Center → RoliBot → Permissions, or run: snap connect casama:audio-record'**
   String get snapMicNotAllowed;
 
   /// No description provided for @pinBot.
@@ -51465,10 +51465,10 @@ abstract class AppLocalizations {
   /// **'Page Appearance'**
   String get appBrowserPageAppearance;
 
-  /// Page appearance choice: pages follow Casama's light or dark theme.
+  /// Page appearance choice: pages follow RoliBot's light or dark theme.
   ///
   /// In en, this message translates to:
-  /// **'Follow Casama'**
+  /// **'Follow RoliBot'**
   String get appBrowserFollowCasama;
 
   /// Browser settings row and sheet title: when videos and audio may start by themselves.
@@ -51516,7 +51516,7 @@ abstract class AppLocalizations {
   /// Help under Block External App Links.
   ///
   /// In en, this message translates to:
-  /// **'Stops sites from redirecting out of Casama into other apps'**
+  /// **'Stops sites from redirecting out of RoliBot into other apps'**
   String get appBrowserBlockExternalHelp;
 
   /// Browser settings switch for pop-up windows.
@@ -51804,7 +51804,7 @@ abstract class AppLocalizations {
   /// Help under the sandbox provider heading when own providers are allowed.
   ///
   /// In en, this message translates to:
-  /// **'Choose where new bot computers run. Computers using your own API key are billed directly by that provider and cost \$0 in Casama computer hours.'**
+  /// **'Choose where new bot computers run. Computers using your own API key are billed directly by that provider and cost \$0 in RoliBot computer hours.'**
   String get sandboxByoHelp;
 
   /// Help under the sandbox provider heading when the server admin turned own providers off.
@@ -51894,19 +51894,19 @@ abstract class AppLocalizations {
   /// Shown when a provider is connected through sign-in.
   ///
   /// In en, this message translates to:
-  /// **'Casama refreshes your {provider} access automatically. No API key to copy or rotate.'**
+  /// **'RoliBot refreshes your {provider} access automatically. No API key to copy or rotate.'**
   String sandboxConnectedHelp(String provider);
 
   /// Shown before a provider account is connected through sign-in.
   ///
   /// In en, this message translates to:
-  /// **'Connect your {provider} account in one click without copying an API key. You choose which permissions Casama gets.'**
+  /// **'Connect your {provider} account in one click without copying an API key. You choose which permissions RoliBot gets.'**
   String sandboxConnectHelp(String provider);
 
-  /// Shown when a provider connection lacks permissions Casama needs.
+  /// Shown when a provider connection lacks permissions RoliBot needs.
   ///
   /// In en, this message translates to:
-  /// **'Missing permissions: {scopes}. Reconnect and keep them selected so Casama can start and stop computers.'**
+  /// **'Missing permissions: {scopes}. Reconnect and keep them selected so RoliBot can start and stop computers.'**
   String sandboxMissingScopes(String scopes);
 
   /// Shown while a provider sign-in is open in the browser.
@@ -51921,10 +51921,10 @@ abstract class AppLocalizations {
   /// **'Reconnect with {provider}'**
   String sandboxReconnectWith(String provider);
 
-  /// Desktop right-click context menu item on a web link: opens the link in Casama's in-app browser.
+  /// Desktop right-click context menu item on a web link: opens the link in RoliBot's in-app browser.
   ///
   /// In en, this message translates to:
-  /// **'Open in Casama'**
+  /// **'Open in RoliBot'**
   String get openLinkInCasama;
 
   /// On the chat card shown when a run stopped on today's free limit: what the next plan gives each day. {plan} is the plan's name (Plus, Pro, Max), never translated; {to} and {from} are dollar amounts.
@@ -52050,22 +52050,22 @@ abstract class AppLocalizations {
   /// Linux: confirmation dialog title when closing the window with active bots and no system tray host available.
   ///
   /// In en, this message translates to:
-  /// **'Close Casama?'**
+  /// **'Close RoliBot?'**
   String get linuxCloseConfirmTitle;
 
   /// Linux: confirmation dialog body explaining that closing the window quits the app when no system tray is available.
   ///
   /// In en, this message translates to:
-  /// **'No system tray is available on this desktop, so closing this window will quit Casama. Bots running on your server will keep working, but you won\'t see live updates or prompts until you reopen Casama.'**
+  /// **'No system tray is available on this desktop, so closing this window will quit RoliBot. Bots running on your server will keep working, but you won\'t see live updates or prompts until you reopen RoliBot.'**
   String get linuxCloseConfirmBody;
 
-  /// Linux: cancel button on the close confirmation dialog that keeps the Casama window open.
+  /// Linux: cancel button on the close confirmation dialog that keeps the RoliBot window open.
   ///
   /// In en, this message translates to:
   /// **'Keep open'**
   String get linuxCloseConfirmCancel;
 
-  /// Invite sheet (SHARE-GROWTH-PLAN): title of the sheet that offers ways to send a personal Casama invite link.
+  /// Invite sheet (SHARE-GROWTH-PLAN): title of the sheet that offers ways to send a personal RoliBot invite link.
   ///
   /// In en, this message translates to:
   /// **'Send Your Invite'**
@@ -52086,13 +52086,13 @@ abstract class AppLocalizations {
   /// Invite sheet: headline on the preview of the link card (the picture chat apps show for the invite link) when no name was given.
   ///
   /// In en, this message translates to:
-  /// **'You\'re invited to Casama'**
+  /// **'You\'re invited to RoliBot'**
   String get inviteCardHeadline;
 
   /// Invite sheet: headline on the link card preview. {name} is the friend's first name.
   ///
   /// In en, this message translates to:
-  /// **'{name}, you\'re invited to Casama'**
+  /// **'{name}, you\'re invited to RoliBot'**
   String inviteCardHeadlineNamed(String name);
 
   /// Invite sheet: the perk line on the link card preview when new people get free usage. {amount} is a money amount such as $2.
@@ -52101,7 +52101,7 @@ abstract class AppLocalizations {
   /// **'And {amount} of free usage after the first chat'**
   String inviteCardPerkBonus(String amount);
 
-  /// Invite sheet: the perk line on the link card preview while Casama Cloud is invite-only.
+  /// Invite sheet: the perk line on the link card preview while RoliBot Cloud is invite-only.
   ///
   /// In en, this message translates to:
   /// **'Skip the waitlist and get in right away'**
@@ -52152,7 +52152,7 @@ abstract class AppLocalizations {
   /// Invite sheet: subject line of the email the Email button starts.
   ///
   /// In en, this message translates to:
-  /// **'Your invite to Casama'**
+  /// **'Your invite to RoliBot'**
   String get inviteEmailSubject;
 
   /// Invite sheet: row that makes a tall picture with a QR code for Instagram Stories or WhatsApp Status.
@@ -52197,22 +52197,22 @@ abstract class AppLocalizations {
   /// **'Paste it anywhere'**
   String get inviteCopyLinkHelp;
 
-  /// Invite sheet: small link that plays Casama's intro film.
+  /// Invite sheet: small link that plays RoliBot's intro film.
   ///
   /// In en, this message translates to:
-  /// **'Watch the Casama Film'**
+  /// **'Watch the RoliBot Film'**
   String get inviteWatchFilm;
 
   /// Share to Story: headline drawn on the story picture when no friend's name was given.
   ///
   /// In en, this message translates to:
-  /// **'I saved you a Casama invite'**
+  /// **'I saved you a RoliBot invite'**
   String get inviteStoryHeadline;
 
   /// Share to Story: headline drawn on the story picture. {name} is the friend's first name.
   ///
   /// In en, this message translates to:
-  /// **'{name}, I saved you a Casama invite'**
+  /// **'{name}, I saved you a RoliBot invite'**
   String inviteStoryHeadlineNamed(String name);
 
   /// Share to Story: small line on the QR card in the picture.
@@ -52242,7 +52242,7 @@ abstract class AppLocalizations {
   /// Show QR Code: title above the big QR code.
   ///
   /// In en, this message translates to:
-  /// **'Scan to Join Casama'**
+  /// **'Scan to Join RoliBot'**
   String get inviteQrTitle;
 
   /// Show QR Code: line under the title.
@@ -52296,7 +52296,7 @@ abstract class AppLocalizations {
   /// From Contacts: message when contacts access was refused.
   ///
   /// In en, this message translates to:
-  /// **'Casama can\'t see your contacts. You can allow it in Settings.'**
+  /// **'RoliBot can\'t see your contacts. You can allow it in Settings.'**
   String get inviteContactsDenied;
 
   /// From Contacts: button that opens the system settings to allow contacts access.
@@ -52329,22 +52329,22 @@ abstract class AppLocalizations {
   /// **'Invites Left'**
   String get inviteStatLeft;
 
-  /// Settings: row that plays Casama's intro film.
+  /// Settings: row that plays RoliBot's intro film.
   ///
   /// In en, this message translates to:
-  /// **'Watch the Casama Film'**
+  /// **'Watch the RoliBot Film'**
   String get settingsFilm;
 
-  /// Settings search: extra words that find the Watch the Casama Film row. Space-separated search keywords in the app language.
+  /// Settings search: extra words that find the Watch the RoliBot Film row. Space-separated search keywords in the app language.
   ///
   /// In en, this message translates to:
   /// **'intro video movie tour demo trailer about what is casama'**
   String get settingsWordsFilm;
 
-  /// Footer drawn on a card picture when it's shared from chat (next to the Casama mark and a link).
+  /// Footer drawn on a card picture when it's shared from chat (next to the RoliBot mark and a link).
   ///
   /// In en, this message translates to:
-  /// **'Made with Casama'**
+  /// **'Made with RoliBot'**
   String get madeWithCasama;
 
   /// SHARE-GROWTH-PLAN #4. Chip under a finished reply: makes a short sped-up video of what the bot did on its computer screen.
@@ -52428,13 +52428,13 @@ abstract class AppLocalizations {
   /// Text sent with a shared replay video; {link} is the person's invite link.
   ///
   /// In en, this message translates to:
-  /// **'Watch {bot} do it in Casama. Get your own: {link}'**
+  /// **'Watch {bot} do it in RoliBot. Get your own: {link}'**
   String runReelShareText(String bot, String link);
 
   /// Text sent with a shared replay video when there is no invite link.
   ///
   /// In en, this message translates to:
-  /// **'Watch {bot} do it in Casama.'**
+  /// **'Watch {bot} do it in RoliBot.'**
   String runReelShareTextNoLink(String bot);
 
   /// Replay sheet: the daily limit of replay videos was reached.
@@ -52518,25 +52518,25 @@ abstract class AppLocalizations {
   /// Text sent when sharing a published site; {url} is the site's address.
   ///
   /// In en, this message translates to:
-  /// **'{bot} made this for me in Casama: {url}'**
+  /// **'{bot} made this for me in RoliBot: {url}'**
   String shareMomentSiteText(String bot, String url);
 
   /// Text sent with a shared file the bot made.
   ///
   /// In en, this message translates to:
-  /// **'{bot} made this for me in Casama.'**
+  /// **'{bot} made this for me in RoliBot.'**
   String shareMomentFileText(String bot);
 
   /// Line added under shared things; {link} is the person's invite link.
   ///
   /// In en, this message translates to:
-  /// **'Made with Casama: {link}'**
+  /// **'Made with RoliBot: {link}'**
   String shareMadeWithCasama(String link);
 
   /// No description provided for @setappMembershipTitle.
   ///
   /// In en, this message translates to:
-  /// **'Casama on Setapp'**
+  /// **'RoliBot on Setapp'**
   String get setappMembershipTitle;
 
   /// No description provided for @setappMembershipRow.
@@ -52548,7 +52548,7 @@ abstract class AppLocalizations {
   /// No description provided for @setappMembershipIntro.
   ///
   /// In en, this message translates to:
-  /// **'Casama is part of your Setapp membership, so there is nothing to buy and no plan to pick here.'**
+  /// **'RoliBot is part of your Setapp membership, so there is nothing to buy and no plan to pick here.'**
   String get setappMembershipIntro;
 
   /// No description provided for @setappIncludedTitle.
@@ -52578,25 +52578,25 @@ abstract class AppLocalizations {
   /// No description provided for @setappIncludedServer.
   ///
   /// In en, this message translates to:
-  /// **'Your own server: install Casama on this Mac or any computer you own, in one click.'**
+  /// **'Your own server: install RoliBot on this Mac or any computer you own, in one click.'**
   String get setappIncludedServer;
 
   /// No description provided for @setappIncludedCloud.
   ///
   /// In en, this message translates to:
-  /// **'Casama Cloud\'s free allowance, to try bots and computers with nothing set up.'**
+  /// **'RoliBot Cloud\'s free allowance, to try bots and computers with nothing set up.'**
   String get setappIncludedCloud;
 
   /// No description provided for @setappLimitTitle.
   ///
   /// In en, this message translates to:
-  /// **'You\'ve used Casama Cloud\'s free allowance'**
+  /// **'You\'ve used RoliBot Cloud\'s free allowance'**
   String get setappLimitTitle;
 
   /// No description provided for @setappLimitBody.
   ///
   /// In en, this message translates to:
-  /// **'Your Setapp membership covers the app. Casama Cloud\'s free allowance is used up for now, and it refills on its own. To keep going right away, use a model key, a local model or your own server.'**
+  /// **'Your Setapp membership covers the app. RoliBot Cloud\'s free allowance is used up for now, and it refills on its own. To keep going right away, use a model key, a local model or your own server.'**
   String get setappLimitBody;
 
   /// No description provided for @setappLimitBodyReason.
@@ -52626,7 +52626,7 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeBannerTryPlus.
   ///
   /// In en, this message translates to:
-  /// **'Try Casama Plus free for {days} days'**
+  /// **'Try RoliBot Plus free for {days} days'**
   String upgradeBannerTryPlus(int days);
 
   /// No description provided for @upgradeBannerTryPlusBody.
@@ -52638,7 +52638,7 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeBannerPlus.
   ///
   /// In en, this message translates to:
-  /// **'Upgrade to Casama Plus'**
+  /// **'Upgrade to RoliBot Plus'**
   String get upgradeBannerPlus;
 
   /// No description provided for @upgradeBannerPlusBody.
@@ -52854,7 +52854,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingIntroSlide1Body.
   ///
   /// In en, this message translates to:
-  /// **'Casama does not just reply. Your bots open real websites, run code and build pages on their own cloud computer.'**
+  /// **'RoliBot does not just reply. Your bots open real websites, run code and build pages on their own cloud computer.'**
   String get onboardingIntroSlide1Body;
 
   /// No description provided for @onboardingIntroChipBrowser.
@@ -53358,7 +53358,7 @@ abstract class AppLocalizations {
   /// One-line subtitle under the starter card title.
   ///
   /// In en, this message translates to:
-  /// **'Create & publish a live Casama Page'**
+  /// **'Create & publish a live RoliBot Page'**
   String get goalStarterPortfolioSiteSubtitle;
 
   /// Empty-chat starter card title (goal picker / connected app).
@@ -53590,13 +53590,13 @@ abstract class AppLocalizations {
   /// No description provided for @defaultAssistantHelp.
   ///
   /// In en, this message translates to:
-  /// **'Set Casama as your default AI assistant on Android.'**
+  /// **'Set RoliBot as your default AI assistant on Android.'**
   String get defaultAssistantHelp;
 
   /// No description provided for @defaultAssistantActive.
   ///
   /// In en, this message translates to:
-  /// **'Casama is your default digital assistant.'**
+  /// **'RoliBot is your default digital assistant.'**
   String get defaultAssistantActive;
 }
 

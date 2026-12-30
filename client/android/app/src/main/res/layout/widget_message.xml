@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- A widget with nothing of its own to show yet (D-405 §6.6): signed out, no bots, or a server too
-     old for it. The Casama mascot and one line; a tap opens the app. -->
+     old for it. The RoliBot mascot and one line; a tap opens the app. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@android:id/background"
     style="@style/WidgetRoot"

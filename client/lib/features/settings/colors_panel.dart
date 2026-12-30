@@ -19,7 +19,7 @@ import 'gallery_previews.dart';
 String schemeFamilyLabel(BuildContext context, SchemeFamily f) {
   final l10n = context.l10n;
   return switch (f) {
-    SchemeFamily.brand => 'Casama',
+    SchemeFamily.brand => 'RoliBot',
     SchemeFamily.purple => l10n.familyPurple,
     SchemeFamily.blue => l10n.familyBlue,
     SchemeFamily.teal => l10n.familyTeal,

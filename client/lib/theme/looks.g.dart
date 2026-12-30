@@ -14,7 +14,7 @@ enum WallpaperPalette {
   /// No gradient at all: the theme's own surface color, flat.
   flat('Flat', []),
   casama(
-    'Casama',
+    'RoliBot',
     [
       Color(0xFFF1DBFF),
       Color(0xFFFED3EA),
@@ -1229,8 +1229,8 @@ enum WallpaperPattern {
 
 /// Casama: Orchid, rose and periwinkle, from the Casama cloud.
 const casamaScheme = FlexSchemeData(
-  name: 'Casama',
-  description: 'Orchid, rose and periwinkle, from the Casama cloud.',
+  name: 'RoliBot',
+  description: 'Orchid, rose and periwinkle, from the RoliBot cloud.',
   light: FlexSchemeColor(
     primary: Color(0xFF9C3A9E),
     primaryContainer: Color(0xFFFADDF5),
@@ -1256,7 +1256,7 @@ const casamaScheme = FlexSchemeData(
 /// Plain: Casama's purple on plain white or dark grey, like casama.ai.
 const plainScheme = FlexSchemeData(
   name: 'Plain',
-  description: 'Casama\'s purple on plain white or dark grey, like casama.ai.',
+  description: 'RoliBot\'s purple on plain white or dark grey, like casama.ai.',
   light: FlexSchemeColor(
     primary: Color(0xFF7A3FA8),
     primaryContainer: Color(0xFFF1E2FC),

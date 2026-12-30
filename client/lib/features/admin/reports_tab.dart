@@ -1337,7 +1337,7 @@ class _NotifyShippedDialogState extends State<_NotifyShippedDialog> {
     final excerpt = widget.originalMessage.replaceAll(RegExp(r'\s+'), ' ').trim();
     final short = excerpt.length > 80 ? '${excerpt.substring(0, 80)}…' : excerpt;
     _controller = TextEditingController(
-      text: 'Remember when you asked for "$short"? It\'s live today — thank you for helping shape Casama.',
+      text: 'Remember when you asked for "$short"? It\'s live today — thank you for helping shape RoliBot.',
     );
   }
 

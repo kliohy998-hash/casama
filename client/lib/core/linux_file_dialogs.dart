@@ -24,7 +24,7 @@ class LinuxFileDialogs extends FilePickerPlatform {
   final FileSelectorPlatform gtk;
 
   /// The portal's dialogs are titled "flutter picker" unless the caller names them.
-  static const _title = 'Casama';
+  static const _title = 'RoliBot';
 
   /// Set once the portal fails, so later dialogs open straight away.
   bool _noPortal = false;

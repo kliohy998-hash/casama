@@ -3,8 +3,8 @@
 <!-- What Android shows outside the app: widgets, their picker, notifications and their channels. -->
 <resources>
     <string name="widget_status_off">बंद है</string>
-    <string name="siri_signed_out">पहले Casama में साइन इन करें।</string>
-    <string name="siri_open_to_finish">पूरा करने के लिए Casama खोलें।</string>
+    <string name="siri_signed_out">पहले RoliBot में साइन इन करें।</string>
+    <string name="siri_open_to_finish">पूरा करने के लिए RoliBot खोलें।</string>
     <string name="siri_nothing_needs_you">अभी किसी चीज़ को आपकी ज़रूरत नहीं है।</string>
     <string name="siri_needs_you_bots">आपका इंतज़ार कर रहे हैं: {bots}।</string>
     <string name="widget_needs_you">आपकी ज़रूरत है</string>
@@ -44,9 +44,9 @@
     <string name="widget_in_progress">प्रगति पर</string>
     <string name="widget_in_review">समीक्षा में</string>
     <string name="widget_blocked">अटका हुआ</string>
-    <string name="widget_sign_in">साइन इन के लिए Casama खोलें</string>
+    <string name="widget_sign_in">साइन इन के लिए RoliBot खोलें</string>
     <string name="widget_no_bots">अपने पहले बॉट से मिलें</string>
-    <string name="widget_update_server">यह विजेट उपयोग करने के लिए अपना Casama सर्वर अपडेट करें</string>
+    <string name="widget_update_server">यह विजेट उपयोग करने के लिए अपना RoliBot सर्वर अपडेट करें</string>
     <string name="widget_needs_ok_from">{bot} को आपकी मंज़ूरी चाहिए</string>
     <string name="widget_suggests">{bot} का सुझाव है</string>
     <string name="widget_next_brief">अगला सारांश {time}</string>
@@ -97,7 +97,7 @@
     <string name="notif_live_bots_at_work">काम पर लगे बॉट</string>
     <string name="notif_live_step_one">1 चरण</string>
     <string name="notif_live_steps">{count} चरण</string>
-    <string name="widget_ask_casama">Casama से पूछें</string>
+    <string name="widget_ask_casama">RoliBot से पूछें</string>
     <string name="widget_fallback_as_of">{time} तक</string>
     <string name="widget_fallback_nothing_next">आगे कुछ नहीं है</string>
     <string name="widget_fallback_wants_take_over">{bot} चाहता है कि आप कंट्रोल लें</string>
@@ -139,7 +139,7 @@
     <string name="widget_config_automatic_hint">आपके सभी बॉट के अगले रन</string>
     <string name="widget_config_done">हो गया</string>
     <string name="widget_config_signed_out_title">अभी चुनने के लिए कुछ नहीं</string>
-    <string name="widget_config_signed_out">Casama खोलें और साइन इन करें, फिर यहाँ चुनें।</string>
+    <string name="widget_config_signed_out">RoliBot खोलें और साइन इन करें, फिर यहाँ चुनें।</string>
     <string name="widget_config_canvas_title">एक कैनवास चुनें</string>
     <string name="widget_config_canvas_automatic_hint">वह जो किसी बॉट ने सबसे हाल ही में सेट किया</string>
     <string name="widget_config_canvas_none">अभी कोई कैनवास नहीं। यहाँ कुछ रखने के लिए किसी बॉट से कहें।</string>
@@ -151,7 +151,7 @@
     <string name="siri_one_thing_needs_you">एक चीज़ को आपकी ज़रूरत है।</string>
     <string name="siri_count_things_need_you">{count} चीज़ों को आपकी ज़रूरत है।</string>
     <string name="siri_unlock_phone">अपना फ़ोन अनलॉक करें और फिर से कोशिश करें।</string>
-    <string name="siri_gemini_off">इस फ़ोन पर Casama के लिए Gemini बंद है (Casama → सेटिंग्स → गोपनीयता)।</string>
+    <string name="siri_gemini_off">इस फ़ोन पर RoliBot के लिए Gemini बंद है (RoliBot → सेटिंग्स → गोपनीयता)।</string>
     <string name="notif_turn_on">चालू करें</string>
     <string name="notif_open">खोलें</string>
     <string name="notif_got_it">ठीक है</string>
@@ -161,5 +161,5 @@
     <string name="notif_browser_using_site">{bot} आपका ब्राउज़र उपयोग कर रहा है · {site}</string>
     <string name="notif_browser_paused_battery">बैटरी बचाने के लिए रुका</string>
     <string name="notif_browser_paused">ब्राउज़र कार्य रुका</string>
-    <string name="notif_browser_carry_on">जारी रखने के लिए Casama खोलें।</string>
+    <string name="notif_browser_carry_on">जारी रखने के लिए RoliBot खोलें।</string>
 </resources>

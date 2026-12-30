@@ -180,7 +180,7 @@ class IoCompanion implements Companion {
     try {
       final probe = await oauth.probe(url, headers: server.headers);
       listener = await LoopbackSignIn.start();
-      final start = await oauth.signInUrl(url, redirectUri: listener.redirectUrl, clientName: 'Casama on ${Platform.localHostname}', resourceMetadata: probe.resourceMetadata);
+      final start = await oauth.signInUrl(url, redirectUri: listener.redirectUrl, clientName: 'RoliBot on ${Platform.localHostname}', resourceMetadata: probe.resourceMetadata);
       final done = Completer<McpOAuthCredentials>();
       unawaited(listener.wait((query) async {
         try {

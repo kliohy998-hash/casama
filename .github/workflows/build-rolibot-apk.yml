@@ -1,0 +1,78 @@
+# Builds the RoliBot (renamed CASAMA client) Android APK with GitHub-hosted
+# Flutter stable, mirroring upstream CI's app setup. Release builds without
+# android/key.properties fall back to the debug signing key (the project's own
+# gradle logic), so this APK is for sideload testing, not a store upload.
+name: Build RoliBot APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [rolibot]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-rolibot-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Android arm64 APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - name: Install Android SDK 37 components when available
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+          "$SDKMANAGER" "platforms;android-37" "build-tools;37.0.0" || true
+      - name: Pub get and generate localizations
+        working-directory: client
+        run: |
+          flutter pub get --enforce-lockfile
+          flutter gen-l10n
+      - name: Build release APK (arm64)
+        working-directory: client
+        run: |
+          flutter build apk --release --target-platform android-arm64 \
+            --dart-define=CASAMA_API_URL=https://api.casama.ai \
+            --dart-define=CASAMA_RELEASES_REPO=kliohy998-hash/casama \
+            --dart-define=CASAMA_LATEST_JSON=https://raw.githubusercontent.com/kliohy998-hash/casama/main/latest.json \
+            --dart-define=CASAMA_UPDATE_FEED=https://raw.githubusercontent.com/kliohy998-hash/casama/main
+      - name: Collect APK and validate
+        run: |
+          APK=$(find client/build/app/outputs/flutter-apk -maxdepth 1 -name '*.apk' | head -n 1)
+          test -n "$APK"
+          mkdir -p dist-rolibot
+          cp "$APK" dist-rolibot/RoliBot.apk
+          {
+            echo "apk-in-job: $APK"
+            sha256sum dist-rolibot/RoliBot.apk
+            ls -l dist-rolibot/RoliBot.apk
+            unzip -t dist-rolibot/RoliBot.apk | tail -2
+            BT=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
+            echo "build-tools: $BT"
+            "$BT/aapt2" dump badging dist-rolibot/RoliBot.apk | head -n 25
+            "$BT/zipalign" -c -v 4 dist-rolibot/RoliBot.apk | tail -3
+            "$BT/apksigner" verify --verbose --print-certs dist-rolibot/RoliBot.apk
+          } > dist-rolibot/validation.txt 2>&1 || true
+          cat dist-rolibot/validation.txt
+          cat dist-rolibot/validation.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rolivot-apk
+          path: dist-rolibot/*
+          if-no-files-found: error

@@ -99,7 +99,7 @@ String supportDetails(WidgetRef ref) {
   final version = ref.read(appVersionLabelProvider).value;
   final billing = ref.read(billingProvider).value;
   return [
-    'App: Casama ${version ?? '?'} on ${supportPlatform()}',
+    'App: RoliBot ${version ?? '?'} on ${supportPlatform()}',
     if (org != null) 'Workspace ID: ${org.id}',
     if (backend.userId != null) 'Account ID: ${backend.userId}',
     if (billing != null && billing.enabled) 'Plan: ${billing.planCode}',
@@ -253,11 +253,11 @@ class _ContactSupportSheetState extends ConsumerState<ContactSupportSheet> {
     }
     // Older or self-hosted servers: the person's own mail app, with everything written out.
     final details = supportDetails(ref);
-    final subject = 'Casama: ${supportTopicLabel(context, topic)}';
+    final subject = 'RoliBot: ${supportTopicLabel(context, topic)}';
     final chat = transcript
         .map(
           (m) =>
-              '${m.role == SupportMessageRoleEnum.user ? 'Me' : 'Casama Help'}: ${m.content}',
+              '${m.role == SupportMessageRoleEnum.user ? 'Me' : 'RoliBot Help'}: ${m.content}',
         )
         .join('\n\n');
     final body = supportEmailBody(
