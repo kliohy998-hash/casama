@@ -1111,7 +1111,7 @@ export const GA4_CLIENT_TWINS: Record<string, { name: string; params: string[]; 
     ],
     "set": {
       "item_list_id": "paywall",
-      "item_list_name": "Casama plans"
+      "item_list_name": "RoliBot plans"
     }
   },
   "paywall_plan_select": {
@@ -1123,7 +1123,7 @@ export const GA4_CLIENT_TWINS: Record<string, { name: string; params: string[]; 
     ],
     "set": {
       "item_list_id": "paywall",
-      "item_list_name": "Casama plans"
+      "item_list_name": "RoliBot plans"
     }
   },
   "purchase_started": {
